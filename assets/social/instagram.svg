@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 119 34"
+     width="119" height="34" role="img" aria-label="Instagram">
+  <title>Instagram</title>
+  <rect x="0.6" y="0.6" width="117.8" height="32.8" rx="17.0"
+        fill="#8B9DDB" fill-opacity="0.10" stroke="#8B9DDB" stroke-opacity="0.45"/>
+  <g transform="translate(13 9.0)" fill="#79C0FF" color="#79C0FF">
+    <rect x="2.4" y="2.4" width="11.2" height="11.2" rx="3.6" fill="none" stroke="#79C0FF" stroke-width="1.35"/><circle cx="8" cy="8" r="2.75" fill="none" stroke="#79C0FF" stroke-width="1.35"/><circle cx="11.35" cy="4.65" r="0.85" fill="#79C0FF"/>
+  </g>
+  <text x="38" y="21.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', 'DejaVu Sans Mono', 'Liberation Mono', Menlo, Consolas, monospace" font-size="12"
+        fill="#5B7FC7" letter-spacing="0.6">Instagram</text>
+</svg>

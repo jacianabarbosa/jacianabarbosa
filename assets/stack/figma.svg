@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 82 36"
+     width="82" height="36" role="img" aria-label="Figma">
+  <title>Figma</title>
+  <rect x="0.6" y="0.6" width="80.8" height="34.8" rx="8"
+        fill="#8B9DDB" fill-opacity="0.08" stroke="#8B9DDB" stroke-opacity="0.38"/>
+  <g transform="translate(11 10.0)">
+    <g fill="#79C0FF"><path d="M6.1 1.6h2.1v3.2H6.1a1.6 1.6 0 1 1 0-3.2Z" fill-opacity="0.95"/><path d="M9.9 1.6a1.6 1.6 0 1 1 0 3.2H7.8V1.6h2.1Z" fill-opacity="0.65"/><path d="M6.1 5.9h2.1v3.2H6.1a1.6 1.6 0 1 1 0-3.2Z" fill-opacity="0.8"/><path d="M6.1 10.2h2.1v1.6a1.6 1.6 0 1 1-2.1-1.6Z" fill-opacity="0.5"/><circle cx="9.9" cy="7.5" r="1.6" fill-opacity="0.9"/></g>
+  </g>
+  <text x="34" y="22.3" font-family="ui-monospace, SFMono-Regular, 'SF Mono', 'DejaVu Sans Mono', 'Liberation Mono', Menlo, Consolas, monospace" font-size="11.5"
+        fill="#5B7FC7" letter-spacing="0.4">Figma</text>
+</svg>

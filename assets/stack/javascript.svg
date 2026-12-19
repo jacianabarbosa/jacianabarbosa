@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 117 36"
+     width="117" height="36" role="img" aria-label="JavaScript">
+  <title>JavaScript</title>
+  <rect x="0.6" y="0.6" width="115.8" height="34.8" rx="8"
+        fill="#8B9DDB" fill-opacity="0.08" stroke="#8B9DDB" stroke-opacity="0.38"/>
+  <g transform="translate(11 10.0)">
+    <rect x="1.5" y="1.5" width="13" height="13" rx="2.2" fill="none" stroke="#79C0FF" stroke-width="1.3"/><path fill="#79C0FF" d="M6.4 5.2h1.3v4.6c0 1.2-.6 1.9-1.8 1.9-.9 0-1.5-.4-1.8-1l1-.6c.16.33.38.52.7.52.37 0 .6-.22.6-.84V5.2Z"/><path fill="#79C0FF" d="M9.1 10.1l1-.58c.27.45.63.74 1.23.74.52 0 .84-.26.84-.62c0-.43-.34-.58-1-.87l-.35-.15c-1.03-.44-1.72-.99-1.72-2.16 0-1.07.82-1.78 2.1-1.78.9 0 1.56.31 2.02 1.14l-1.1.57c-.24-.43-.5-.6-.9-.6-.42 0-.68.26-.68.6c0 .42.26.6.87.86l.35.15c1.2.52 1.9 1.05 1.9 2.25 0 1.28-1 1.98-2.36 1.98-1.33 0-2.18-.63-2.6-1.46Z"/>
+  </g>
+  <text x="34" y="22.3" font-family="ui-monospace, SFMono-Regular, 'SF Mono', 'DejaVu Sans Mono', 'Liberation Mono', Menlo, Consolas, monospace" font-size="11.5"
+        fill="#5B7FC7" letter-spacing="0.4">JavaScript</text>
+</svg>
