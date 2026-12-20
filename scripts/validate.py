@@ -55,7 +55,7 @@ def check_svg(path: pathlib.Path) -> None:
         fail(f"{rel}: references an external font or resource")
 
     # Accessibility: every asset that conveys meaning needs a text alternative.
-    if "<title>" not in raw and 'aria-label' not in raw:
+    if not re.search(r'<title(?:\s|>)', raw) and 'aria-label' not in raw:
         warn(f"{rel}: no <title> or aria-label")
 
     size = path.stat().st_size
@@ -81,7 +81,7 @@ def check_svg(path: pathlib.Path) -> None:
                 fail(f"{rel}: values has {nv} entries but keyTimes has {nk}")
 
     # Animation present?
-    if path.name in {"banner.svg", "typing.svg"} or path.name.startswith("contributions"):
+    if path.name.startswith(("banner", "typing", "contributions")) or path.name in {"divider.svg", "project-lia.svg"}:
         if not re.search(r"<(animate|animateTransform|animateMotion|set)\b", raw):
             fail(f"{rel}: expected an animation but found none")
 
@@ -132,6 +132,12 @@ def main() -> int:
         fail("no SVG assets found")
     for svg in svgs:
         check_svg(svg)
+
+    # A preview must show the same content as the README being reviewed.
+    from build_preview import render
+    preview = ROOT / "preview" / "index.html"
+    if not preview.exists() or preview.read_text(encoding="utf-8") != render():
+        fail("preview/index.html is stale; run python3 scripts/build_preview.py")
 
     bg = ROOT / "assets" / "background.jpg"
     if not bg.exists():

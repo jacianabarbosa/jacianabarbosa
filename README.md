@@ -1,37 +1,63 @@
 <div align="center">
 
-<img src="assets/banner.svg" width="100%" alt="Jaciana Barbosa — Computer Scientist, Software Developer, Citizen Astronomer">
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/banner-mobile.svg">
+  <img src="assets/banner.svg" width="100%" alt="Jaciana Barbosa — Computer Scientist, Software Developer, Citizen Astronomer">
+</picture>
 
 <br>
 
-<img src="assets/typing.svg" width="620" alt="Building software with purpose. Turning ideas into solutions. Exploring the universe through code.">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/typing-light.svg">
+  <img src="assets/typing.svg" width="640" alt="From requirements to working software. Exploring the cosmos through code.">
+</picture>
 
-<br>
+<br><br>
 
 <a href="https://www.linkedin.com/in/jacianabarbosa/"><img src="assets/social/linkedin.svg" height="34" alt="LinkedIn"></a>
 &nbsp;
 <a href="https://www.instagram.com/jacibarbosas/"><img src="assets/social/instagram.svg" height="34" alt="Instagram"></a>
 
+<p><a href="#about-me">About</a> &nbsp; · &nbsp; <a href="#currently-building">Projects</a> &nbsp; · &nbsp; <a href="#my-toolbox">Toolbox</a> &nbsp; · &nbsp; <a href="#lets-connect">Connect</a></p>
+
 </div>
 
-<br>
+<img src="assets/divider.svg" width="100%" alt="">
 
 ## About me
 
-I'm a Brazilian computer scientist with a background in software development,
-requirements engineering, and UX design. My experience allows me to approach
-software development from different perspectives, from the initial idea to
-implementation.
+I'm **Jaciana**, a Brazilian computer scientist working across **software development, requirements engineering and UX design**. I enjoy connecting what people need with how software is designed and built.
 
-I'm interested in software engineering, scientific computing, and exploring new
-technologies through personal and open-source projects.
+My curiosity also reaches beyond Earth: I'm exploring **scientific computing and astronomy through code**, including tools that support the analysis of astronomical images.
 
-Beyond technology, I'm into cats, beach days, and pretty much anything related
-to the cosmos.
+Away from the keyboard: cats, beach days and a fascination with the cosmos.
 
-<br>
+<img src="assets/divider.svg" width="100%" alt="">
 
-## Tech stack
+## Currently building
+
+### Lia · Astronomy meets Python
+
+An experimental pipeline that screens **sequences of astronomical images for moving-object candidates**, helping observers decide what to inspect first.
+
+<a href="https://github.com/jacianabarbosa/lia-astrometry">
+  <picture>
+    <source media="(max-width: 600px)" srcset="assets/project-lia-mobile.svg">
+    <img src="assets/project-lia.svg" width="100%" alt="Lia: conceptual illustration of a moving object across four frames. Open the project repository.">
+  </picture>
+</a>
+
+<sub>Illustrated workflow, not real observation data.</sub>
+
+**Inside the project:** FITS image processing, source detection, Gaia DR3 astrometric adjustment and candidate ranking. Candidates require human review in Astrometrica; the pipeline is experimental and under development.
+
+**Built with:** Python · Astropy · Photutils · NumPy · SciPy
+
+[Explore the code →](https://github.com/jacianabarbosa/lia-astrometry) &nbsp; · &nbsp; [Read the methodology](https://github.com/jacianabarbosa/lia-astrometry/blob/main/docs/methodology.md)
+
+<img src="assets/divider.svg" width="100%" alt="">
+
+## My toolbox
 
 <div align="center">
 
@@ -46,45 +72,26 @@ to the cosmos.
 
 </div>
 
-<br>
+From understanding requirements and shaping interfaces to writing and versioning code.
 
-## Featured projects
-
-**LIA — Astronomical Image Analysis**
-
-Open-source software for astronomical image processing and preliminary asteroid
-candidate detection. In development.
-
-<!--
-  Add further projects here, one block each. They do not need to be related to
-  astronomy — this section is for software work of any kind.
-
-  **Project name**
-
-  One or two sentences on what it does and where it stands.
--->
-
-<br>
-
-## Contributions
+## A little progress, one orbit at a time
 
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/contributions.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/contributions-light.svg">
-  <img src="assets/contributions.svg" width="100%" alt="Contribution graph for the past year, with a small spacecraft flying across and lighting up each active day.">
+  <img src="assets/contributions.svg" width="100%" alt="GitHub contribution calendar for the past year, with a spacecraft flying across the grid.">
 </picture>
 
 </div>
 
-<br>
+<img src="assets/divider.svg" width="100%" alt="">
+
+## Let's connect
+
+Interested in software, user experience or citizen science? [Find me on LinkedIn](https://www.linkedin.com/in/jacianabarbosa/).
 
 <div align="center">
-
-<img src="assets/divider.svg" width="70%" alt="">
-
-<br>
 
 *Made on a pale blue dot.*
 

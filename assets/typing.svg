@@ -1,402 +1,472 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 40"
-     width="720" height="40" role="img"
-     aria-label="Building software with purpose. Turning ideas into solutions. Exploring the universe through code.">
-  <title>Building software with purpose. Turning ideas into solutions. Exploring the universe through code.</title>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 48"
+     width="640" height="48" role="img"
+     aria-label="Software development, scientific curiosity and user interfaces.">
+  <title>From requirements to working software. Exploring the cosmos through code.</title>
+  <style>
+    .still { display: none; }
+    @media (prefers-reduced-motion: reduce) {
+      .motion { display: none; } .still { display: inline; }
+    }
+  </style>
+  <text class="still" x="320" y="31" text-anchor="middle"
+        font-family="ui-monospace, SFMono-Regular, 'SF Mono', 'DejaVu Sans Mono', 'Liberation Mono', Menlo, Consolas, monospace" font-size="22" fill="#79C0FF">Software, science &amp; curiosity.</text>
+  <g class="motion">
 
   <!-- Master clock: every state below is also scheduled relative to this, so
        the whole sequence repeats indefinitely. -->
-  <g font-family="ui-monospace, SFMono-Regular, 'SF Mono', 'DejaVu Sans Mono', 'Liberation Mono', Menlo, Consolas, monospace" font-size="18" fill="#79C0FF">
-    <text x="165.6" y="26" opacity="0" xml:space="preserve">B<set attributeName="opacity" to="1" begin="0.000s;cycA.begin+0.000s" dur="0.075s"/></text>
-    <text x="165.6" y="26" opacity="0" xml:space="preserve">Bu<set attributeName="opacity" to="1" begin="0.075s;cycA.begin+0.075s" dur="0.075s"/></text>
-    <text x="165.6" y="26" opacity="0" xml:space="preserve">Bui<set attributeName="opacity" to="1" begin="0.150s;cycA.begin+0.150s" dur="0.075s"/></text>
-    <text x="165.6" y="26" opacity="0" xml:space="preserve">Buil<set attributeName="opacity" to="1" begin="0.225s;cycA.begin+0.225s" dur="0.075s"/></text>
-    <text x="165.6" y="26" opacity="0" xml:space="preserve">Build<set attributeName="opacity" to="1" begin="0.300s;cycA.begin+0.300s" dur="0.075s"/></text>
-    <text x="165.6" y="26" opacity="0" xml:space="preserve">Buildi<set attributeName="opacity" to="1" begin="0.375s;cycA.begin+0.375s" dur="0.075s"/></text>
-    <text x="165.6" y="26" opacity="0" xml:space="preserve">Buildin<set attributeName="opacity" to="1" begin="0.450s;cycA.begin+0.450s" dur="0.075s"/></text>
-    <text x="165.6" y="26" opacity="0" xml:space="preserve">Building<set attributeName="opacity" to="1" begin="0.525s;cycA.begin+0.525s" dur="0.075s"/></text>
-    <text x="165.6" y="26" opacity="0" xml:space="preserve">Building <set attributeName="opacity" to="1" begin="0.600s;cycA.begin+0.600s" dur="0.075s"/></text>
-    <text x="165.6" y="26" opacity="0" xml:space="preserve">Building s<set attributeName="opacity" to="1" begin="0.675s;cycA.begin+0.675s" dur="0.075s"/></text>
-    <text x="165.6" y="26" opacity="0" xml:space="preserve">Building so<set attributeName="opacity" to="1" begin="0.750s;cycA.begin+0.750s" dur="0.075s"/></text>
-    <text x="165.6" y="26" opacity="0" xml:space="preserve">Building sof<set attributeName="opacity" to="1" begin="0.825s;cycA.begin+0.825s" dur="0.075s"/></text>
-    <text x="165.6" y="26" opacity="0" xml:space="preserve">Building soft<set attributeName="opacity" to="1" begin="0.900s;cycA.begin+0.900s" dur="0.075s"/></text>
-    <text x="165.6" y="26" opacity="0" xml:space="preserve">Building softw<set attributeName="opacity" to="1" begin="0.975s;cycA.begin+0.975s" dur="0.075s"/></text>
-    <text x="165.6" y="26" opacity="0" xml:space="preserve">Building softwa<set attributeName="opacity" to="1" begin="1.050s;cycA.begin+1.050s" dur="0.075s"/></text>
-    <text x="165.6" y="26" opacity="0" xml:space="preserve">Building softwar<set attributeName="opacity" to="1" begin="1.125s;cycA.begin+1.125s" dur="0.075s"/></text>
-    <text x="165.6" y="26" opacity="0" xml:space="preserve">Building software<set attributeName="opacity" to="1" begin="1.200s;cycA.begin+1.200s" dur="0.075s"/></text>
-    <text x="165.6" y="26" opacity="0" xml:space="preserve">Building software <set attributeName="opacity" to="1" begin="1.275s;cycA.begin+1.275s" dur="0.075s"/></text>
-    <text x="165.6" y="26" opacity="0" xml:space="preserve">Building software w<set attributeName="opacity" to="1" begin="1.350s;cycA.begin+1.350s" dur="0.075s"/></text>
-    <text x="165.6" y="26" opacity="0" xml:space="preserve">Building software wi<set attributeName="opacity" to="1" begin="1.425s;cycA.begin+1.425s" dur="0.075s"/></text>
-    <text x="165.6" y="26" opacity="0" xml:space="preserve">Building software wit<set attributeName="opacity" to="1" begin="1.500s;cycA.begin+1.500s" dur="0.075s"/></text>
-    <text x="165.6" y="26" opacity="0" xml:space="preserve">Building software with<set attributeName="opacity" to="1" begin="1.575s;cycA.begin+1.575s" dur="0.075s"/></text>
-    <text x="165.6" y="26" opacity="0" xml:space="preserve">Building software with <set attributeName="opacity" to="1" begin="1.650s;cycA.begin+1.650s" dur="0.075s"/></text>
-    <text x="165.6" y="26" opacity="0" xml:space="preserve">Building software with p<set attributeName="opacity" to="1" begin="1.725s;cycA.begin+1.725s" dur="0.075s"/></text>
-    <text x="165.6" y="26" opacity="0" xml:space="preserve">Building software with pu<set attributeName="opacity" to="1" begin="1.800s;cycA.begin+1.800s" dur="0.075s"/></text>
-    <text x="165.6" y="26" opacity="0" xml:space="preserve">Building software with pur<set attributeName="opacity" to="1" begin="1.875s;cycA.begin+1.875s" dur="0.075s"/></text>
-    <text x="165.6" y="26" opacity="0" xml:space="preserve">Building software with purp<set attributeName="opacity" to="1" begin="1.950s;cycA.begin+1.950s" dur="0.075s"/></text>
-    <text x="165.6" y="26" opacity="0" xml:space="preserve">Building software with purpo<set attributeName="opacity" to="1" begin="2.025s;cycA.begin+2.025s" dur="0.075s"/></text>
-    <text x="165.6" y="26" opacity="0" xml:space="preserve">Building software with purpos<set attributeName="opacity" to="1" begin="2.100s;cycA.begin+2.100s" dur="0.075s"/></text>
-    <text x="165.6" y="26" opacity="0" xml:space="preserve">Building software with purpose<set attributeName="opacity" to="1" begin="2.175s;cycA.begin+2.175s" dur="0.075s"/></text>
-    <text x="165.6" y="26" opacity="0" xml:space="preserve">Building software with purpose.<set attributeName="opacity" to="1" begin="2.250s;cycA.begin+2.250s" dur="2.075s"/></text>
-    <text x="165.6" y="26" opacity="0" xml:space="preserve">Building software with purpose<set attributeName="opacity" to="1" begin="4.325s;cycA.begin+4.325s" dur="0.030s"/></text>
-    <text x="165.6" y="26" opacity="0" xml:space="preserve">Building software with purpos<set attributeName="opacity" to="1" begin="4.355s;cycA.begin+4.355s" dur="0.030s"/></text>
-    <text x="165.6" y="26" opacity="0" xml:space="preserve">Building software with purpo<set attributeName="opacity" to="1" begin="4.385s;cycA.begin+4.385s" dur="0.030s"/></text>
-    <text x="165.6" y="26" opacity="0" xml:space="preserve">Building software with purp<set attributeName="opacity" to="1" begin="4.415s;cycA.begin+4.415s" dur="0.030s"/></text>
-    <text x="165.6" y="26" opacity="0" xml:space="preserve">Building software with pur<set attributeName="opacity" to="1" begin="4.445s;cycA.begin+4.445s" dur="0.030s"/></text>
-    <text x="165.6" y="26" opacity="0" xml:space="preserve">Building software with pu<set attributeName="opacity" to="1" begin="4.475s;cycA.begin+4.475s" dur="0.030s"/></text>
-    <text x="165.6" y="26" opacity="0" xml:space="preserve">Building software with p<set attributeName="opacity" to="1" begin="4.505s;cycA.begin+4.505s" dur="0.030s"/></text>
-    <text x="165.6" y="26" opacity="0" xml:space="preserve">Building software with <set attributeName="opacity" to="1" begin="4.535s;cycA.begin+4.535s" dur="0.030s"/></text>
-    <text x="165.6" y="26" opacity="0" xml:space="preserve">Building software with<set attributeName="opacity" to="1" begin="4.565s;cycA.begin+4.565s" dur="0.030s"/></text>
-    <text x="165.6" y="26" opacity="0" xml:space="preserve">Building software wit<set attributeName="opacity" to="1" begin="4.595s;cycA.begin+4.595s" dur="0.030s"/></text>
-    <text x="165.6" y="26" opacity="0" xml:space="preserve">Building software wi<set attributeName="opacity" to="1" begin="4.625s;cycA.begin+4.625s" dur="0.030s"/></text>
-    <text x="165.6" y="26" opacity="0" xml:space="preserve">Building software w<set attributeName="opacity" to="1" begin="4.655s;cycA.begin+4.655s" dur="0.030s"/></text>
-    <text x="165.6" y="26" opacity="0" xml:space="preserve">Building software <set attributeName="opacity" to="1" begin="4.685s;cycA.begin+4.685s" dur="0.030s"/></text>
-    <text x="165.6" y="26" opacity="0" xml:space="preserve">Building software<set attributeName="opacity" to="1" begin="4.715s;cycA.begin+4.715s" dur="0.030s"/></text>
-    <text x="165.6" y="26" opacity="0" xml:space="preserve">Building softwar<set attributeName="opacity" to="1" begin="4.745s;cycA.begin+4.745s" dur="0.030s"/></text>
-    <text x="165.6" y="26" opacity="0" xml:space="preserve">Building softwa<set attributeName="opacity" to="1" begin="4.775s;cycA.begin+4.775s" dur="0.030s"/></text>
-    <text x="165.6" y="26" opacity="0" xml:space="preserve">Building softw<set attributeName="opacity" to="1" begin="4.805s;cycA.begin+4.805s" dur="0.030s"/></text>
-    <text x="165.6" y="26" opacity="0" xml:space="preserve">Building soft<set attributeName="opacity" to="1" begin="4.835s;cycA.begin+4.835s" dur="0.030s"/></text>
-    <text x="165.6" y="26" opacity="0" xml:space="preserve">Building sof<set attributeName="opacity" to="1" begin="4.865s;cycA.begin+4.865s" dur="0.030s"/></text>
-    <text x="165.6" y="26" opacity="0" xml:space="preserve">Building so<set attributeName="opacity" to="1" begin="4.895s;cycA.begin+4.895s" dur="0.030s"/></text>
-    <text x="165.6" y="26" opacity="0" xml:space="preserve">Building s<set attributeName="opacity" to="1" begin="4.925s;cycA.begin+4.925s" dur="0.030s"/></text>
-    <text x="165.6" y="26" opacity="0" xml:space="preserve">Building <set attributeName="opacity" to="1" begin="4.955s;cycA.begin+4.955s" dur="0.030s"/></text>
-    <text x="165.6" y="26" opacity="0" xml:space="preserve">Building<set attributeName="opacity" to="1" begin="4.985s;cycA.begin+4.985s" dur="0.030s"/></text>
-    <text x="165.6" y="26" opacity="0" xml:space="preserve">Buildin<set attributeName="opacity" to="1" begin="5.015s;cycA.begin+5.015s" dur="0.030s"/></text>
-    <text x="165.6" y="26" opacity="0" xml:space="preserve">Buildi<set attributeName="opacity" to="1" begin="5.045s;cycA.begin+5.045s" dur="0.030s"/></text>
-    <text x="165.6" y="26" opacity="0" xml:space="preserve">Build<set attributeName="opacity" to="1" begin="5.075s;cycA.begin+5.075s" dur="0.030s"/></text>
-    <text x="165.6" y="26" opacity="0" xml:space="preserve">Buil<set attributeName="opacity" to="1" begin="5.105s;cycA.begin+5.105s" dur="0.030s"/></text>
-    <text x="165.6" y="26" opacity="0" xml:space="preserve">Bui<set attributeName="opacity" to="1" begin="5.135s;cycA.begin+5.135s" dur="0.030s"/></text>
-    <text x="165.6" y="26" opacity="0" xml:space="preserve">Bu<set attributeName="opacity" to="1" begin="5.165s;cycA.begin+5.165s" dur="0.030s"/></text>
-    <text x="165.6" y="26" opacity="0" xml:space="preserve">B<set attributeName="opacity" to="1" begin="5.195s;cycA.begin+5.195s" dur="0.030s"/></text>
-    <text x="165.6" y="26" opacity="0" xml:space="preserve">T<set attributeName="opacity" to="1" begin="5.655s;cycA.begin+5.655s" dur="0.075s"/></text>
-    <text x="165.6" y="26" opacity="0" xml:space="preserve">Tu<set attributeName="opacity" to="1" begin="5.730s;cycA.begin+5.730s" dur="0.075s"/></text>
-    <text x="165.6" y="26" opacity="0" xml:space="preserve">Tur<set attributeName="opacity" to="1" begin="5.805s;cycA.begin+5.805s" dur="0.075s"/></text>
-    <text x="165.6" y="26" opacity="0" xml:space="preserve">Turn<set attributeName="opacity" to="1" begin="5.880s;cycA.begin+5.880s" dur="0.075s"/></text>
-    <text x="165.6" y="26" opacity="0" xml:space="preserve">Turni<set attributeName="opacity" to="1" begin="5.955s;cycA.begin+5.955s" dur="0.075s"/></text>
-    <text x="165.6" y="26" opacity="0" xml:space="preserve">Turnin<set attributeName="opacity" to="1" begin="6.030s;cycA.begin+6.030s" dur="0.075s"/></text>
-    <text x="165.6" y="26" opacity="0" xml:space="preserve">Turning<set attributeName="opacity" to="1" begin="6.105s;cycA.begin+6.105s" dur="0.075s"/></text>
-    <text x="165.6" y="26" opacity="0" xml:space="preserve">Turning <set attributeName="opacity" to="1" begin="6.180s;cycA.begin+6.180s" dur="0.075s"/></text>
-    <text x="165.6" y="26" opacity="0" xml:space="preserve">Turning i<set attributeName="opacity" to="1" begin="6.255s;cycA.begin+6.255s" dur="0.075s"/></text>
-    <text x="165.6" y="26" opacity="0" xml:space="preserve">Turning id<set attributeName="opacity" to="1" begin="6.330s;cycA.begin+6.330s" dur="0.075s"/></text>
-    <text x="165.6" y="26" opacity="0" xml:space="preserve">Turning ide<set attributeName="opacity" to="1" begin="6.405s;cycA.begin+6.405s" dur="0.075s"/></text>
-    <text x="165.6" y="26" opacity="0" xml:space="preserve">Turning idea<set attributeName="opacity" to="1" begin="6.480s;cycA.begin+6.480s" dur="0.075s"/></text>
-    <text x="165.6" y="26" opacity="0" xml:space="preserve">Turning ideas<set attributeName="opacity" to="1" begin="6.555s;cycA.begin+6.555s" dur="0.075s"/></text>
-    <text x="165.6" y="26" opacity="0" xml:space="preserve">Turning ideas <set attributeName="opacity" to="1" begin="6.630s;cycA.begin+6.630s" dur="0.075s"/></text>
-    <text x="165.6" y="26" opacity="0" xml:space="preserve">Turning ideas i<set attributeName="opacity" to="1" begin="6.705s;cycA.begin+6.705s" dur="0.075s"/></text>
-    <text x="165.6" y="26" opacity="0" xml:space="preserve">Turning ideas in<set attributeName="opacity" to="1" begin="6.780s;cycA.begin+6.780s" dur="0.075s"/></text>
-    <text x="165.6" y="26" opacity="0" xml:space="preserve">Turning ideas int<set attributeName="opacity" to="1" begin="6.855s;cycA.begin+6.855s" dur="0.075s"/></text>
-    <text x="165.6" y="26" opacity="0" xml:space="preserve">Turning ideas into<set attributeName="opacity" to="1" begin="6.930s;cycA.begin+6.930s" dur="0.075s"/></text>
-    <text x="165.6" y="26" opacity="0" xml:space="preserve">Turning ideas into <set attributeName="opacity" to="1" begin="7.005s;cycA.begin+7.005s" dur="0.075s"/></text>
-    <text x="165.6" y="26" opacity="0" xml:space="preserve">Turning ideas into s<set attributeName="opacity" to="1" begin="7.080s;cycA.begin+7.080s" dur="0.075s"/></text>
-    <text x="165.6" y="26" opacity="0" xml:space="preserve">Turning ideas into so<set attributeName="opacity" to="1" begin="7.155s;cycA.begin+7.155s" dur="0.075s"/></text>
-    <text x="165.6" y="26" opacity="0" xml:space="preserve">Turning ideas into sol<set attributeName="opacity" to="1" begin="7.230s;cycA.begin+7.230s" dur="0.075s"/></text>
-    <text x="165.6" y="26" opacity="0" xml:space="preserve">Turning ideas into solu<set attributeName="opacity" to="1" begin="7.305s;cycA.begin+7.305s" dur="0.075s"/></text>
-    <text x="165.6" y="26" opacity="0" xml:space="preserve">Turning ideas into solut<set attributeName="opacity" to="1" begin="7.380s;cycA.begin+7.380s" dur="0.075s"/></text>
-    <text x="165.6" y="26" opacity="0" xml:space="preserve">Turning ideas into soluti<set attributeName="opacity" to="1" begin="7.455s;cycA.begin+7.455s" dur="0.075s"/></text>
-    <text x="165.6" y="26" opacity="0" xml:space="preserve">Turning ideas into solutio<set attributeName="opacity" to="1" begin="7.530s;cycA.begin+7.530s" dur="0.075s"/></text>
-    <text x="165.6" y="26" opacity="0" xml:space="preserve">Turning ideas into solution<set attributeName="opacity" to="1" begin="7.605s;cycA.begin+7.605s" dur="0.075s"/></text>
-    <text x="165.6" y="26" opacity="0" xml:space="preserve">Turning ideas into solutions<set attributeName="opacity" to="1" begin="7.680s;cycA.begin+7.680s" dur="0.075s"/></text>
-    <text x="165.6" y="26" opacity="0" xml:space="preserve">Turning ideas into solutions.<set attributeName="opacity" to="1" begin="7.755s;cycA.begin+7.755s" dur="2.075s"/></text>
-    <text x="165.6" y="26" opacity="0" xml:space="preserve">Turning ideas into solutions<set attributeName="opacity" to="1" begin="9.830s;cycA.begin+9.830s" dur="0.030s"/></text>
-    <text x="165.6" y="26" opacity="0" xml:space="preserve">Turning ideas into solution<set attributeName="opacity" to="1" begin="9.860s;cycA.begin+9.860s" dur="0.030s"/></text>
-    <text x="165.6" y="26" opacity="0" xml:space="preserve">Turning ideas into solutio<set attributeName="opacity" to="1" begin="9.890s;cycA.begin+9.890s" dur="0.030s"/></text>
-    <text x="165.6" y="26" opacity="0" xml:space="preserve">Turning ideas into soluti<set attributeName="opacity" to="1" begin="9.920s;cycA.begin+9.920s" dur="0.030s"/></text>
-    <text x="165.6" y="26" opacity="0" xml:space="preserve">Turning ideas into solut<set attributeName="opacity" to="1" begin="9.950s;cycA.begin+9.950s" dur="0.030s"/></text>
-    <text x="165.6" y="26" opacity="0" xml:space="preserve">Turning ideas into solu<set attributeName="opacity" to="1" begin="9.980s;cycA.begin+9.980s" dur="0.030s"/></text>
-    <text x="165.6" y="26" opacity="0" xml:space="preserve">Turning ideas into sol<set attributeName="opacity" to="1" begin="10.010s;cycA.begin+10.010s" dur="0.030s"/></text>
-    <text x="165.6" y="26" opacity="0" xml:space="preserve">Turning ideas into so<set attributeName="opacity" to="1" begin="10.040s;cycA.begin+10.040s" dur="0.030s"/></text>
-    <text x="165.6" y="26" opacity="0" xml:space="preserve">Turning ideas into s<set attributeName="opacity" to="1" begin="10.070s;cycA.begin+10.070s" dur="0.030s"/></text>
-    <text x="165.6" y="26" opacity="0" xml:space="preserve">Turning ideas into <set attributeName="opacity" to="1" begin="10.100s;cycA.begin+10.100s" dur="0.030s"/></text>
-    <text x="165.6" y="26" opacity="0" xml:space="preserve">Turning ideas into<set attributeName="opacity" to="1" begin="10.130s;cycA.begin+10.130s" dur="0.030s"/></text>
-    <text x="165.6" y="26" opacity="0" xml:space="preserve">Turning ideas int<set attributeName="opacity" to="1" begin="10.160s;cycA.begin+10.160s" dur="0.030s"/></text>
-    <text x="165.6" y="26" opacity="0" xml:space="preserve">Turning ideas in<set attributeName="opacity" to="1" begin="10.190s;cycA.begin+10.190s" dur="0.030s"/></text>
-    <text x="165.6" y="26" opacity="0" xml:space="preserve">Turning ideas i<set attributeName="opacity" to="1" begin="10.220s;cycA.begin+10.220s" dur="0.030s"/></text>
-    <text x="165.6" y="26" opacity="0" xml:space="preserve">Turning ideas <set attributeName="opacity" to="1" begin="10.250s;cycA.begin+10.250s" dur="0.030s"/></text>
-    <text x="165.6" y="26" opacity="0" xml:space="preserve">Turning ideas<set attributeName="opacity" to="1" begin="10.280s;cycA.begin+10.280s" dur="0.030s"/></text>
-    <text x="165.6" y="26" opacity="0" xml:space="preserve">Turning idea<set attributeName="opacity" to="1" begin="10.310s;cycA.begin+10.310s" dur="0.030s"/></text>
-    <text x="165.6" y="26" opacity="0" xml:space="preserve">Turning ide<set attributeName="opacity" to="1" begin="10.340s;cycA.begin+10.340s" dur="0.030s"/></text>
-    <text x="165.6" y="26" opacity="0" xml:space="preserve">Turning id<set attributeName="opacity" to="1" begin="10.370s;cycA.begin+10.370s" dur="0.030s"/></text>
-    <text x="165.6" y="26" opacity="0" xml:space="preserve">Turning i<set attributeName="opacity" to="1" begin="10.400s;cycA.begin+10.400s" dur="0.030s"/></text>
-    <text x="165.6" y="26" opacity="0" xml:space="preserve">Turning <set attributeName="opacity" to="1" begin="10.430s;cycA.begin+10.430s" dur="0.030s"/></text>
-    <text x="165.6" y="26" opacity="0" xml:space="preserve">Turning<set attributeName="opacity" to="1" begin="10.460s;cycA.begin+10.460s" dur="0.030s"/></text>
-    <text x="165.6" y="26" opacity="0" xml:space="preserve">Turnin<set attributeName="opacity" to="1" begin="10.490s;cycA.begin+10.490s" dur="0.030s"/></text>
-    <text x="165.6" y="26" opacity="0" xml:space="preserve">Turni<set attributeName="opacity" to="1" begin="10.520s;cycA.begin+10.520s" dur="0.030s"/></text>
-    <text x="165.6" y="26" opacity="0" xml:space="preserve">Turn<set attributeName="opacity" to="1" begin="10.550s;cycA.begin+10.550s" dur="0.030s"/></text>
-    <text x="165.6" y="26" opacity="0" xml:space="preserve">Tur<set attributeName="opacity" to="1" begin="10.580s;cycA.begin+10.580s" dur="0.030s"/></text>
-    <text x="165.6" y="26" opacity="0" xml:space="preserve">Tu<set attributeName="opacity" to="1" begin="10.610s;cycA.begin+10.610s" dur="0.030s"/></text>
-    <text x="165.6" y="26" opacity="0" xml:space="preserve">T<set attributeName="opacity" to="1" begin="10.640s;cycA.begin+10.640s" dur="0.030s"/></text>
-    <text x="165.6" y="26" opacity="0" xml:space="preserve">E<set attributeName="opacity" to="1" begin="11.100s;cycA.begin+11.100s" dur="0.075s"/></text>
-    <text x="165.6" y="26" opacity="0" xml:space="preserve">Ex<set attributeName="opacity" to="1" begin="11.175s;cycA.begin+11.175s" dur="0.075s"/></text>
-    <text x="165.6" y="26" opacity="0" xml:space="preserve">Exp<set attributeName="opacity" to="1" begin="11.250s;cycA.begin+11.250s" dur="0.075s"/></text>
-    <text x="165.6" y="26" opacity="0" xml:space="preserve">Expl<set attributeName="opacity" to="1" begin="11.325s;cycA.begin+11.325s" dur="0.075s"/></text>
-    <text x="165.6" y="26" opacity="0" xml:space="preserve">Explo<set attributeName="opacity" to="1" begin="11.400s;cycA.begin+11.400s" dur="0.075s"/></text>
-    <text x="165.6" y="26" opacity="0" xml:space="preserve">Explor<set attributeName="opacity" to="1" begin="11.475s;cycA.begin+11.475s" dur="0.075s"/></text>
-    <text x="165.6" y="26" opacity="0" xml:space="preserve">Explori<set attributeName="opacity" to="1" begin="11.550s;cycA.begin+11.550s" dur="0.075s"/></text>
-    <text x="165.6" y="26" opacity="0" xml:space="preserve">Explorin<set attributeName="opacity" to="1" begin="11.625s;cycA.begin+11.625s" dur="0.075s"/></text>
-    <text x="165.6" y="26" opacity="0" xml:space="preserve">Exploring<set attributeName="opacity" to="1" begin="11.700s;cycA.begin+11.700s" dur="0.075s"/></text>
-    <text x="165.6" y="26" opacity="0" xml:space="preserve">Exploring <set attributeName="opacity" to="1" begin="11.775s;cycA.begin+11.775s" dur="0.075s"/></text>
-    <text x="165.6" y="26" opacity="0" xml:space="preserve">Exploring t<set attributeName="opacity" to="1" begin="11.850s;cycA.begin+11.850s" dur="0.075s"/></text>
-    <text x="165.6" y="26" opacity="0" xml:space="preserve">Exploring th<set attributeName="opacity" to="1" begin="11.925s;cycA.begin+11.925s" dur="0.075s"/></text>
-    <text x="165.6" y="26" opacity="0" xml:space="preserve">Exploring the<set attributeName="opacity" to="1" begin="12.000s;cycA.begin+12.000s" dur="0.075s"/></text>
-    <text x="165.6" y="26" opacity="0" xml:space="preserve">Exploring the <set attributeName="opacity" to="1" begin="12.075s;cycA.begin+12.075s" dur="0.075s"/></text>
-    <text x="165.6" y="26" opacity="0" xml:space="preserve">Exploring the u<set attributeName="opacity" to="1" begin="12.150s;cycA.begin+12.150s" dur="0.075s"/></text>
-    <text x="165.6" y="26" opacity="0" xml:space="preserve">Exploring the un<set attributeName="opacity" to="1" begin="12.225s;cycA.begin+12.225s" dur="0.075s"/></text>
-    <text x="165.6" y="26" opacity="0" xml:space="preserve">Exploring the uni<set attributeName="opacity" to="1" begin="12.300s;cycA.begin+12.300s" dur="0.075s"/></text>
-    <text x="165.6" y="26" opacity="0" xml:space="preserve">Exploring the univ<set attributeName="opacity" to="1" begin="12.375s;cycA.begin+12.375s" dur="0.075s"/></text>
-    <text x="165.6" y="26" opacity="0" xml:space="preserve">Exploring the unive<set attributeName="opacity" to="1" begin="12.450s;cycA.begin+12.450s" dur="0.075s"/></text>
-    <text x="165.6" y="26" opacity="0" xml:space="preserve">Exploring the univer<set attributeName="opacity" to="1" begin="12.525s;cycA.begin+12.525s" dur="0.075s"/></text>
-    <text x="165.6" y="26" opacity="0" xml:space="preserve">Exploring the univers<set attributeName="opacity" to="1" begin="12.600s;cycA.begin+12.600s" dur="0.075s"/></text>
-    <text x="165.6" y="26" opacity="0" xml:space="preserve">Exploring the universe<set attributeName="opacity" to="1" begin="12.675s;cycA.begin+12.675s" dur="0.075s"/></text>
-    <text x="165.6" y="26" opacity="0" xml:space="preserve">Exploring the universe <set attributeName="opacity" to="1" begin="12.750s;cycA.begin+12.750s" dur="0.075s"/></text>
-    <text x="165.6" y="26" opacity="0" xml:space="preserve">Exploring the universe t<set attributeName="opacity" to="1" begin="12.825s;cycA.begin+12.825s" dur="0.075s"/></text>
-    <text x="165.6" y="26" opacity="0" xml:space="preserve">Exploring the universe th<set attributeName="opacity" to="1" begin="12.900s;cycA.begin+12.900s" dur="0.075s"/></text>
-    <text x="165.6" y="26" opacity="0" xml:space="preserve">Exploring the universe thr<set attributeName="opacity" to="1" begin="12.975s;cycA.begin+12.975s" dur="0.075s"/></text>
-    <text x="165.6" y="26" opacity="0" xml:space="preserve">Exploring the universe thro<set attributeName="opacity" to="1" begin="13.050s;cycA.begin+13.050s" dur="0.075s"/></text>
-    <text x="165.6" y="26" opacity="0" xml:space="preserve">Exploring the universe throu<set attributeName="opacity" to="1" begin="13.125s;cycA.begin+13.125s" dur="0.075s"/></text>
-    <text x="165.6" y="26" opacity="0" xml:space="preserve">Exploring the universe throug<set attributeName="opacity" to="1" begin="13.200s;cycA.begin+13.200s" dur="0.075s"/></text>
-    <text x="165.6" y="26" opacity="0" xml:space="preserve">Exploring the universe through<set attributeName="opacity" to="1" begin="13.275s;cycA.begin+13.275s" dur="0.075s"/></text>
-    <text x="165.6" y="26" opacity="0" xml:space="preserve">Exploring the universe through <set attributeName="opacity" to="1" begin="13.350s;cycA.begin+13.350s" dur="0.075s"/></text>
-    <text x="165.6" y="26" opacity="0" xml:space="preserve">Exploring the universe through c<set attributeName="opacity" to="1" begin="13.425s;cycA.begin+13.425s" dur="0.075s"/></text>
-    <text x="165.6" y="26" opacity="0" xml:space="preserve">Exploring the universe through co<set attributeName="opacity" to="1" begin="13.500s;cycA.begin+13.500s" dur="0.075s"/></text>
-    <text x="165.6" y="26" opacity="0" xml:space="preserve">Exploring the universe through cod<set attributeName="opacity" to="1" begin="13.575s;cycA.begin+13.575s" dur="0.075s"/></text>
-    <text x="165.6" y="26" opacity="0" xml:space="preserve">Exploring the universe through code<set attributeName="opacity" to="1" begin="13.650s;cycA.begin+13.650s" dur="0.075s"/></text>
-    <text x="165.6" y="26" opacity="0" xml:space="preserve">Exploring the universe through code.<set attributeName="opacity" to="1" begin="13.725s;cycA.begin+13.725s" dur="2.075s"/></text>
-    <text x="165.6" y="26" opacity="0" xml:space="preserve">Exploring the universe through code<set attributeName="opacity" to="1" begin="15.800s;cycA.begin+15.800s" dur="0.030s"/></text>
-    <text x="165.6" y="26" opacity="0" xml:space="preserve">Exploring the universe through cod<set attributeName="opacity" to="1" begin="15.830s;cycA.begin+15.830s" dur="0.030s"/></text>
-    <text x="165.6" y="26" opacity="0" xml:space="preserve">Exploring the universe through co<set attributeName="opacity" to="1" begin="15.860s;cycA.begin+15.860s" dur="0.030s"/></text>
-    <text x="165.6" y="26" opacity="0" xml:space="preserve">Exploring the universe through c<set attributeName="opacity" to="1" begin="15.890s;cycA.begin+15.890s" dur="0.030s"/></text>
-    <text x="165.6" y="26" opacity="0" xml:space="preserve">Exploring the universe through <set attributeName="opacity" to="1" begin="15.920s;cycA.begin+15.920s" dur="0.030s"/></text>
-    <text x="165.6" y="26" opacity="0" xml:space="preserve">Exploring the universe through<set attributeName="opacity" to="1" begin="15.950s;cycA.begin+15.950s" dur="0.030s"/></text>
-    <text x="165.6" y="26" opacity="0" xml:space="preserve">Exploring the universe throug<set attributeName="opacity" to="1" begin="15.980s;cycA.begin+15.980s" dur="0.030s"/></text>
-    <text x="165.6" y="26" opacity="0" xml:space="preserve">Exploring the universe throu<set attributeName="opacity" to="1" begin="16.010s;cycA.begin+16.010s" dur="0.030s"/></text>
-    <text x="165.6" y="26" opacity="0" xml:space="preserve">Exploring the universe thro<set attributeName="opacity" to="1" begin="16.040s;cycA.begin+16.040s" dur="0.030s"/></text>
-    <text x="165.6" y="26" opacity="0" xml:space="preserve">Exploring the universe thr<set attributeName="opacity" to="1" begin="16.070s;cycA.begin+16.070s" dur="0.030s"/></text>
-    <text x="165.6" y="26" opacity="0" xml:space="preserve">Exploring the universe th<set attributeName="opacity" to="1" begin="16.100s;cycA.begin+16.100s" dur="0.030s"/></text>
-    <text x="165.6" y="26" opacity="0" xml:space="preserve">Exploring the universe t<set attributeName="opacity" to="1" begin="16.130s;cycA.begin+16.130s" dur="0.030s"/></text>
-    <text x="165.6" y="26" opacity="0" xml:space="preserve">Exploring the universe <set attributeName="opacity" to="1" begin="16.160s;cycA.begin+16.160s" dur="0.030s"/></text>
-    <text x="165.6" y="26" opacity="0" xml:space="preserve">Exploring the universe<set attributeName="opacity" to="1" begin="16.190s;cycA.begin+16.190s" dur="0.030s"/></text>
-    <text x="165.6" y="26" opacity="0" xml:space="preserve">Exploring the univers<set attributeName="opacity" to="1" begin="16.220s;cycA.begin+16.220s" dur="0.030s"/></text>
-    <text x="165.6" y="26" opacity="0" xml:space="preserve">Exploring the univer<set attributeName="opacity" to="1" begin="16.250s;cycA.begin+16.250s" dur="0.030s"/></text>
-    <text x="165.6" y="26" opacity="0" xml:space="preserve">Exploring the unive<set attributeName="opacity" to="1" begin="16.280s;cycA.begin+16.280s" dur="0.030s"/></text>
-    <text x="165.6" y="26" opacity="0" xml:space="preserve">Exploring the univ<set attributeName="opacity" to="1" begin="16.310s;cycA.begin+16.310s" dur="0.030s"/></text>
-    <text x="165.6" y="26" opacity="0" xml:space="preserve">Exploring the uni<set attributeName="opacity" to="1" begin="16.340s;cycA.begin+16.340s" dur="0.030s"/></text>
-    <text x="165.6" y="26" opacity="0" xml:space="preserve">Exploring the un<set attributeName="opacity" to="1" begin="16.370s;cycA.begin+16.370s" dur="0.030s"/></text>
-    <text x="165.6" y="26" opacity="0" xml:space="preserve">Exploring the u<set attributeName="opacity" to="1" begin="16.400s;cycA.begin+16.400s" dur="0.030s"/></text>
-    <text x="165.6" y="26" opacity="0" xml:space="preserve">Exploring the <set attributeName="opacity" to="1" begin="16.430s;cycA.begin+16.430s" dur="0.030s"/></text>
-    <text x="165.6" y="26" opacity="0" xml:space="preserve">Exploring the<set attributeName="opacity" to="1" begin="16.460s;cycA.begin+16.460s" dur="0.030s"/></text>
-    <text x="165.6" y="26" opacity="0" xml:space="preserve">Exploring th<set attributeName="opacity" to="1" begin="16.490s;cycA.begin+16.490s" dur="0.030s"/></text>
-    <text x="165.6" y="26" opacity="0" xml:space="preserve">Exploring t<set attributeName="opacity" to="1" begin="16.520s;cycA.begin+16.520s" dur="0.030s"/></text>
-    <text x="165.6" y="26" opacity="0" xml:space="preserve">Exploring <set attributeName="opacity" to="1" begin="16.550s;cycA.begin+16.550s" dur="0.030s"/></text>
-    <text x="165.6" y="26" opacity="0" xml:space="preserve">Exploring<set attributeName="opacity" to="1" begin="16.580s;cycA.begin+16.580s" dur="0.030s"/></text>
-    <text x="165.6" y="26" opacity="0" xml:space="preserve">Explorin<set attributeName="opacity" to="1" begin="16.610s;cycA.begin+16.610s" dur="0.030s"/></text>
-    <text x="165.6" y="26" opacity="0" xml:space="preserve">Explori<set attributeName="opacity" to="1" begin="16.640s;cycA.begin+16.640s" dur="0.030s"/></text>
-    <text x="165.6" y="26" opacity="0" xml:space="preserve">Explor<set attributeName="opacity" to="1" begin="16.670s;cycA.begin+16.670s" dur="0.030s"/></text>
-    <text x="165.6" y="26" opacity="0" xml:space="preserve">Explo<set attributeName="opacity" to="1" begin="16.700s;cycA.begin+16.700s" dur="0.030s"/></text>
-    <text x="165.6" y="26" opacity="0" xml:space="preserve">Expl<set attributeName="opacity" to="1" begin="16.730s;cycA.begin+16.730s" dur="0.030s"/></text>
-    <text x="165.6" y="26" opacity="0" xml:space="preserve">Exp<set attributeName="opacity" to="1" begin="16.760s;cycA.begin+16.760s" dur="0.030s"/></text>
-    <text x="165.6" y="26" opacity="0" xml:space="preserve">Ex<set attributeName="opacity" to="1" begin="16.790s;cycA.begin+16.790s" dur="0.030s"/></text>
-    <text x="165.6" y="26" opacity="0" xml:space="preserve">E<set attributeName="opacity" to="1" begin="16.820s;cycA.begin+16.820s" dur="0.030s"/></text>
+  <g font-family="ui-monospace, SFMono-Regular, 'SF Mono', 'DejaVu Sans Mono', 'Liberation Mono', Menlo, Consolas, monospace" font-size="22" fill="#79C0FF">
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">F<set attributeName="opacity" to="1" begin="0.000s;cycA.begin+0.000s" dur="0.075s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">Fr<set attributeName="opacity" to="1" begin="0.075s;cycA.begin+0.075s" dur="0.075s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">Fro<set attributeName="opacity" to="1" begin="0.150s;cycA.begin+0.150s" dur="0.075s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">From<set attributeName="opacity" to="1" begin="0.225s;cycA.begin+0.225s" dur="0.075s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">From <set attributeName="opacity" to="1" begin="0.300s;cycA.begin+0.300s" dur="0.075s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">From r<set attributeName="opacity" to="1" begin="0.375s;cycA.begin+0.375s" dur="0.075s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">From re<set attributeName="opacity" to="1" begin="0.450s;cycA.begin+0.450s" dur="0.075s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">From req<set attributeName="opacity" to="1" begin="0.525s;cycA.begin+0.525s" dur="0.075s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">From requ<set attributeName="opacity" to="1" begin="0.600s;cycA.begin+0.600s" dur="0.075s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">From requi<set attributeName="opacity" to="1" begin="0.675s;cycA.begin+0.675s" dur="0.075s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">From requir<set attributeName="opacity" to="1" begin="0.750s;cycA.begin+0.750s" dur="0.075s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">From require<set attributeName="opacity" to="1" begin="0.825s;cycA.begin+0.825s" dur="0.075s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">From requirem<set attributeName="opacity" to="1" begin="0.900s;cycA.begin+0.900s" dur="0.075s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">From requireme<set attributeName="opacity" to="1" begin="0.975s;cycA.begin+0.975s" dur="0.075s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">From requiremen<set attributeName="opacity" to="1" begin="1.050s;cycA.begin+1.050s" dur="0.075s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">From requirement<set attributeName="opacity" to="1" begin="1.125s;cycA.begin+1.125s" dur="0.075s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">From requirements<set attributeName="opacity" to="1" begin="1.200s;cycA.begin+1.200s" dur="0.075s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">From requirements <set attributeName="opacity" to="1" begin="1.275s;cycA.begin+1.275s" dur="0.075s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">From requirements t<set attributeName="opacity" to="1" begin="1.350s;cycA.begin+1.350s" dur="0.075s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">From requirements to<set attributeName="opacity" to="1" begin="1.425s;cycA.begin+1.425s" dur="0.075s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">From requirements to <set attributeName="opacity" to="1" begin="1.500s;cycA.begin+1.500s" dur="0.075s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">From requirements to w<set attributeName="opacity" to="1" begin="1.575s;cycA.begin+1.575s" dur="0.075s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">From requirements to wo<set attributeName="opacity" to="1" begin="1.650s;cycA.begin+1.650s" dur="0.075s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">From requirements to wor<set attributeName="opacity" to="1" begin="1.725s;cycA.begin+1.725s" dur="0.075s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">From requirements to work<set attributeName="opacity" to="1" begin="1.800s;cycA.begin+1.800s" dur="0.075s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">From requirements to worki<set attributeName="opacity" to="1" begin="1.875s;cycA.begin+1.875s" dur="0.075s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">From requirements to workin<set attributeName="opacity" to="1" begin="1.950s;cycA.begin+1.950s" dur="0.075s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">From requirements to working<set attributeName="opacity" to="1" begin="2.025s;cycA.begin+2.025s" dur="0.075s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">From requirements to working <set attributeName="opacity" to="1" begin="2.100s;cycA.begin+2.100s" dur="0.075s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">From requirements to working s<set attributeName="opacity" to="1" begin="2.175s;cycA.begin+2.175s" dur="0.075s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">From requirements to working so<set attributeName="opacity" to="1" begin="2.250s;cycA.begin+2.250s" dur="0.075s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">From requirements to working sof<set attributeName="opacity" to="1" begin="2.325s;cycA.begin+2.325s" dur="0.075s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">From requirements to working soft<set attributeName="opacity" to="1" begin="2.400s;cycA.begin+2.400s" dur="0.075s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">From requirements to working softw<set attributeName="opacity" to="1" begin="2.475s;cycA.begin+2.475s" dur="0.075s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">From requirements to working softwa<set attributeName="opacity" to="1" begin="2.550s;cycA.begin+2.550s" dur="0.075s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">From requirements to working softwar<set attributeName="opacity" to="1" begin="2.625s;cycA.begin+2.625s" dur="0.075s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">From requirements to working software<set attributeName="opacity" to="1" begin="2.700s;cycA.begin+2.700s" dur="0.075s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">From requirements to working software.<set attributeName="opacity" to="1" begin="2.775s;cycA.begin+2.775s" dur="2.075s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">From requirements to working software<set attributeName="opacity" to="1" begin="4.850s;cycA.begin+4.850s" dur="0.030s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">From requirements to working softwar<set attributeName="opacity" to="1" begin="4.880s;cycA.begin+4.880s" dur="0.030s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">From requirements to working softwa<set attributeName="opacity" to="1" begin="4.910s;cycA.begin+4.910s" dur="0.030s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">From requirements to working softw<set attributeName="opacity" to="1" begin="4.940s;cycA.begin+4.940s" dur="0.030s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">From requirements to working soft<set attributeName="opacity" to="1" begin="4.970s;cycA.begin+4.970s" dur="0.030s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">From requirements to working sof<set attributeName="opacity" to="1" begin="5.000s;cycA.begin+5.000s" dur="0.030s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">From requirements to working so<set attributeName="opacity" to="1" begin="5.030s;cycA.begin+5.030s" dur="0.030s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">From requirements to working s<set attributeName="opacity" to="1" begin="5.060s;cycA.begin+5.060s" dur="0.030s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">From requirements to working <set attributeName="opacity" to="1" begin="5.090s;cycA.begin+5.090s" dur="0.030s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">From requirements to working<set attributeName="opacity" to="1" begin="5.120s;cycA.begin+5.120s" dur="0.030s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">From requirements to workin<set attributeName="opacity" to="1" begin="5.150s;cycA.begin+5.150s" dur="0.030s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">From requirements to worki<set attributeName="opacity" to="1" begin="5.180s;cycA.begin+5.180s" dur="0.030s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">From requirements to work<set attributeName="opacity" to="1" begin="5.210s;cycA.begin+5.210s" dur="0.030s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">From requirements to wor<set attributeName="opacity" to="1" begin="5.240s;cycA.begin+5.240s" dur="0.030s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">From requirements to wo<set attributeName="opacity" to="1" begin="5.270s;cycA.begin+5.270s" dur="0.030s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">From requirements to w<set attributeName="opacity" to="1" begin="5.300s;cycA.begin+5.300s" dur="0.030s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">From requirements to <set attributeName="opacity" to="1" begin="5.330s;cycA.begin+5.330s" dur="0.030s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">From requirements to<set attributeName="opacity" to="1" begin="5.360s;cycA.begin+5.360s" dur="0.030s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">From requirements t<set attributeName="opacity" to="1" begin="5.390s;cycA.begin+5.390s" dur="0.030s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">From requirements <set attributeName="opacity" to="1" begin="5.420s;cycA.begin+5.420s" dur="0.030s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">From requirements<set attributeName="opacity" to="1" begin="5.450s;cycA.begin+5.450s" dur="0.030s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">From requirement<set attributeName="opacity" to="1" begin="5.480s;cycA.begin+5.480s" dur="0.030s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">From requiremen<set attributeName="opacity" to="1" begin="5.510s;cycA.begin+5.510s" dur="0.030s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">From requireme<set attributeName="opacity" to="1" begin="5.540s;cycA.begin+5.540s" dur="0.030s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">From requirem<set attributeName="opacity" to="1" begin="5.570s;cycA.begin+5.570s" dur="0.030s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">From require<set attributeName="opacity" to="1" begin="5.600s;cycA.begin+5.600s" dur="0.030s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">From requir<set attributeName="opacity" to="1" begin="5.630s;cycA.begin+5.630s" dur="0.030s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">From requi<set attributeName="opacity" to="1" begin="5.660s;cycA.begin+5.660s" dur="0.030s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">From requ<set attributeName="opacity" to="1" begin="5.690s;cycA.begin+5.690s" dur="0.030s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">From req<set attributeName="opacity" to="1" begin="5.720s;cycA.begin+5.720s" dur="0.030s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">From re<set attributeName="opacity" to="1" begin="5.750s;cycA.begin+5.750s" dur="0.030s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">From r<set attributeName="opacity" to="1" begin="5.780s;cycA.begin+5.780s" dur="0.030s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">From <set attributeName="opacity" to="1" begin="5.810s;cycA.begin+5.810s" dur="0.030s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">From<set attributeName="opacity" to="1" begin="5.840s;cycA.begin+5.840s" dur="0.030s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">Fro<set attributeName="opacity" to="1" begin="5.870s;cycA.begin+5.870s" dur="0.030s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">Fr<set attributeName="opacity" to="1" begin="5.900s;cycA.begin+5.900s" dur="0.030s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">F<set attributeName="opacity" to="1" begin="5.930s;cycA.begin+5.930s" dur="0.030s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">E<set attributeName="opacity" to="1" begin="6.390s;cycA.begin+6.390s" dur="0.075s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">Ex<set attributeName="opacity" to="1" begin="6.465s;cycA.begin+6.465s" dur="0.075s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">Exp<set attributeName="opacity" to="1" begin="6.540s;cycA.begin+6.540s" dur="0.075s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">Expl<set attributeName="opacity" to="1" begin="6.615s;cycA.begin+6.615s" dur="0.075s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">Explo<set attributeName="opacity" to="1" begin="6.690s;cycA.begin+6.690s" dur="0.075s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">Explor<set attributeName="opacity" to="1" begin="6.765s;cycA.begin+6.765s" dur="0.075s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">Explori<set attributeName="opacity" to="1" begin="6.840s;cycA.begin+6.840s" dur="0.075s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">Explorin<set attributeName="opacity" to="1" begin="6.915s;cycA.begin+6.915s" dur="0.075s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">Exploring<set attributeName="opacity" to="1" begin="6.990s;cycA.begin+6.990s" dur="0.075s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">Exploring <set attributeName="opacity" to="1" begin="7.065s;cycA.begin+7.065s" dur="0.075s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">Exploring t<set attributeName="opacity" to="1" begin="7.140s;cycA.begin+7.140s" dur="0.075s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">Exploring th<set attributeName="opacity" to="1" begin="7.215s;cycA.begin+7.215s" dur="0.075s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">Exploring the<set attributeName="opacity" to="1" begin="7.290s;cycA.begin+7.290s" dur="0.075s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">Exploring the <set attributeName="opacity" to="1" begin="7.365s;cycA.begin+7.365s" dur="0.075s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">Exploring the c<set attributeName="opacity" to="1" begin="7.440s;cycA.begin+7.440s" dur="0.075s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">Exploring the co<set attributeName="opacity" to="1" begin="7.515s;cycA.begin+7.515s" dur="0.075s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">Exploring the cos<set attributeName="opacity" to="1" begin="7.590s;cycA.begin+7.590s" dur="0.075s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">Exploring the cosm<set attributeName="opacity" to="1" begin="7.665s;cycA.begin+7.665s" dur="0.075s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">Exploring the cosmo<set attributeName="opacity" to="1" begin="7.740s;cycA.begin+7.740s" dur="0.075s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">Exploring the cosmos<set attributeName="opacity" to="1" begin="7.815s;cycA.begin+7.815s" dur="0.075s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">Exploring the cosmos <set attributeName="opacity" to="1" begin="7.890s;cycA.begin+7.890s" dur="0.075s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">Exploring the cosmos t<set attributeName="opacity" to="1" begin="7.965s;cycA.begin+7.965s" dur="0.075s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">Exploring the cosmos th<set attributeName="opacity" to="1" begin="8.040s;cycA.begin+8.040s" dur="0.075s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">Exploring the cosmos thr<set attributeName="opacity" to="1" begin="8.115s;cycA.begin+8.115s" dur="0.075s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">Exploring the cosmos thro<set attributeName="opacity" to="1" begin="8.190s;cycA.begin+8.190s" dur="0.075s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">Exploring the cosmos throu<set attributeName="opacity" to="1" begin="8.265s;cycA.begin+8.265s" dur="0.075s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">Exploring the cosmos throug<set attributeName="opacity" to="1" begin="8.340s;cycA.begin+8.340s" dur="0.075s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">Exploring the cosmos through<set attributeName="opacity" to="1" begin="8.415s;cycA.begin+8.415s" dur="0.075s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">Exploring the cosmos through <set attributeName="opacity" to="1" begin="8.490s;cycA.begin+8.490s" dur="0.075s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">Exploring the cosmos through c<set attributeName="opacity" to="1" begin="8.565s;cycA.begin+8.565s" dur="0.075s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">Exploring the cosmos through co<set attributeName="opacity" to="1" begin="8.640s;cycA.begin+8.640s" dur="0.075s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">Exploring the cosmos through cod<set attributeName="opacity" to="1" begin="8.715s;cycA.begin+8.715s" dur="0.075s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">Exploring the cosmos through code<set attributeName="opacity" to="1" begin="8.790s;cycA.begin+8.790s" dur="0.075s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">Exploring the cosmos through code.<set attributeName="opacity" to="1" begin="8.865s;cycA.begin+8.865s" dur="2.075s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">Exploring the cosmos through code<set attributeName="opacity" to="1" begin="10.940s;cycA.begin+10.940s" dur="0.030s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">Exploring the cosmos through cod<set attributeName="opacity" to="1" begin="10.970s;cycA.begin+10.970s" dur="0.030s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">Exploring the cosmos through co<set attributeName="opacity" to="1" begin="11.000s;cycA.begin+11.000s" dur="0.030s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">Exploring the cosmos through c<set attributeName="opacity" to="1" begin="11.030s;cycA.begin+11.030s" dur="0.030s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">Exploring the cosmos through <set attributeName="opacity" to="1" begin="11.060s;cycA.begin+11.060s" dur="0.030s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">Exploring the cosmos through<set attributeName="opacity" to="1" begin="11.090s;cycA.begin+11.090s" dur="0.030s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">Exploring the cosmos throug<set attributeName="opacity" to="1" begin="11.120s;cycA.begin+11.120s" dur="0.030s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">Exploring the cosmos throu<set attributeName="opacity" to="1" begin="11.150s;cycA.begin+11.150s" dur="0.030s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">Exploring the cosmos thro<set attributeName="opacity" to="1" begin="11.180s;cycA.begin+11.180s" dur="0.030s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">Exploring the cosmos thr<set attributeName="opacity" to="1" begin="11.210s;cycA.begin+11.210s" dur="0.030s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">Exploring the cosmos th<set attributeName="opacity" to="1" begin="11.240s;cycA.begin+11.240s" dur="0.030s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">Exploring the cosmos t<set attributeName="opacity" to="1" begin="11.270s;cycA.begin+11.270s" dur="0.030s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">Exploring the cosmos <set attributeName="opacity" to="1" begin="11.300s;cycA.begin+11.300s" dur="0.030s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">Exploring the cosmos<set attributeName="opacity" to="1" begin="11.330s;cycA.begin+11.330s" dur="0.030s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">Exploring the cosmo<set attributeName="opacity" to="1" begin="11.360s;cycA.begin+11.360s" dur="0.030s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">Exploring the cosm<set attributeName="opacity" to="1" begin="11.390s;cycA.begin+11.390s" dur="0.030s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">Exploring the cos<set attributeName="opacity" to="1" begin="11.420s;cycA.begin+11.420s" dur="0.030s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">Exploring the co<set attributeName="opacity" to="1" begin="11.450s;cycA.begin+11.450s" dur="0.030s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">Exploring the c<set attributeName="opacity" to="1" begin="11.480s;cycA.begin+11.480s" dur="0.030s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">Exploring the <set attributeName="opacity" to="1" begin="11.510s;cycA.begin+11.510s" dur="0.030s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">Exploring the<set attributeName="opacity" to="1" begin="11.540s;cycA.begin+11.540s" dur="0.030s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">Exploring th<set attributeName="opacity" to="1" begin="11.570s;cycA.begin+11.570s" dur="0.030s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">Exploring t<set attributeName="opacity" to="1" begin="11.600s;cycA.begin+11.600s" dur="0.030s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">Exploring <set attributeName="opacity" to="1" begin="11.630s;cycA.begin+11.630s" dur="0.030s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">Exploring<set attributeName="opacity" to="1" begin="11.660s;cycA.begin+11.660s" dur="0.030s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">Explorin<set attributeName="opacity" to="1" begin="11.690s;cycA.begin+11.690s" dur="0.030s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">Explori<set attributeName="opacity" to="1" begin="11.720s;cycA.begin+11.720s" dur="0.030s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">Explor<set attributeName="opacity" to="1" begin="11.750s;cycA.begin+11.750s" dur="0.030s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">Explo<set attributeName="opacity" to="1" begin="11.780s;cycA.begin+11.780s" dur="0.030s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">Expl<set attributeName="opacity" to="1" begin="11.810s;cycA.begin+11.810s" dur="0.030s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">Exp<set attributeName="opacity" to="1" begin="11.840s;cycA.begin+11.840s" dur="0.030s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">Ex<set attributeName="opacity" to="1" begin="11.870s;cycA.begin+11.870s" dur="0.030s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">E<set attributeName="opacity" to="1" begin="11.900s;cycA.begin+11.900s" dur="0.030s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">P<set attributeName="opacity" to="1" begin="12.360s;cycA.begin+12.360s" dur="0.075s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">Py<set attributeName="opacity" to="1" begin="12.435s;cycA.begin+12.435s" dur="0.075s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">Pyt<set attributeName="opacity" to="1" begin="12.510s;cycA.begin+12.510s" dur="0.075s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">Pyth<set attributeName="opacity" to="1" begin="12.585s;cycA.begin+12.585s" dur="0.075s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">Pytho<set attributeName="opacity" to="1" begin="12.660s;cycA.begin+12.660s" dur="0.075s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">Python<set attributeName="opacity" to="1" begin="12.735s;cycA.begin+12.735s" dur="0.075s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">Python,<set attributeName="opacity" to="1" begin="12.810s;cycA.begin+12.810s" dur="0.075s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">Python, <set attributeName="opacity" to="1" begin="12.885s;cycA.begin+12.885s" dur="0.075s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">Python, i<set attributeName="opacity" to="1" begin="12.960s;cycA.begin+12.960s" dur="0.075s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">Python, in<set attributeName="opacity" to="1" begin="13.035s;cycA.begin+13.035s" dur="0.075s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">Python, int<set attributeName="opacity" to="1" begin="13.110s;cycA.begin+13.110s" dur="0.075s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">Python, inte<set attributeName="opacity" to="1" begin="13.185s;cycA.begin+13.185s" dur="0.075s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">Python, inter<set attributeName="opacity" to="1" begin="13.260s;cycA.begin+13.260s" dur="0.075s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">Python, interf<set attributeName="opacity" to="1" begin="13.335s;cycA.begin+13.335s" dur="0.075s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">Python, interfa<set attributeName="opacity" to="1" begin="13.410s;cycA.begin+13.410s" dur="0.075s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">Python, interfac<set attributeName="opacity" to="1" begin="13.485s;cycA.begin+13.485s" dur="0.075s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">Python, interface<set attributeName="opacity" to="1" begin="13.560s;cycA.begin+13.560s" dur="0.075s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">Python, interfaces<set attributeName="opacity" to="1" begin="13.635s;cycA.begin+13.635s" dur="0.075s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">Python, interfaces <set attributeName="opacity" to="1" begin="13.710s;cycA.begin+13.710s" dur="0.075s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">Python, interfaces &amp;<set attributeName="opacity" to="1" begin="13.785s;cycA.begin+13.785s" dur="0.075s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">Python, interfaces &amp; <set attributeName="opacity" to="1" begin="13.860s;cycA.begin+13.860s" dur="0.075s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">Python, interfaces &amp; c<set attributeName="opacity" to="1" begin="13.935s;cycA.begin+13.935s" dur="0.075s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">Python, interfaces &amp; cu<set attributeName="opacity" to="1" begin="14.010s;cycA.begin+14.010s" dur="0.075s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">Python, interfaces &amp; cur<set attributeName="opacity" to="1" begin="14.085s;cycA.begin+14.085s" dur="0.075s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">Python, interfaces &amp; curi<set attributeName="opacity" to="1" begin="14.160s;cycA.begin+14.160s" dur="0.075s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">Python, interfaces &amp; curio<set attributeName="opacity" to="1" begin="14.235s;cycA.begin+14.235s" dur="0.075s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">Python, interfaces &amp; curiou<set attributeName="opacity" to="1" begin="14.310s;cycA.begin+14.310s" dur="0.075s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">Python, interfaces &amp; curious<set attributeName="opacity" to="1" begin="14.385s;cycA.begin+14.385s" dur="0.075s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">Python, interfaces &amp; curious <set attributeName="opacity" to="1" begin="14.460s;cycA.begin+14.460s" dur="0.075s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">Python, interfaces &amp; curious q<set attributeName="opacity" to="1" begin="14.535s;cycA.begin+14.535s" dur="0.075s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">Python, interfaces &amp; curious qu<set attributeName="opacity" to="1" begin="14.610s;cycA.begin+14.610s" dur="0.075s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">Python, interfaces &amp; curious que<set attributeName="opacity" to="1" begin="14.685s;cycA.begin+14.685s" dur="0.075s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">Python, interfaces &amp; curious ques<set attributeName="opacity" to="1" begin="14.760s;cycA.begin+14.760s" dur="0.075s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">Python, interfaces &amp; curious quest<set attributeName="opacity" to="1" begin="14.835s;cycA.begin+14.835s" dur="0.075s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">Python, interfaces &amp; curious questi<set attributeName="opacity" to="1" begin="14.910s;cycA.begin+14.910s" dur="0.075s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">Python, interfaces &amp; curious questio<set attributeName="opacity" to="1" begin="14.985s;cycA.begin+14.985s" dur="0.075s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">Python, interfaces &amp; curious question<set attributeName="opacity" to="1" begin="15.060s;cycA.begin+15.060s" dur="0.075s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">Python, interfaces &amp; curious questions<set attributeName="opacity" to="1" begin="15.135s;cycA.begin+15.135s" dur="0.075s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">Python, interfaces &amp; curious questions.<set attributeName="opacity" to="1" begin="15.210s;cycA.begin+15.210s" dur="2.075s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">Python, interfaces &amp; curious questions<set attributeName="opacity" to="1" begin="17.285s;cycA.begin+17.285s" dur="0.030s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">Python, interfaces &amp; curious question<set attributeName="opacity" to="1" begin="17.315s;cycA.begin+17.315s" dur="0.030s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">Python, interfaces &amp; curious questio<set attributeName="opacity" to="1" begin="17.345s;cycA.begin+17.345s" dur="0.030s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">Python, interfaces &amp; curious questi<set attributeName="opacity" to="1" begin="17.375s;cycA.begin+17.375s" dur="0.030s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">Python, interfaces &amp; curious quest<set attributeName="opacity" to="1" begin="17.405s;cycA.begin+17.405s" dur="0.030s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">Python, interfaces &amp; curious ques<set attributeName="opacity" to="1" begin="17.435s;cycA.begin+17.435s" dur="0.030s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">Python, interfaces &amp; curious que<set attributeName="opacity" to="1" begin="17.465s;cycA.begin+17.465s" dur="0.030s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">Python, interfaces &amp; curious qu<set attributeName="opacity" to="1" begin="17.495s;cycA.begin+17.495s" dur="0.030s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">Python, interfaces &amp; curious q<set attributeName="opacity" to="1" begin="17.525s;cycA.begin+17.525s" dur="0.030s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">Python, interfaces &amp; curious <set attributeName="opacity" to="1" begin="17.555s;cycA.begin+17.555s" dur="0.030s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">Python, interfaces &amp; curious<set attributeName="opacity" to="1" begin="17.585s;cycA.begin+17.585s" dur="0.030s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">Python, interfaces &amp; curiou<set attributeName="opacity" to="1" begin="17.615s;cycA.begin+17.615s" dur="0.030s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">Python, interfaces &amp; curio<set attributeName="opacity" to="1" begin="17.645s;cycA.begin+17.645s" dur="0.030s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">Python, interfaces &amp; curi<set attributeName="opacity" to="1" begin="17.675s;cycA.begin+17.675s" dur="0.030s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">Python, interfaces &amp; cur<set attributeName="opacity" to="1" begin="17.705s;cycA.begin+17.705s" dur="0.030s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">Python, interfaces &amp; cu<set attributeName="opacity" to="1" begin="17.735s;cycA.begin+17.735s" dur="0.030s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">Python, interfaces &amp; c<set attributeName="opacity" to="1" begin="17.765s;cycA.begin+17.765s" dur="0.030s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">Python, interfaces &amp; <set attributeName="opacity" to="1" begin="17.795s;cycA.begin+17.795s" dur="0.030s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">Python, interfaces &amp;<set attributeName="opacity" to="1" begin="17.825s;cycA.begin+17.825s" dur="0.030s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">Python, interfaces <set attributeName="opacity" to="1" begin="17.855s;cycA.begin+17.855s" dur="0.030s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">Python, interfaces<set attributeName="opacity" to="1" begin="17.885s;cycA.begin+17.885s" dur="0.030s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">Python, interface<set attributeName="opacity" to="1" begin="17.915s;cycA.begin+17.915s" dur="0.030s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">Python, interfac<set attributeName="opacity" to="1" begin="17.945s;cycA.begin+17.945s" dur="0.030s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">Python, interfa<set attributeName="opacity" to="1" begin="17.975s;cycA.begin+17.975s" dur="0.030s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">Python, interf<set attributeName="opacity" to="1" begin="18.005s;cycA.begin+18.005s" dur="0.030s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">Python, inter<set attributeName="opacity" to="1" begin="18.035s;cycA.begin+18.035s" dur="0.030s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">Python, inte<set attributeName="opacity" to="1" begin="18.065s;cycA.begin+18.065s" dur="0.030s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">Python, int<set attributeName="opacity" to="1" begin="18.095s;cycA.begin+18.095s" dur="0.030s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">Python, in<set attributeName="opacity" to="1" begin="18.125s;cycA.begin+18.125s" dur="0.030s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">Python, i<set attributeName="opacity" to="1" begin="18.155s;cycA.begin+18.155s" dur="0.030s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">Python, <set attributeName="opacity" to="1" begin="18.185s;cycA.begin+18.185s" dur="0.030s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">Python,<set attributeName="opacity" to="1" begin="18.215s;cycA.begin+18.215s" dur="0.030s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">Python<set attributeName="opacity" to="1" begin="18.245s;cycA.begin+18.245s" dur="0.030s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">Pytho<set attributeName="opacity" to="1" begin="18.275s;cycA.begin+18.275s" dur="0.030s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">Pyth<set attributeName="opacity" to="1" begin="18.305s;cycA.begin+18.305s" dur="0.030s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">Pyt<set attributeName="opacity" to="1" begin="18.335s;cycA.begin+18.335s" dur="0.030s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">Py<set attributeName="opacity" to="1" begin="18.365s;cycA.begin+18.365s" dur="0.030s"/></text>
+    <text x="62.6" y="31" opacity="0" xml:space="preserve">P<set attributeName="opacity" to="1" begin="18.395s;cycA.begin+18.395s" dur="0.030s"/></text>
   </g>
 
   <rect id="cyc" width="0" height="0" fill="none" opacity="0">
     <animate id="cycA" attributeName="width" from="0" to="0"
-             begin="0s;cycA.end" dur="17.280s" repeatCount="1"/>
+             begin="0s;cycA.end" dur="18.855s" repeatCount="1"/>
   </rect>
 
   <!-- Caret -->
-  <rect y="29" width="10.8" height="2" rx="1" fill="#8B9DDB" x="167.1">
-      <set attributeName="x" to="177.9" begin="0.000s;cycA.begin+0.000s" dur="0.075s"/>
-      <set attributeName="x" to="188.7" begin="0.075s;cycA.begin+0.075s" dur="0.075s"/>
-      <set attributeName="x" to="199.5" begin="0.150s;cycA.begin+0.150s" dur="0.075s"/>
-      <set attributeName="x" to="210.3" begin="0.225s;cycA.begin+0.225s" dur="0.075s"/>
-      <set attributeName="x" to="221.1" begin="0.300s;cycA.begin+0.300s" dur="0.075s"/>
-      <set attributeName="x" to="231.9" begin="0.375s;cycA.begin+0.375s" dur="0.075s"/>
-      <set attributeName="x" to="242.7" begin="0.450s;cycA.begin+0.450s" dur="0.075s"/>
-      <set attributeName="x" to="253.5" begin="0.525s;cycA.begin+0.525s" dur="0.075s"/>
-      <set attributeName="x" to="264.3" begin="0.600s;cycA.begin+0.600s" dur="0.075s"/>
-      <set attributeName="x" to="275.1" begin="0.675s;cycA.begin+0.675s" dur="0.075s"/>
-      <set attributeName="x" to="285.9" begin="0.750s;cycA.begin+0.750s" dur="0.075s"/>
-      <set attributeName="x" to="296.7" begin="0.825s;cycA.begin+0.825s" dur="0.075s"/>
-      <set attributeName="x" to="307.5" begin="0.900s;cycA.begin+0.900s" dur="0.075s"/>
-      <set attributeName="x" to="318.3" begin="0.975s;cycA.begin+0.975s" dur="0.075s"/>
-      <set attributeName="x" to="329.1" begin="1.050s;cycA.begin+1.050s" dur="0.075s"/>
-      <set attributeName="x" to="339.9" begin="1.125s;cycA.begin+1.125s" dur="0.075s"/>
-      <set attributeName="x" to="350.7" begin="1.200s;cycA.begin+1.200s" dur="0.075s"/>
-      <set attributeName="x" to="361.5" begin="1.275s;cycA.begin+1.275s" dur="0.075s"/>
-      <set attributeName="x" to="372.3" begin="1.350s;cycA.begin+1.350s" dur="0.075s"/>
-      <set attributeName="x" to="383.1" begin="1.425s;cycA.begin+1.425s" dur="0.075s"/>
-      <set attributeName="x" to="393.9" begin="1.500s;cycA.begin+1.500s" dur="0.075s"/>
-      <set attributeName="x" to="404.7" begin="1.575s;cycA.begin+1.575s" dur="0.075s"/>
-      <set attributeName="x" to="415.5" begin="1.650s;cycA.begin+1.650s" dur="0.075s"/>
-      <set attributeName="x" to="426.3" begin="1.725s;cycA.begin+1.725s" dur="0.075s"/>
-      <set attributeName="x" to="437.1" begin="1.800s;cycA.begin+1.800s" dur="0.075s"/>
-      <set attributeName="x" to="447.9" begin="1.875s;cycA.begin+1.875s" dur="0.075s"/>
-      <set attributeName="x" to="458.7" begin="1.950s;cycA.begin+1.950s" dur="0.075s"/>
-      <set attributeName="x" to="469.5" begin="2.025s;cycA.begin+2.025s" dur="0.075s"/>
-      <set attributeName="x" to="480.3" begin="2.100s;cycA.begin+2.100s" dur="0.075s"/>
-      <set attributeName="x" to="491.1" begin="2.175s;cycA.begin+2.175s" dur="0.075s"/>
-      <set attributeName="x" to="501.9" begin="2.250s;cycA.begin+2.250s" dur="2.075s"/>
-      <set attributeName="x" to="491.1" begin="4.325s;cycA.begin+4.325s" dur="0.030s"/>
-      <set attributeName="x" to="480.3" begin="4.355s;cycA.begin+4.355s" dur="0.030s"/>
-      <set attributeName="x" to="469.5" begin="4.385s;cycA.begin+4.385s" dur="0.030s"/>
-      <set attributeName="x" to="458.7" begin="4.415s;cycA.begin+4.415s" dur="0.030s"/>
-      <set attributeName="x" to="447.9" begin="4.445s;cycA.begin+4.445s" dur="0.030s"/>
-      <set attributeName="x" to="437.1" begin="4.475s;cycA.begin+4.475s" dur="0.030s"/>
-      <set attributeName="x" to="426.3" begin="4.505s;cycA.begin+4.505s" dur="0.030s"/>
-      <set attributeName="x" to="415.5" begin="4.535s;cycA.begin+4.535s" dur="0.030s"/>
-      <set attributeName="x" to="404.7" begin="4.565s;cycA.begin+4.565s" dur="0.030s"/>
-      <set attributeName="x" to="393.9" begin="4.595s;cycA.begin+4.595s" dur="0.030s"/>
-      <set attributeName="x" to="383.1" begin="4.625s;cycA.begin+4.625s" dur="0.030s"/>
-      <set attributeName="x" to="372.3" begin="4.655s;cycA.begin+4.655s" dur="0.030s"/>
-      <set attributeName="x" to="361.5" begin="4.685s;cycA.begin+4.685s" dur="0.030s"/>
-      <set attributeName="x" to="350.7" begin="4.715s;cycA.begin+4.715s" dur="0.030s"/>
-      <set attributeName="x" to="339.9" begin="4.745s;cycA.begin+4.745s" dur="0.030s"/>
-      <set attributeName="x" to="329.1" begin="4.775s;cycA.begin+4.775s" dur="0.030s"/>
-      <set attributeName="x" to="318.3" begin="4.805s;cycA.begin+4.805s" dur="0.030s"/>
-      <set attributeName="x" to="307.5" begin="4.835s;cycA.begin+4.835s" dur="0.030s"/>
-      <set attributeName="x" to="296.7" begin="4.865s;cycA.begin+4.865s" dur="0.030s"/>
-      <set attributeName="x" to="285.9" begin="4.895s;cycA.begin+4.895s" dur="0.030s"/>
-      <set attributeName="x" to="275.1" begin="4.925s;cycA.begin+4.925s" dur="0.030s"/>
-      <set attributeName="x" to="264.3" begin="4.955s;cycA.begin+4.955s" dur="0.030s"/>
-      <set attributeName="x" to="253.5" begin="4.985s;cycA.begin+4.985s" dur="0.030s"/>
-      <set attributeName="x" to="242.7" begin="5.015s;cycA.begin+5.015s" dur="0.030s"/>
-      <set attributeName="x" to="231.9" begin="5.045s;cycA.begin+5.045s" dur="0.030s"/>
-      <set attributeName="x" to="221.1" begin="5.075s;cycA.begin+5.075s" dur="0.030s"/>
-      <set attributeName="x" to="210.3" begin="5.105s;cycA.begin+5.105s" dur="0.030s"/>
-      <set attributeName="x" to="199.5" begin="5.135s;cycA.begin+5.135s" dur="0.030s"/>
-      <set attributeName="x" to="188.7" begin="5.165s;cycA.begin+5.165s" dur="0.030s"/>
-      <set attributeName="x" to="177.9" begin="5.195s;cycA.begin+5.195s" dur="0.030s"/>
-      <set attributeName="x" to="167.1" begin="5.225s;cycA.begin+5.225s" dur="0.430s"/>
-      <set attributeName="x" to="177.9" begin="5.655s;cycA.begin+5.655s" dur="0.075s"/>
-      <set attributeName="x" to="188.7" begin="5.730s;cycA.begin+5.730s" dur="0.075s"/>
-      <set attributeName="x" to="199.5" begin="5.805s;cycA.begin+5.805s" dur="0.075s"/>
-      <set attributeName="x" to="210.3" begin="5.880s;cycA.begin+5.880s" dur="0.075s"/>
-      <set attributeName="x" to="221.1" begin="5.955s;cycA.begin+5.955s" dur="0.075s"/>
-      <set attributeName="x" to="231.9" begin="6.030s;cycA.begin+6.030s" dur="0.075s"/>
-      <set attributeName="x" to="242.7" begin="6.105s;cycA.begin+6.105s" dur="0.075s"/>
-      <set attributeName="x" to="253.5" begin="6.180s;cycA.begin+6.180s" dur="0.075s"/>
-      <set attributeName="x" to="264.3" begin="6.255s;cycA.begin+6.255s" dur="0.075s"/>
-      <set attributeName="x" to="275.1" begin="6.330s;cycA.begin+6.330s" dur="0.075s"/>
-      <set attributeName="x" to="285.9" begin="6.405s;cycA.begin+6.405s" dur="0.075s"/>
-      <set attributeName="x" to="296.7" begin="6.480s;cycA.begin+6.480s" dur="0.075s"/>
-      <set attributeName="x" to="307.5" begin="6.555s;cycA.begin+6.555s" dur="0.075s"/>
-      <set attributeName="x" to="318.3" begin="6.630s;cycA.begin+6.630s" dur="0.075s"/>
-      <set attributeName="x" to="329.1" begin="6.705s;cycA.begin+6.705s" dur="0.075s"/>
-      <set attributeName="x" to="339.9" begin="6.780s;cycA.begin+6.780s" dur="0.075s"/>
-      <set attributeName="x" to="350.7" begin="6.855s;cycA.begin+6.855s" dur="0.075s"/>
-      <set attributeName="x" to="361.5" begin="6.930s;cycA.begin+6.930s" dur="0.075s"/>
-      <set attributeName="x" to="372.3" begin="7.005s;cycA.begin+7.005s" dur="0.075s"/>
-      <set attributeName="x" to="383.1" begin="7.080s;cycA.begin+7.080s" dur="0.075s"/>
-      <set attributeName="x" to="393.9" begin="7.155s;cycA.begin+7.155s" dur="0.075s"/>
-      <set attributeName="x" to="404.7" begin="7.230s;cycA.begin+7.230s" dur="0.075s"/>
-      <set attributeName="x" to="415.5" begin="7.305s;cycA.begin+7.305s" dur="0.075s"/>
-      <set attributeName="x" to="426.3" begin="7.380s;cycA.begin+7.380s" dur="0.075s"/>
-      <set attributeName="x" to="437.1" begin="7.455s;cycA.begin+7.455s" dur="0.075s"/>
-      <set attributeName="x" to="447.9" begin="7.530s;cycA.begin+7.530s" dur="0.075s"/>
-      <set attributeName="x" to="458.7" begin="7.605s;cycA.begin+7.605s" dur="0.075s"/>
-      <set attributeName="x" to="469.5" begin="7.680s;cycA.begin+7.680s" dur="0.075s"/>
-      <set attributeName="x" to="480.3" begin="7.755s;cycA.begin+7.755s" dur="2.075s"/>
-      <set attributeName="x" to="469.5" begin="9.830s;cycA.begin+9.830s" dur="0.030s"/>
-      <set attributeName="x" to="458.7" begin="9.860s;cycA.begin+9.860s" dur="0.030s"/>
-      <set attributeName="x" to="447.9" begin="9.890s;cycA.begin+9.890s" dur="0.030s"/>
-      <set attributeName="x" to="437.1" begin="9.920s;cycA.begin+9.920s" dur="0.030s"/>
-      <set attributeName="x" to="426.3" begin="9.950s;cycA.begin+9.950s" dur="0.030s"/>
-      <set attributeName="x" to="415.5" begin="9.980s;cycA.begin+9.980s" dur="0.030s"/>
-      <set attributeName="x" to="404.7" begin="10.010s;cycA.begin+10.010s" dur="0.030s"/>
-      <set attributeName="x" to="393.9" begin="10.040s;cycA.begin+10.040s" dur="0.030s"/>
-      <set attributeName="x" to="383.1" begin="10.070s;cycA.begin+10.070s" dur="0.030s"/>
-      <set attributeName="x" to="372.3" begin="10.100s;cycA.begin+10.100s" dur="0.030s"/>
-      <set attributeName="x" to="361.5" begin="10.130s;cycA.begin+10.130s" dur="0.030s"/>
-      <set attributeName="x" to="350.7" begin="10.160s;cycA.begin+10.160s" dur="0.030s"/>
-      <set attributeName="x" to="339.9" begin="10.190s;cycA.begin+10.190s" dur="0.030s"/>
-      <set attributeName="x" to="329.1" begin="10.220s;cycA.begin+10.220s" dur="0.030s"/>
-      <set attributeName="x" to="318.3" begin="10.250s;cycA.begin+10.250s" dur="0.030s"/>
-      <set attributeName="x" to="307.5" begin="10.280s;cycA.begin+10.280s" dur="0.030s"/>
-      <set attributeName="x" to="296.7" begin="10.310s;cycA.begin+10.310s" dur="0.030s"/>
-      <set attributeName="x" to="285.9" begin="10.340s;cycA.begin+10.340s" dur="0.030s"/>
-      <set attributeName="x" to="275.1" begin="10.370s;cycA.begin+10.370s" dur="0.030s"/>
-      <set attributeName="x" to="264.3" begin="10.400s;cycA.begin+10.400s" dur="0.030s"/>
-      <set attributeName="x" to="253.5" begin="10.430s;cycA.begin+10.430s" dur="0.030s"/>
-      <set attributeName="x" to="242.7" begin="10.460s;cycA.begin+10.460s" dur="0.030s"/>
-      <set attributeName="x" to="231.9" begin="10.490s;cycA.begin+10.490s" dur="0.030s"/>
-      <set attributeName="x" to="221.1" begin="10.520s;cycA.begin+10.520s" dur="0.030s"/>
-      <set attributeName="x" to="210.3" begin="10.550s;cycA.begin+10.550s" dur="0.030s"/>
-      <set attributeName="x" to="199.5" begin="10.580s;cycA.begin+10.580s" dur="0.030s"/>
-      <set attributeName="x" to="188.7" begin="10.610s;cycA.begin+10.610s" dur="0.030s"/>
-      <set attributeName="x" to="177.9" begin="10.640s;cycA.begin+10.640s" dur="0.030s"/>
-      <set attributeName="x" to="167.1" begin="10.670s;cycA.begin+10.670s" dur="0.430s"/>
-      <set attributeName="x" to="177.9" begin="11.100s;cycA.begin+11.100s" dur="0.075s"/>
-      <set attributeName="x" to="188.7" begin="11.175s;cycA.begin+11.175s" dur="0.075s"/>
-      <set attributeName="x" to="199.5" begin="11.250s;cycA.begin+11.250s" dur="0.075s"/>
-      <set attributeName="x" to="210.3" begin="11.325s;cycA.begin+11.325s" dur="0.075s"/>
-      <set attributeName="x" to="221.1" begin="11.400s;cycA.begin+11.400s" dur="0.075s"/>
-      <set attributeName="x" to="231.9" begin="11.475s;cycA.begin+11.475s" dur="0.075s"/>
-      <set attributeName="x" to="242.7" begin="11.550s;cycA.begin+11.550s" dur="0.075s"/>
-      <set attributeName="x" to="253.5" begin="11.625s;cycA.begin+11.625s" dur="0.075s"/>
-      <set attributeName="x" to="264.3" begin="11.700s;cycA.begin+11.700s" dur="0.075s"/>
-      <set attributeName="x" to="275.1" begin="11.775s;cycA.begin+11.775s" dur="0.075s"/>
-      <set attributeName="x" to="285.9" begin="11.850s;cycA.begin+11.850s" dur="0.075s"/>
-      <set attributeName="x" to="296.7" begin="11.925s;cycA.begin+11.925s" dur="0.075s"/>
-      <set attributeName="x" to="307.5" begin="12.000s;cycA.begin+12.000s" dur="0.075s"/>
-      <set attributeName="x" to="318.3" begin="12.075s;cycA.begin+12.075s" dur="0.075s"/>
-      <set attributeName="x" to="329.1" begin="12.150s;cycA.begin+12.150s" dur="0.075s"/>
-      <set attributeName="x" to="339.9" begin="12.225s;cycA.begin+12.225s" dur="0.075s"/>
-      <set attributeName="x" to="350.7" begin="12.300s;cycA.begin+12.300s" dur="0.075s"/>
-      <set attributeName="x" to="361.5" begin="12.375s;cycA.begin+12.375s" dur="0.075s"/>
-      <set attributeName="x" to="372.3" begin="12.450s;cycA.begin+12.450s" dur="0.075s"/>
-      <set attributeName="x" to="383.1" begin="12.525s;cycA.begin+12.525s" dur="0.075s"/>
-      <set attributeName="x" to="393.9" begin="12.600s;cycA.begin+12.600s" dur="0.075s"/>
-      <set attributeName="x" to="404.7" begin="12.675s;cycA.begin+12.675s" dur="0.075s"/>
-      <set attributeName="x" to="415.5" begin="12.750s;cycA.begin+12.750s" dur="0.075s"/>
-      <set attributeName="x" to="426.3" begin="12.825s;cycA.begin+12.825s" dur="0.075s"/>
-      <set attributeName="x" to="437.1" begin="12.900s;cycA.begin+12.900s" dur="0.075s"/>
-      <set attributeName="x" to="447.9" begin="12.975s;cycA.begin+12.975s" dur="0.075s"/>
-      <set attributeName="x" to="458.7" begin="13.050s;cycA.begin+13.050s" dur="0.075s"/>
-      <set attributeName="x" to="469.5" begin="13.125s;cycA.begin+13.125s" dur="0.075s"/>
-      <set attributeName="x" to="480.3" begin="13.200s;cycA.begin+13.200s" dur="0.075s"/>
-      <set attributeName="x" to="491.1" begin="13.275s;cycA.begin+13.275s" dur="0.075s"/>
-      <set attributeName="x" to="501.9" begin="13.350s;cycA.begin+13.350s" dur="0.075s"/>
-      <set attributeName="x" to="512.7" begin="13.425s;cycA.begin+13.425s" dur="0.075s"/>
-      <set attributeName="x" to="523.5" begin="13.500s;cycA.begin+13.500s" dur="0.075s"/>
-      <set attributeName="x" to="534.3" begin="13.575s;cycA.begin+13.575s" dur="0.075s"/>
-      <set attributeName="x" to="545.1" begin="13.650s;cycA.begin+13.650s" dur="0.075s"/>
-      <set attributeName="x" to="555.9" begin="13.725s;cycA.begin+13.725s" dur="2.075s"/>
-      <set attributeName="x" to="545.1" begin="15.800s;cycA.begin+15.800s" dur="0.030s"/>
-      <set attributeName="x" to="534.3" begin="15.830s;cycA.begin+15.830s" dur="0.030s"/>
-      <set attributeName="x" to="523.5" begin="15.860s;cycA.begin+15.860s" dur="0.030s"/>
-      <set attributeName="x" to="512.7" begin="15.890s;cycA.begin+15.890s" dur="0.030s"/>
-      <set attributeName="x" to="501.9" begin="15.920s;cycA.begin+15.920s" dur="0.030s"/>
-      <set attributeName="x" to="491.1" begin="15.950s;cycA.begin+15.950s" dur="0.030s"/>
-      <set attributeName="x" to="480.3" begin="15.980s;cycA.begin+15.980s" dur="0.030s"/>
-      <set attributeName="x" to="469.5" begin="16.010s;cycA.begin+16.010s" dur="0.030s"/>
-      <set attributeName="x" to="458.7" begin="16.040s;cycA.begin+16.040s" dur="0.030s"/>
-      <set attributeName="x" to="447.9" begin="16.070s;cycA.begin+16.070s" dur="0.030s"/>
-      <set attributeName="x" to="437.1" begin="16.100s;cycA.begin+16.100s" dur="0.030s"/>
-      <set attributeName="x" to="426.3" begin="16.130s;cycA.begin+16.130s" dur="0.030s"/>
-      <set attributeName="x" to="415.5" begin="16.160s;cycA.begin+16.160s" dur="0.030s"/>
-      <set attributeName="x" to="404.7" begin="16.190s;cycA.begin+16.190s" dur="0.030s"/>
-      <set attributeName="x" to="393.9" begin="16.220s;cycA.begin+16.220s" dur="0.030s"/>
-      <set attributeName="x" to="383.1" begin="16.250s;cycA.begin+16.250s" dur="0.030s"/>
-      <set attributeName="x" to="372.3" begin="16.280s;cycA.begin+16.280s" dur="0.030s"/>
-      <set attributeName="x" to="361.5" begin="16.310s;cycA.begin+16.310s" dur="0.030s"/>
-      <set attributeName="x" to="350.7" begin="16.340s;cycA.begin+16.340s" dur="0.030s"/>
-      <set attributeName="x" to="339.9" begin="16.370s;cycA.begin+16.370s" dur="0.030s"/>
-      <set attributeName="x" to="329.1" begin="16.400s;cycA.begin+16.400s" dur="0.030s"/>
-      <set attributeName="x" to="318.3" begin="16.430s;cycA.begin+16.430s" dur="0.030s"/>
-      <set attributeName="x" to="307.5" begin="16.460s;cycA.begin+16.460s" dur="0.030s"/>
-      <set attributeName="x" to="296.7" begin="16.490s;cycA.begin+16.490s" dur="0.030s"/>
-      <set attributeName="x" to="285.9" begin="16.520s;cycA.begin+16.520s" dur="0.030s"/>
-      <set attributeName="x" to="275.1" begin="16.550s;cycA.begin+16.550s" dur="0.030s"/>
-      <set attributeName="x" to="264.3" begin="16.580s;cycA.begin+16.580s" dur="0.030s"/>
-      <set attributeName="x" to="253.5" begin="16.610s;cycA.begin+16.610s" dur="0.030s"/>
-      <set attributeName="x" to="242.7" begin="16.640s;cycA.begin+16.640s" dur="0.030s"/>
-      <set attributeName="x" to="231.9" begin="16.670s;cycA.begin+16.670s" dur="0.030s"/>
-      <set attributeName="x" to="221.1" begin="16.700s;cycA.begin+16.700s" dur="0.030s"/>
-      <set attributeName="x" to="210.3" begin="16.730s;cycA.begin+16.730s" dur="0.030s"/>
-      <set attributeName="x" to="199.5" begin="16.760s;cycA.begin+16.760s" dur="0.030s"/>
-      <set attributeName="x" to="188.7" begin="16.790s;cycA.begin+16.790s" dur="0.030s"/>
-      <set attributeName="x" to="177.9" begin="16.820s;cycA.begin+16.820s" dur="0.030s"/>
-      <set attributeName="x" to="167.1" begin="16.850s;cycA.begin+16.850s" dur="0.430s"/>
+  <rect y="34" width="13.2" height="2" rx="1" fill="#8B9DDB" x="64.1">
+      <set attributeName="x" to="77.3" begin="0.000s;cycA.begin+0.000s" dur="0.075s"/>
+      <set attributeName="x" to="90.5" begin="0.075s;cycA.begin+0.075s" dur="0.075s"/>
+      <set attributeName="x" to="103.7" begin="0.150s;cycA.begin+0.150s" dur="0.075s"/>
+      <set attributeName="x" to="116.9" begin="0.225s;cycA.begin+0.225s" dur="0.075s"/>
+      <set attributeName="x" to="130.1" begin="0.300s;cycA.begin+0.300s" dur="0.075s"/>
+      <set attributeName="x" to="143.3" begin="0.375s;cycA.begin+0.375s" dur="0.075s"/>
+      <set attributeName="x" to="156.5" begin="0.450s;cycA.begin+0.450s" dur="0.075s"/>
+      <set attributeName="x" to="169.7" begin="0.525s;cycA.begin+0.525s" dur="0.075s"/>
+      <set attributeName="x" to="182.9" begin="0.600s;cycA.begin+0.600s" dur="0.075s"/>
+      <set attributeName="x" to="196.1" begin="0.675s;cycA.begin+0.675s" dur="0.075s"/>
+      <set attributeName="x" to="209.3" begin="0.750s;cycA.begin+0.750s" dur="0.075s"/>
+      <set attributeName="x" to="222.5" begin="0.825s;cycA.begin+0.825s" dur="0.075s"/>
+      <set attributeName="x" to="235.7" begin="0.900s;cycA.begin+0.900s" dur="0.075s"/>
+      <set attributeName="x" to="248.9" begin="0.975s;cycA.begin+0.975s" dur="0.075s"/>
+      <set attributeName="x" to="262.1" begin="1.050s;cycA.begin+1.050s" dur="0.075s"/>
+      <set attributeName="x" to="275.3" begin="1.125s;cycA.begin+1.125s" dur="0.075s"/>
+      <set attributeName="x" to="288.5" begin="1.200s;cycA.begin+1.200s" dur="0.075s"/>
+      <set attributeName="x" to="301.7" begin="1.275s;cycA.begin+1.275s" dur="0.075s"/>
+      <set attributeName="x" to="314.9" begin="1.350s;cycA.begin+1.350s" dur="0.075s"/>
+      <set attributeName="x" to="328.1" begin="1.425s;cycA.begin+1.425s" dur="0.075s"/>
+      <set attributeName="x" to="341.3" begin="1.500s;cycA.begin+1.500s" dur="0.075s"/>
+      <set attributeName="x" to="354.5" begin="1.575s;cycA.begin+1.575s" dur="0.075s"/>
+      <set attributeName="x" to="367.7" begin="1.650s;cycA.begin+1.650s" dur="0.075s"/>
+      <set attributeName="x" to="380.9" begin="1.725s;cycA.begin+1.725s" dur="0.075s"/>
+      <set attributeName="x" to="394.1" begin="1.800s;cycA.begin+1.800s" dur="0.075s"/>
+      <set attributeName="x" to="407.3" begin="1.875s;cycA.begin+1.875s" dur="0.075s"/>
+      <set attributeName="x" to="420.5" begin="1.950s;cycA.begin+1.950s" dur="0.075s"/>
+      <set attributeName="x" to="433.7" begin="2.025s;cycA.begin+2.025s" dur="0.075s"/>
+      <set attributeName="x" to="446.9" begin="2.100s;cycA.begin+2.100s" dur="0.075s"/>
+      <set attributeName="x" to="460.1" begin="2.175s;cycA.begin+2.175s" dur="0.075s"/>
+      <set attributeName="x" to="473.3" begin="2.250s;cycA.begin+2.250s" dur="0.075s"/>
+      <set attributeName="x" to="486.5" begin="2.325s;cycA.begin+2.325s" dur="0.075s"/>
+      <set attributeName="x" to="499.7" begin="2.400s;cycA.begin+2.400s" dur="0.075s"/>
+      <set attributeName="x" to="512.9" begin="2.475s;cycA.begin+2.475s" dur="0.075s"/>
+      <set attributeName="x" to="526.1" begin="2.550s;cycA.begin+2.550s" dur="0.075s"/>
+      <set attributeName="x" to="539.3" begin="2.625s;cycA.begin+2.625s" dur="0.075s"/>
+      <set attributeName="x" to="552.5" begin="2.700s;cycA.begin+2.700s" dur="0.075s"/>
+      <set attributeName="x" to="565.7" begin="2.775s;cycA.begin+2.775s" dur="2.075s"/>
+      <set attributeName="x" to="552.5" begin="4.850s;cycA.begin+4.850s" dur="0.030s"/>
+      <set attributeName="x" to="539.3" begin="4.880s;cycA.begin+4.880s" dur="0.030s"/>
+      <set attributeName="x" to="526.1" begin="4.910s;cycA.begin+4.910s" dur="0.030s"/>
+      <set attributeName="x" to="512.9" begin="4.940s;cycA.begin+4.940s" dur="0.030s"/>
+      <set attributeName="x" to="499.7" begin="4.970s;cycA.begin+4.970s" dur="0.030s"/>
+      <set attributeName="x" to="486.5" begin="5.000s;cycA.begin+5.000s" dur="0.030s"/>
+      <set attributeName="x" to="473.3" begin="5.030s;cycA.begin+5.030s" dur="0.030s"/>
+      <set attributeName="x" to="460.1" begin="5.060s;cycA.begin+5.060s" dur="0.030s"/>
+      <set attributeName="x" to="446.9" begin="5.090s;cycA.begin+5.090s" dur="0.030s"/>
+      <set attributeName="x" to="433.7" begin="5.120s;cycA.begin+5.120s" dur="0.030s"/>
+      <set attributeName="x" to="420.5" begin="5.150s;cycA.begin+5.150s" dur="0.030s"/>
+      <set attributeName="x" to="407.3" begin="5.180s;cycA.begin+5.180s" dur="0.030s"/>
+      <set attributeName="x" to="394.1" begin="5.210s;cycA.begin+5.210s" dur="0.030s"/>
+      <set attributeName="x" to="380.9" begin="5.240s;cycA.begin+5.240s" dur="0.030s"/>
+      <set attributeName="x" to="367.7" begin="5.270s;cycA.begin+5.270s" dur="0.030s"/>
+      <set attributeName="x" to="354.5" begin="5.300s;cycA.begin+5.300s" dur="0.030s"/>
+      <set attributeName="x" to="341.3" begin="5.330s;cycA.begin+5.330s" dur="0.030s"/>
+      <set attributeName="x" to="328.1" begin="5.360s;cycA.begin+5.360s" dur="0.030s"/>
+      <set attributeName="x" to="314.9" begin="5.390s;cycA.begin+5.390s" dur="0.030s"/>
+      <set attributeName="x" to="301.7" begin="5.420s;cycA.begin+5.420s" dur="0.030s"/>
+      <set attributeName="x" to="288.5" begin="5.450s;cycA.begin+5.450s" dur="0.030s"/>
+      <set attributeName="x" to="275.3" begin="5.480s;cycA.begin+5.480s" dur="0.030s"/>
+      <set attributeName="x" to="262.1" begin="5.510s;cycA.begin+5.510s" dur="0.030s"/>
+      <set attributeName="x" to="248.9" begin="5.540s;cycA.begin+5.540s" dur="0.030s"/>
+      <set attributeName="x" to="235.7" begin="5.570s;cycA.begin+5.570s" dur="0.030s"/>
+      <set attributeName="x" to="222.5" begin="5.600s;cycA.begin+5.600s" dur="0.030s"/>
+      <set attributeName="x" to="209.3" begin="5.630s;cycA.begin+5.630s" dur="0.030s"/>
+      <set attributeName="x" to="196.1" begin="5.660s;cycA.begin+5.660s" dur="0.030s"/>
+      <set attributeName="x" to="182.9" begin="5.690s;cycA.begin+5.690s" dur="0.030s"/>
+      <set attributeName="x" to="169.7" begin="5.720s;cycA.begin+5.720s" dur="0.030s"/>
+      <set attributeName="x" to="156.5" begin="5.750s;cycA.begin+5.750s" dur="0.030s"/>
+      <set attributeName="x" to="143.3" begin="5.780s;cycA.begin+5.780s" dur="0.030s"/>
+      <set attributeName="x" to="130.1" begin="5.810s;cycA.begin+5.810s" dur="0.030s"/>
+      <set attributeName="x" to="116.9" begin="5.840s;cycA.begin+5.840s" dur="0.030s"/>
+      <set attributeName="x" to="103.7" begin="5.870s;cycA.begin+5.870s" dur="0.030s"/>
+      <set attributeName="x" to="90.5" begin="5.900s;cycA.begin+5.900s" dur="0.030s"/>
+      <set attributeName="x" to="77.3" begin="5.930s;cycA.begin+5.930s" dur="0.030s"/>
+      <set attributeName="x" to="64.1" begin="5.960s;cycA.begin+5.960s" dur="0.430s"/>
+      <set attributeName="x" to="77.3" begin="6.390s;cycA.begin+6.390s" dur="0.075s"/>
+      <set attributeName="x" to="90.5" begin="6.465s;cycA.begin+6.465s" dur="0.075s"/>
+      <set attributeName="x" to="103.7" begin="6.540s;cycA.begin+6.540s" dur="0.075s"/>
+      <set attributeName="x" to="116.9" begin="6.615s;cycA.begin+6.615s" dur="0.075s"/>
+      <set attributeName="x" to="130.1" begin="6.690s;cycA.begin+6.690s" dur="0.075s"/>
+      <set attributeName="x" to="143.3" begin="6.765s;cycA.begin+6.765s" dur="0.075s"/>
+      <set attributeName="x" to="156.5" begin="6.840s;cycA.begin+6.840s" dur="0.075s"/>
+      <set attributeName="x" to="169.7" begin="6.915s;cycA.begin+6.915s" dur="0.075s"/>
+      <set attributeName="x" to="182.9" begin="6.990s;cycA.begin+6.990s" dur="0.075s"/>
+      <set attributeName="x" to="196.1" begin="7.065s;cycA.begin+7.065s" dur="0.075s"/>
+      <set attributeName="x" to="209.3" begin="7.140s;cycA.begin+7.140s" dur="0.075s"/>
+      <set attributeName="x" to="222.5" begin="7.215s;cycA.begin+7.215s" dur="0.075s"/>
+      <set attributeName="x" to="235.7" begin="7.290s;cycA.begin+7.290s" dur="0.075s"/>
+      <set attributeName="x" to="248.9" begin="7.365s;cycA.begin+7.365s" dur="0.075s"/>
+      <set attributeName="x" to="262.1" begin="7.440s;cycA.begin+7.440s" dur="0.075s"/>
+      <set attributeName="x" to="275.3" begin="7.515s;cycA.begin+7.515s" dur="0.075s"/>
+      <set attributeName="x" to="288.5" begin="7.590s;cycA.begin+7.590s" dur="0.075s"/>
+      <set attributeName="x" to="301.7" begin="7.665s;cycA.begin+7.665s" dur="0.075s"/>
+      <set attributeName="x" to="314.9" begin="7.740s;cycA.begin+7.740s" dur="0.075s"/>
+      <set attributeName="x" to="328.1" begin="7.815s;cycA.begin+7.815s" dur="0.075s"/>
+      <set attributeName="x" to="341.3" begin="7.890s;cycA.begin+7.890s" dur="0.075s"/>
+      <set attributeName="x" to="354.5" begin="7.965s;cycA.begin+7.965s" dur="0.075s"/>
+      <set attributeName="x" to="367.7" begin="8.040s;cycA.begin+8.040s" dur="0.075s"/>
+      <set attributeName="x" to="380.9" begin="8.115s;cycA.begin+8.115s" dur="0.075s"/>
+      <set attributeName="x" to="394.1" begin="8.190s;cycA.begin+8.190s" dur="0.075s"/>
+      <set attributeName="x" to="407.3" begin="8.265s;cycA.begin+8.265s" dur="0.075s"/>
+      <set attributeName="x" to="420.5" begin="8.340s;cycA.begin+8.340s" dur="0.075s"/>
+      <set attributeName="x" to="433.7" begin="8.415s;cycA.begin+8.415s" dur="0.075s"/>
+      <set attributeName="x" to="446.9" begin="8.490s;cycA.begin+8.490s" dur="0.075s"/>
+      <set attributeName="x" to="460.1" begin="8.565s;cycA.begin+8.565s" dur="0.075s"/>
+      <set attributeName="x" to="473.3" begin="8.640s;cycA.begin+8.640s" dur="0.075s"/>
+      <set attributeName="x" to="486.5" begin="8.715s;cycA.begin+8.715s" dur="0.075s"/>
+      <set attributeName="x" to="499.7" begin="8.790s;cycA.begin+8.790s" dur="0.075s"/>
+      <set attributeName="x" to="512.9" begin="8.865s;cycA.begin+8.865s" dur="2.075s"/>
+      <set attributeName="x" to="499.7" begin="10.940s;cycA.begin+10.940s" dur="0.030s"/>
+      <set attributeName="x" to="486.5" begin="10.970s;cycA.begin+10.970s" dur="0.030s"/>
+      <set attributeName="x" to="473.3" begin="11.000s;cycA.begin+11.000s" dur="0.030s"/>
+      <set attributeName="x" to="460.1" begin="11.030s;cycA.begin+11.030s" dur="0.030s"/>
+      <set attributeName="x" to="446.9" begin="11.060s;cycA.begin+11.060s" dur="0.030s"/>
+      <set attributeName="x" to="433.7" begin="11.090s;cycA.begin+11.090s" dur="0.030s"/>
+      <set attributeName="x" to="420.5" begin="11.120s;cycA.begin+11.120s" dur="0.030s"/>
+      <set attributeName="x" to="407.3" begin="11.150s;cycA.begin+11.150s" dur="0.030s"/>
+      <set attributeName="x" to="394.1" begin="11.180s;cycA.begin+11.180s" dur="0.030s"/>
+      <set attributeName="x" to="380.9" begin="11.210s;cycA.begin+11.210s" dur="0.030s"/>
+      <set attributeName="x" to="367.7" begin="11.240s;cycA.begin+11.240s" dur="0.030s"/>
+      <set attributeName="x" to="354.5" begin="11.270s;cycA.begin+11.270s" dur="0.030s"/>
+      <set attributeName="x" to="341.3" begin="11.300s;cycA.begin+11.300s" dur="0.030s"/>
+      <set attributeName="x" to="328.1" begin="11.330s;cycA.begin+11.330s" dur="0.030s"/>
+      <set attributeName="x" to="314.9" begin="11.360s;cycA.begin+11.360s" dur="0.030s"/>
+      <set attributeName="x" to="301.7" begin="11.390s;cycA.begin+11.390s" dur="0.030s"/>
+      <set attributeName="x" to="288.5" begin="11.420s;cycA.begin+11.420s" dur="0.030s"/>
+      <set attributeName="x" to="275.3" begin="11.450s;cycA.begin+11.450s" dur="0.030s"/>
+      <set attributeName="x" to="262.1" begin="11.480s;cycA.begin+11.480s" dur="0.030s"/>
+      <set attributeName="x" to="248.9" begin="11.510s;cycA.begin+11.510s" dur="0.030s"/>
+      <set attributeName="x" to="235.7" begin="11.540s;cycA.begin+11.540s" dur="0.030s"/>
+      <set attributeName="x" to="222.5" begin="11.570s;cycA.begin+11.570s" dur="0.030s"/>
+      <set attributeName="x" to="209.3" begin="11.600s;cycA.begin+11.600s" dur="0.030s"/>
+      <set attributeName="x" to="196.1" begin="11.630s;cycA.begin+11.630s" dur="0.030s"/>
+      <set attributeName="x" to="182.9" begin="11.660s;cycA.begin+11.660s" dur="0.030s"/>
+      <set attributeName="x" to="169.7" begin="11.690s;cycA.begin+11.690s" dur="0.030s"/>
+      <set attributeName="x" to="156.5" begin="11.720s;cycA.begin+11.720s" dur="0.030s"/>
+      <set attributeName="x" to="143.3" begin="11.750s;cycA.begin+11.750s" dur="0.030s"/>
+      <set attributeName="x" to="130.1" begin="11.780s;cycA.begin+11.780s" dur="0.030s"/>
+      <set attributeName="x" to="116.9" begin="11.810s;cycA.begin+11.810s" dur="0.030s"/>
+      <set attributeName="x" to="103.7" begin="11.840s;cycA.begin+11.840s" dur="0.030s"/>
+      <set attributeName="x" to="90.5" begin="11.870s;cycA.begin+11.870s" dur="0.030s"/>
+      <set attributeName="x" to="77.3" begin="11.900s;cycA.begin+11.900s" dur="0.030s"/>
+      <set attributeName="x" to="64.1" begin="11.930s;cycA.begin+11.930s" dur="0.430s"/>
+      <set attributeName="x" to="77.3" begin="12.360s;cycA.begin+12.360s" dur="0.075s"/>
+      <set attributeName="x" to="90.5" begin="12.435s;cycA.begin+12.435s" dur="0.075s"/>
+      <set attributeName="x" to="103.7" begin="12.510s;cycA.begin+12.510s" dur="0.075s"/>
+      <set attributeName="x" to="116.9" begin="12.585s;cycA.begin+12.585s" dur="0.075s"/>
+      <set attributeName="x" to="130.1" begin="12.660s;cycA.begin+12.660s" dur="0.075s"/>
+      <set attributeName="x" to="143.3" begin="12.735s;cycA.begin+12.735s" dur="0.075s"/>
+      <set attributeName="x" to="156.5" begin="12.810s;cycA.begin+12.810s" dur="0.075s"/>
+      <set attributeName="x" to="169.7" begin="12.885s;cycA.begin+12.885s" dur="0.075s"/>
+      <set attributeName="x" to="182.9" begin="12.960s;cycA.begin+12.960s" dur="0.075s"/>
+      <set attributeName="x" to="196.1" begin="13.035s;cycA.begin+13.035s" dur="0.075s"/>
+      <set attributeName="x" to="209.3" begin="13.110s;cycA.begin+13.110s" dur="0.075s"/>
+      <set attributeName="x" to="222.5" begin="13.185s;cycA.begin+13.185s" dur="0.075s"/>
+      <set attributeName="x" to="235.7" begin="13.260s;cycA.begin+13.260s" dur="0.075s"/>
+      <set attributeName="x" to="248.9" begin="13.335s;cycA.begin+13.335s" dur="0.075s"/>
+      <set attributeName="x" to="262.1" begin="13.410s;cycA.begin+13.410s" dur="0.075s"/>
+      <set attributeName="x" to="275.3" begin="13.485s;cycA.begin+13.485s" dur="0.075s"/>
+      <set attributeName="x" to="288.5" begin="13.560s;cycA.begin+13.560s" dur="0.075s"/>
+      <set attributeName="x" to="301.7" begin="13.635s;cycA.begin+13.635s" dur="0.075s"/>
+      <set attributeName="x" to="314.9" begin="13.710s;cycA.begin+13.710s" dur="0.075s"/>
+      <set attributeName="x" to="328.1" begin="13.785s;cycA.begin+13.785s" dur="0.075s"/>
+      <set attributeName="x" to="341.3" begin="13.860s;cycA.begin+13.860s" dur="0.075s"/>
+      <set attributeName="x" to="354.5" begin="13.935s;cycA.begin+13.935s" dur="0.075s"/>
+      <set attributeName="x" to="367.7" begin="14.010s;cycA.begin+14.010s" dur="0.075s"/>
+      <set attributeName="x" to="380.9" begin="14.085s;cycA.begin+14.085s" dur="0.075s"/>
+      <set attributeName="x" to="394.1" begin="14.160s;cycA.begin+14.160s" dur="0.075s"/>
+      <set attributeName="x" to="407.3" begin="14.235s;cycA.begin+14.235s" dur="0.075s"/>
+      <set attributeName="x" to="420.5" begin="14.310s;cycA.begin+14.310s" dur="0.075s"/>
+      <set attributeName="x" to="433.7" begin="14.385s;cycA.begin+14.385s" dur="0.075s"/>
+      <set attributeName="x" to="446.9" begin="14.460s;cycA.begin+14.460s" dur="0.075s"/>
+      <set attributeName="x" to="460.1" begin="14.535s;cycA.begin+14.535s" dur="0.075s"/>
+      <set attributeName="x" to="473.3" begin="14.610s;cycA.begin+14.610s" dur="0.075s"/>
+      <set attributeName="x" to="486.5" begin="14.685s;cycA.begin+14.685s" dur="0.075s"/>
+      <set attributeName="x" to="499.7" begin="14.760s;cycA.begin+14.760s" dur="0.075s"/>
+      <set attributeName="x" to="512.9" begin="14.835s;cycA.begin+14.835s" dur="0.075s"/>
+      <set attributeName="x" to="526.1" begin="14.910s;cycA.begin+14.910s" dur="0.075s"/>
+      <set attributeName="x" to="539.3" begin="14.985s;cycA.begin+14.985s" dur="0.075s"/>
+      <set attributeName="x" to="552.5" begin="15.060s;cycA.begin+15.060s" dur="0.075s"/>
+      <set attributeName="x" to="565.7" begin="15.135s;cycA.begin+15.135s" dur="0.075s"/>
+      <set attributeName="x" to="578.9" begin="15.210s;cycA.begin+15.210s" dur="2.075s"/>
+      <set attributeName="x" to="565.7" begin="17.285s;cycA.begin+17.285s" dur="0.030s"/>
+      <set attributeName="x" to="552.5" begin="17.315s;cycA.begin+17.315s" dur="0.030s"/>
+      <set attributeName="x" to="539.3" begin="17.345s;cycA.begin+17.345s" dur="0.030s"/>
+      <set attributeName="x" to="526.1" begin="17.375s;cycA.begin+17.375s" dur="0.030s"/>
+      <set attributeName="x" to="512.9" begin="17.405s;cycA.begin+17.405s" dur="0.030s"/>
+      <set attributeName="x" to="499.7" begin="17.435s;cycA.begin+17.435s" dur="0.030s"/>
+      <set attributeName="x" to="486.5" begin="17.465s;cycA.begin+17.465s" dur="0.030s"/>
+      <set attributeName="x" to="473.3" begin="17.495s;cycA.begin+17.495s" dur="0.030s"/>
+      <set attributeName="x" to="460.1" begin="17.525s;cycA.begin+17.525s" dur="0.030s"/>
+      <set attributeName="x" to="446.9" begin="17.555s;cycA.begin+17.555s" dur="0.030s"/>
+      <set attributeName="x" to="433.7" begin="17.585s;cycA.begin+17.585s" dur="0.030s"/>
+      <set attributeName="x" to="420.5" begin="17.615s;cycA.begin+17.615s" dur="0.030s"/>
+      <set attributeName="x" to="407.3" begin="17.645s;cycA.begin+17.645s" dur="0.030s"/>
+      <set attributeName="x" to="394.1" begin="17.675s;cycA.begin+17.675s" dur="0.030s"/>
+      <set attributeName="x" to="380.9" begin="17.705s;cycA.begin+17.705s" dur="0.030s"/>
+      <set attributeName="x" to="367.7" begin="17.735s;cycA.begin+17.735s" dur="0.030s"/>
+      <set attributeName="x" to="354.5" begin="17.765s;cycA.begin+17.765s" dur="0.030s"/>
+      <set attributeName="x" to="341.3" begin="17.795s;cycA.begin+17.795s" dur="0.030s"/>
+      <set attributeName="x" to="328.1" begin="17.825s;cycA.begin+17.825s" dur="0.030s"/>
+      <set attributeName="x" to="314.9" begin="17.855s;cycA.begin+17.855s" dur="0.030s"/>
+      <set attributeName="x" to="301.7" begin="17.885s;cycA.begin+17.885s" dur="0.030s"/>
+      <set attributeName="x" to="288.5" begin="17.915s;cycA.begin+17.915s" dur="0.030s"/>
+      <set attributeName="x" to="275.3" begin="17.945s;cycA.begin+17.945s" dur="0.030s"/>
+      <set attributeName="x" to="262.1" begin="17.975s;cycA.begin+17.975s" dur="0.030s"/>
+      <set attributeName="x" to="248.9" begin="18.005s;cycA.begin+18.005s" dur="0.030s"/>
+      <set attributeName="x" to="235.7" begin="18.035s;cycA.begin+18.035s" dur="0.030s"/>
+      <set attributeName="x" to="222.5" begin="18.065s;cycA.begin+18.065s" dur="0.030s"/>
+      <set attributeName="x" to="209.3" begin="18.095s;cycA.begin+18.095s" dur="0.030s"/>
+      <set attributeName="x" to="196.1" begin="18.125s;cycA.begin+18.125s" dur="0.030s"/>
+      <set attributeName="x" to="182.9" begin="18.155s;cycA.begin+18.155s" dur="0.030s"/>
+      <set attributeName="x" to="169.7" begin="18.185s;cycA.begin+18.185s" dur="0.030s"/>
+      <set attributeName="x" to="156.5" begin="18.215s;cycA.begin+18.215s" dur="0.030s"/>
+      <set attributeName="x" to="143.3" begin="18.245s;cycA.begin+18.245s" dur="0.030s"/>
+      <set attributeName="x" to="130.1" begin="18.275s;cycA.begin+18.275s" dur="0.030s"/>
+      <set attributeName="x" to="116.9" begin="18.305s;cycA.begin+18.305s" dur="0.030s"/>
+      <set attributeName="x" to="103.7" begin="18.335s;cycA.begin+18.335s" dur="0.030s"/>
+      <set attributeName="x" to="90.5" begin="18.365s;cycA.begin+18.365s" dur="0.030s"/>
+      <set attributeName="x" to="77.3" begin="18.395s;cycA.begin+18.395s" dur="0.030s"/>
+      <set attributeName="x" to="64.1" begin="18.425s;cycA.begin+18.425s" dur="0.430s"/>
       <animate attributeName="opacity" values="1;1;0.05;0.05" keyTimes="0;0.5;0.5;1"
                dur="1.06s" repeatCount="indefinite"/>
   </rect>
+  </g>
 </svg>

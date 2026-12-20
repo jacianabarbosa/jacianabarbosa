@@ -28,16 +28,16 @@ import xml.sax.saxutils as su
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 ASSETS = ROOT / "assets"
 
-W, H = 720, 40
-BASE_Y = 26
+W, H = 640, 48
+BASE_Y = 31
 
 BLUE = "#79C0FF"
 LAV = "#8B9DDB"
 
 PHRASES = [
-    "Building software with purpose.",
-    "Turning ideas into solutions.",
-    "Exploring the universe through code.",
+    "From requirements to working software.",
+    "Exploring the cosmos through code.",
+    "Python, interfaces & curious questions.",
 ]
 
 TYPE_SPEED = 0.075    # seconds per character typed
@@ -47,7 +47,7 @@ GAP = 0.4             # pause before the next phrase starts
 
 FONT = ("ui-monospace, SFMono-Regular, 'SF Mono', 'DejaVu Sans Mono', "
         "'Liberation Mono', Menlo, Consolas, monospace")
-FONT_SIZE = 18
+FONT_SIZE = 22
 # Advance width of a monospace glyph is ~0.6em across the stack above.
 CH = FONT_SIZE * 0.6
 
@@ -67,7 +67,7 @@ def timeline():
     return events, t
 
 
-def build() -> str:
+def build(light: bool = False) -> str:
     events, total = timeline()
     longest = max(len(p) for p in PHRASES)
     # Left edge chosen so the longest phrase is centred; shorter phrases then
@@ -105,12 +105,21 @@ def build() -> str:
 
     return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}"
      width="{W}" height="{H}" role="img"
-     aria-label="Building software with purpose. Turning ideas into solutions. Exploring the universe through code.">
-  <title>Building software with purpose. Turning ideas into solutions. Exploring the universe through code.</title>
+     aria-label="Software development, scientific curiosity and user interfaces.">
+  <title>From requirements to working software. Exploring the cosmos through code.</title>
+  <style>
+    .still {{ display: none; }}
+    @media (prefers-reduced-motion: reduce) {{
+      .motion {{ display: none; }} .still {{ display: inline; }}
+    }}
+  </style>
+  <text class="still" x="320" y="{BASE_Y}" text-anchor="middle"
+        font-family="{FONT}" font-size="{FONT_SIZE}" fill="{'#375b9c' if light else BLUE}">Software, science &amp; curiosity.</text>
+  <g class="motion">
 
   <!-- Master clock: every state below is also scheduled relative to this, so
        the whole sequence repeats indefinitely. -->
-  <g font-family="{FONT}" font-size="{FONT_SIZE}" fill="{BLUE}">
+  <g font-family="{FONT}" font-size="{FONT_SIZE}" fill="{'#375b9c' if light else BLUE}">
 {body}
   </g>
 
@@ -125,13 +134,15 @@ def build() -> str:
       <animate attributeName="opacity" values="1;1;0.05;0.05" keyTimes="0;0.5;0.5;1"
                dur="1.06s" repeatCount="indefinite"/>
   </rect>
+  </g>
 </svg>
 '''
 
 
 if __name__ == "__main__":
-    out = ASSETS / "typing.svg"
-    out.write_text(build(), encoding="utf-8")
-    _, total = timeline()
-    print(f"wrote {out.relative_to(ROOT)} "
-          f"({out.stat().st_size/1024:.1f} KB, cycle {total:.1f}s)")
+    for light, filename in ((False, "typing.svg"), (True, "typing-light.svg")):
+        out = ASSETS / filename
+        out.write_text(build(light), encoding="utf-8")
+        _, total = timeline()
+        print(f"wrote {out.relative_to(ROOT)} "
+              f"({out.stat().st_size/1024:.1f} KB, cycle {total:.1f}s)")

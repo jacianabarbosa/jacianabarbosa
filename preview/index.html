@@ -45,7 +45,7 @@
     padding: 5px 11px;
   }
   button:hover { border-color: var(--lav); }
-  button[aria-pressed="true"] { background: var(--deep); border-color: var(--lav); }
+  button[aria-pressed="true"] { background: var(--deep); color: #e6edf3; border-color: var(--lav); }
   .note {
     max-width: 920px; margin: 14px auto 0; padding: 10px 16px;
     border: 1px solid var(--border); border-left: 3px solid var(--blue);
@@ -58,8 +58,21 @@
     border: 1px solid var(--border); border-radius: 10px;
   }
   .readme.narrow { max-width: 420px; }
-  .center { text-align: center; }
+  a { color: #79c0ff; text-underline-offset: 3px; }
+  :root[data-theme="light"] a { color: #315eaf; }
+  .readme { overflow-wrap: anywhere; }
+  .readme img { vertical-align: middle; }
+  .readme img[height] { margin: 3px 1px; }
+  .readme > img { display: block; margin: 22px 0; }
+  h3 { font-size: 20px; margin: 20px 0 12px; }
+  sub { color: var(--muted); font-size: 12px; }
+  @media (max-width: 600px) {
+    .readme { margin: 12px 8px 30px; padding: 18px 14px; }
+    .note { margin: 12px 8px 0; }
+    .bar { position: static; }
+  }
   img { max-width: 100%; }
+  picture img { height: auto; }
   h2 {
     font-size: 21px; margin: 34px 0 12px;
     padding-bottom: 7px; border-bottom: 1px solid var(--border);
@@ -86,66 +99,109 @@
 </div>
 
 <div class="note">
-  This page mimics GitHub's README column, but it is not GitHub. The real test
-  is the rendered README — see the checks in <code>ASSETS.md</code>. The
+  This page mimics GitHub's README column, but it is not GitHub. The content is generated from <code>README.md</code>. Final rendering should also be checked on GitHub. The
   contribution graph here shows whatever was last generated from real data.
 </div>
 
 <div class="readme" id="frame">
+<div align="center">
 
-  <div class="center">
-    <img class="anim" src="../assets/banner.svg" width="100%"
-         alt="Jaciana Barbosa — Computer Scientist, Software Developer, Citizen Astronomer">
-    <br><br>
-    <img class="anim" src="../assets/typing.svg" width="620"
-         alt="Building software with purpose. Turning ideas into solutions. Exploring the universe through code.">
-    <br><br>
-    <span class="social">
-      <a href="https://www.linkedin.com/in/jacianabarbosa/"><img src="../assets/social/linkedin.svg" height="34" alt="LinkedIn"></a>
-      &nbsp;
-      <a href="https://www.instagram.com/jacibarbosas/"><img src="../assets/social/instagram.svg" height="34" alt="Instagram"></a>
-    </span>
-  </div>
+<picture>
+  <source media="(max-width: 600px)" srcset="../assets/banner-mobile.svg">
+  <img src="../assets/banner.svg" width="100%" alt="Jaciana Barbosa — Computer Scientist, Software Developer, Citizen Astronomer">
+</picture>
 
-  <h2>About me</h2>
-  <p>Brazilian computer scientist working across software development and user
-     experience design. I like building things that are useful to the people who
-     end up using them — which usually means time spent on requirements and on
-     the interface, not only on the implementation.</p>
-  <p>Interested in scientific computing, new technologies, and problems that
-     come from the real world rather than from a tutorial.</p>
-  <p>Beyond code: technology, cats, the ocean and the cosmos.</p>
+<br>
 
-  <h2>Tech stack</h2>
-  <div class="center stack">
-    <img src="../assets/stack/python.svg" height="36" alt="Python">
-    <img src="../assets/stack/javascript.svg" height="36" alt="JavaScript">
-    <img src="../assets/stack/typescript.svg" height="36" alt="TypeScript">
-    <img src="../assets/stack/react.svg" height="36" alt="React">
-    <img src="../assets/stack/html5.svg" height="36" alt="HTML5">
-    <img src="../assets/stack/css3.svg" height="36" alt="CSS3">
-    <img src="../assets/stack/git.svg" height="36" alt="Git">
-    <img src="../assets/stack/figma.svg" height="36" alt="Figma">
-  </div>
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="../assets/typing-light.svg">
+  <img src="../assets/typing.svg" width="640" alt="From requirements to working software. Exploring the cosmos through code.">
+</picture>
 
-  <h2>Featured projects</h2>
-  <p><strong>LIA — Astronomical Image Analysis</strong></p>
-  <p>Open-source software for astronomical image processing and preliminary
-     asteroid candidate detection. In development.</p>
+<br><br>
 
-  <h2>Contributions</h2>
-  <div class="center">
-    <img class="anim" id="contrib" src="../assets/contributions.svg" width="100%"
-         alt="Contribution graph for the past year, with a small spacecraft flying across and lighting up each active day.">
-  </div>
+<a href="https://www.linkedin.com/in/jacianabarbosa/"><img src="../assets/social/linkedin.svg" height="34" alt="LinkedIn"></a>
+&nbsp;
+<a href="https://www.instagram.com/jacibarbosas/"><img src="../assets/social/instagram.svg" height="34" alt="Instagram"></a>
 
-  <br>
-  <div class="center">
-    <img src="../assets/divider.svg" width="70%" alt="">
-    <br><br>
-    <em>Made on a pale blue dot.</em>
-  </div>
+<p><a href="#about-me">About</a> &nbsp; · &nbsp; <a href="#currently-building">Projects</a> &nbsp; · &nbsp; <a href="#my-toolbox">Toolbox</a> &nbsp; · &nbsp; <a href="#lets-connect">Connect</a></p>
 
+</div>
+
+<img src="../assets/divider.svg" width="100%" alt="">
+
+<h2 id="about-me">About me</h2>
+
+<p>I'm <strong>Jaciana</strong>, a Brazilian computer scientist working across <strong>software development, requirements engineering and UX design</strong>. I enjoy connecting what people need with how software is designed and built.</p>
+
+<p>My curiosity also reaches beyond Earth: I'm exploring <strong>scientific computing and astronomy through code</strong>, including tools that support the analysis of astronomical images.</p>
+
+<p>Away from the keyboard: cats, beach days and a fascination with the cosmos.</p>
+
+<img src="../assets/divider.svg" width="100%" alt="">
+
+<h2 id="currently-building">Currently building</h2>
+
+<h3 id="lia--astronomy-meets-python">Lia · Astronomy meets Python</h3>
+
+<p>An experimental pipeline that screens <strong>sequences of astronomical images for moving-object candidates</strong>, helping observers decide what to inspect first.</p>
+
+<a href="https://github.com/jacianabarbosa/lia-astrometry">
+  <picture>
+    <source media="(max-width: 600px)" srcset="../assets/project-lia-mobile.svg">
+    <img src="../assets/project-lia.svg" width="100%" alt="Lia: conceptual illustration of a moving object across four frames. Open the project repository.">
+  </picture>
+</a>
+
+<sub>Illustrated workflow, not real observation data.</sub>
+
+<p><strong>Inside the project:</strong> FITS image processing, source detection, Gaia DR3 astrometric adjustment and candidate ranking. Candidates require human review in Astrometrica; the pipeline is experimental and under development.</p>
+
+<p><strong>Built with:</strong> Python · Astropy · Photutils · NumPy · SciPy</p>
+
+<p><a href="https://github.com/jacianabarbosa/lia-astrometry">Explore the code →</a> &nbsp; · &nbsp; <a href="https://github.com/jacianabarbosa/lia-astrometry/blob/main/docs/methodology.md">Read the methodology</a></p>
+
+<img src="../assets/divider.svg" width="100%" alt="">
+
+<h2 id="my-toolbox">My toolbox</h2>
+
+<div align="center">
+
+<img src="../assets/stack/python.svg" height="36" alt="Python">
+<img src="../assets/stack/javascript.svg" height="36" alt="JavaScript">
+<img src="../assets/stack/typescript.svg" height="36" alt="TypeScript">
+<img src="../assets/stack/react.svg" height="36" alt="React">
+<img src="../assets/stack/html5.svg" height="36" alt="HTML5">
+<img src="../assets/stack/css3.svg" height="36" alt="CSS3">
+<img src="../assets/stack/git.svg" height="36" alt="Git">
+<img src="../assets/stack/figma.svg" height="36" alt="Figma">
+
+</div>
+
+<p>From understanding requirements and shaping interfaces to writing and versioning code.</p>
+
+<h2 id="a-little-progress-one-orbit-at-a-time">A little progress, one orbit at a time</h2>
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="../assets/contributions-light.svg">
+  <img src="../assets/contributions.svg" width="100%" alt="GitHub contribution calendar for the past year, with a spacecraft flying across the grid.">
+</picture>
+
+</div>
+
+<img src="../assets/divider.svg" width="100%" alt="">
+
+<h2 id="lets-connect">Let's connect</h2>
+
+<p>Interested in software, user experience or citizen science? <a href="https://www.linkedin.com/in/jacianabarbosa/">Find me on LinkedIn</a>.</p>
+
+<div align="center">
+
+<p><em>Made on a pale blue dot.</em></p>
+
+</div>
 </div>
 
 <script>
@@ -153,33 +209,34 @@
   const themeBtn = document.getElementById('theme');
   const widthBtn = document.getElementById('width');
   const frame = document.getElementById('frame');
-  const contrib = document.getElementById('contrib');
+  const sources = [...document.querySelectorAll('picture source')];
+  sources.forEach(source => source.dataset.originalMedia = source.media);
+  let light = matchMedia('(prefers-color-scheme: light)').matches;
 
-  themeBtn.onclick = () => {
-    const light = root.getAttribute('data-theme') !== 'light';
-    root.setAttribute('data-theme', light ? 'light' : 'dark');
+  function applyTheme() {
+    root.dataset.theme = light ? 'light' : 'dark';
     themeBtn.setAttribute('aria-pressed', String(light));
     themeBtn.textContent = light ? 'Dark theme' : 'Light theme';
-    // Mirror what <picture> does on GitHub.
-    contrib.src = light ? '../assets/contributions-light.svg'
-                        : '../assets/contributions.svg';
-  };
+    sources.filter(source => source.dataset.originalMedia.includes('prefers-color-scheme'))
+      .forEach(source => source.media = light ? 'all' : 'not all');
+  }
+  themeBtn.onclick = () => { light = !light; applyTheme(); };
+  applyTheme();
 
   widthBtn.onclick = () => {
-    const narrow = !frame.classList.contains('narrow');
-    frame.classList.toggle('narrow', narrow);
+    const narrow = frame.classList.toggle('narrow');
     widthBtn.setAttribute('aria-pressed', String(narrow));
+    sources.filter(source => source.dataset.originalMedia.includes('max-width'))
+      .forEach(source => source.media = narrow ? 'all' : source.dataset.originalMedia);
   };
 
-  // Reloading the <img> restarts its SMIL timeline, which is the only way to
-  // replay an animation hosted in an image.
   document.getElementById('replay').onclick = () => {
-    document.querySelectorAll('img.anim').forEach(img => {
-      const src = img.src.split('?')[0];
-      img.src = src + '?t=' + Date.now();
+    const stamp = '?replay=' + Date.now();
+    document.querySelectorAll('.readme img').forEach(img => {
+      img.src = img.src.split('?')[0] + stamp;
     });
+    sources.forEach(source => source.srcset = source.srcset.split('?')[0] + stamp);
   };
 </script>
-
 </body>
 </html>

@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Profile README — local preview</title>
+<style>
+  :root {
+    --bg: #0D1117;
+    --deep: #16283E;
+    --lav: #8B9DDB;
+    --blue: #79C0FF;
+    --text: #E6EDF3;
+    --muted: #9AA7B8;
+    --border: #21262D;
+  }
+  :root[data-theme="light"] {
+    --bg: #FFFFFF;
+    --text: #1F2328;
+    --muted: #59636E;
+    --border: #D1D9E0;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+  }
+  .bar {
+    position: sticky; top: 0; z-index: 10;
+    display: flex; gap: 12px; align-items: center; flex-wrap: wrap;
+    padding: 10px 16px;
+    background: color-mix(in srgb, var(--bg) 88%, transparent);
+    backdrop-filter: blur(8px);
+    border-bottom: 1px solid var(--border);
+    font-size: 13px;
+  }
+  .bar strong { font-weight: 600; letter-spacing: .2px; }
+  .bar .sp { flex: 1 }
+  button {
+    font: inherit; cursor: pointer;
+    background: transparent; color: var(--text);
+    border: 1px solid var(--border); border-radius: 6px;
+    padding: 5px 11px;
+  }
+  button:hover { border-color: var(--lav); }
+  button[aria-pressed="true"] { background: var(--deep); color: #e6edf3; border-color: var(--lav); }
+  .note {
+    max-width: 920px; margin: 14px auto 0; padding: 10px 16px;
+    border: 1px solid var(--border); border-left: 3px solid var(--blue);
+    border-radius: 6px; color: var(--muted); font-size: 13.5px;
+  }
+  /* The frame approximates GitHub's README column so the composition is
+     judged at roughly the width it will really have. */
+  .readme {
+    max-width: 920px; margin: 18px auto 60px; padding: 28px 32px;
+    border: 1px solid var(--border); border-radius: 10px;
+  }
+  .readme.narrow { max-width: 420px; }
+  a { color: #79c0ff; text-underline-offset: 3px; }
+  :root[data-theme="light"] a { color: #315eaf; }
+  .readme { overflow-wrap: anywhere; }
+  .readme img { vertical-align: middle; }
+  .readme img[height] { margin: 3px 1px; }
+  .readme > img { display: block; margin: 22px 0; }
+  h3 { font-size: 20px; margin: 20px 0 12px; }
+  sub { color: var(--muted); font-size: 12px; }
+  @media (max-width: 600px) {
+    .readme { margin: 12px 8px 30px; padding: 18px 14px; }
+    .note { margin: 12px 8px 0; }
+    .bar { position: static; }
+  }
+  img { max-width: 100%; }
+  picture img { height: auto; }
+  h2 {
+    font-size: 21px; margin: 34px 0 12px;
+    padding-bottom: 7px; border-bottom: 1px solid var(--border);
+  }
+  p { margin: 0 0 14px; }
+  em { color: var(--muted); }
+  .stack img, .social img { vertical-align: middle; margin: 4px 2px; }
+  code {
+    background: color-mix(in srgb, var(--lav) 14%, transparent);
+    padding: 2px 6px; border-radius: 5px;
+    font: 13px ui-monospace, SFMono-Regular, Menlo, monospace;
+  }
+</style>
+</head>
+<body>
+
+<div class="bar">
+  <strong>Local preview</strong>
+  <span style="color:var(--muted)">not the published README</span>
+  <span class="sp"></span>
+  <button id="theme" aria-pressed="false">Light theme</button>
+  <button id="width" aria-pressed="false">Narrow (mobile)</button>
+  <button id="replay">Replay animations</button>
+</div>
+
+<div class="note">
+  This page mimics GitHub's README column, but it is not GitHub. The content is generated from <code>README.md</code>. Final rendering should also be checked on GitHub. The
+  contribution graph here shows whatever was last generated from real data.
+</div>
+
+<div class="readme" id="frame">
+<!-- README_CONTENT -->
+</div>
+
+<script>
+  const root = document.documentElement;
+  const themeBtn = document.getElementById('theme');
+  const widthBtn = document.getElementById('width');
+  const frame = document.getElementById('frame');
+  const sources = [...document.querySelectorAll('picture source')];
+  sources.forEach(source => source.dataset.originalMedia = source.media);
+  let light = matchMedia('(prefers-color-scheme: light)').matches;
+
+  function applyTheme() {
+    root.dataset.theme = light ? 'light' : 'dark';
+    themeBtn.setAttribute('aria-pressed', String(light));
+    themeBtn.textContent = light ? 'Dark theme' : 'Light theme';
+    sources.filter(source => source.dataset.originalMedia.includes('prefers-color-scheme'))
+      .forEach(source => source.media = light ? 'all' : 'not all');
+  }
+  themeBtn.onclick = () => { light = !light; applyTheme(); };
+  applyTheme();
+
+  widthBtn.onclick = () => {
+    const narrow = frame.classList.toggle('narrow');
+    widthBtn.setAttribute('aria-pressed', String(narrow));
+    sources.filter(source => source.dataset.originalMedia.includes('max-width'))
+      .forEach(source => source.media = narrow ? 'all' : source.dataset.originalMedia);
+  };
+
+  document.getElementById('replay').onclick = () => {
+    const stamp = '?replay=' + Date.now();
+    document.querySelectorAll('.readme img').forEach(img => {
+      img.src = img.src.split('?')[0] + stamp;
+    });
+    sources.forEach(source => source.srcset = source.srcset.split('?')[0] + stamp);
+  };
+</script>
+</body>
+</html>

@@ -1,8 +1,7 @@
 #!/usr/bin/env python3
 """Build the small static SVGs: social buttons, tech-stack chips and the divider.
 
-These are deliberately plain (no animation): they sit next to two animated
-pieces, and keeping them still is what stops the profile looking busy. Every
+The badges stay static, while the divider carries a travelling light. Every
 icon is drawn as a path here rather than pulled from a badge service, so the
 README has no third-party runtime dependency and the colours stay inside the
 profile palette instead of each brand's commercial colour.
@@ -177,11 +176,12 @@ STACKS = {
 
 
 def divider() -> str:
-    """A thin rule that fades out at both ends."""
-    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 12"
-     width="900" height="12" role="img" aria-label="">
+    """An orbital divider with a travelling light and reduced-motion fallback."""
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 40"
+     width="900" height="40" role="img" aria-label="">
+  <style>@media (prefers-reduced-motion: reduce) {{ .motion {{ display:none }} }}</style>
   <defs>
-    <linearGradient id="d" x1="0" y1="0" x2="1" y2="0">
+    <linearGradient id="d" gradientUnits="userSpaceOnUse" x1="0" y1="20" x2="900" y2="20">
       <stop offset="0"    stop-color="{LAV}" stop-opacity="0"/>
       <stop offset="0.28" stop-color="{LAV}" stop-opacity="0.45"/>
       <stop offset="0.5"  stop-color="{BLUE}" stop-opacity="0.7"/>
@@ -189,10 +189,19 @@ def divider() -> str:
       <stop offset="1"    stop-color="{LAV}" stop-opacity="0"/>
     </linearGradient>
   </defs>
-  <rect x="0" y="5.2" width="900" height="1.2" fill="url(#d)"/>
-  <circle cx="450" cy="5.8" r="2.4" fill="{BLUE}" fill-opacity="0.85"/>
-  <circle cx="414" cy="5.8" r="1.2" fill="{LAV}" fill-opacity="0.5"/>
-  <circle cx="486" cy="5.8" r="1.2" fill="{LAV}" fill-opacity="0.5"/>
+  <path d="M0 20H408M492 20H900" stroke="url(#d)" stroke-width="1"/>
+  <ellipse cx="450" cy="20" rx="25" ry="8" transform="rotate(-20 450 20)"
+      fill="none" stroke="{LAV}" stroke-opacity=".65"/>
+  <circle cx="450" cy="20" r="5" fill="{BLUE}"/>
+  <g class="motion">
+    <circle cy="20" r="3" fill="{BLUE}">
+      <animate attributeName="cx" values="10;890" dur="5s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.15;.85;1" dur="5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cy="20" r="8" fill="{BLUE}" fill-opacity=".12">
+      <animate attributeName="cx" values="10;890" dur="5s" repeatCount="indefinite"/>
+    </circle>
+  </g>
 </svg>
 '''
 

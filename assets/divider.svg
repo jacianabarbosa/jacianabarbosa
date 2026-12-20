@@ -1,7 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 12"
-     width="900" height="12" role="img" aria-label="">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 40"
+     width="900" height="40" role="img" aria-label="">
+  <style>@media (prefers-reduced-motion: reduce) { .motion { display:none } }</style>
   <defs>
-    <linearGradient id="d" x1="0" y1="0" x2="1" y2="0">
+    <linearGradient id="d" gradientUnits="userSpaceOnUse" x1="0" y1="20" x2="900" y2="20">
       <stop offset="0"    stop-color="#8B9DDB" stop-opacity="0"/>
       <stop offset="0.28" stop-color="#8B9DDB" stop-opacity="0.45"/>
       <stop offset="0.5"  stop-color="#79C0FF" stop-opacity="0.7"/>
@@ -9,8 +10,17 @@
       <stop offset="1"    stop-color="#8B9DDB" stop-opacity="0"/>
     </linearGradient>
   </defs>
-  <rect x="0" y="5.2" width="900" height="1.2" fill="url(#d)"/>
-  <circle cx="450" cy="5.8" r="2.4" fill="#79C0FF" fill-opacity="0.85"/>
-  <circle cx="414" cy="5.8" r="1.2" fill="#8B9DDB" fill-opacity="0.5"/>
-  <circle cx="486" cy="5.8" r="1.2" fill="#8B9DDB" fill-opacity="0.5"/>
+  <path d="M0 20H408M492 20H900" stroke="url(#d)" stroke-width="1"/>
+  <ellipse cx="450" cy="20" rx="25" ry="8" transform="rotate(-20 450 20)"
+      fill="none" stroke="#8B9DDB" stroke-opacity=".65"/>
+  <circle cx="450" cy="20" r="5" fill="#79C0FF"/>
+  <g class="motion">
+    <circle cy="20" r="3" fill="#79C0FF">
+      <animate attributeName="cx" values="10;890" dur="5s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.15;.85;1" dur="5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cy="20" r="8" fill="#79C0FF" fill-opacity=".12">
+      <animate attributeName="cx" values="10;890" dur="5s" repeatCount="indefinite"/>
+    </circle>
+  </g>
 </svg>
