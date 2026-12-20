@@ -153,3 +153,31 @@ anywhere in the tree.
 - preview/template.html: resolves compound media queries, so the preview
   agrees with the browser instead of forcing `all`.
 - assets/: eight new `*-static*.svg` files.
+
+## Contribution section removed
+
+GitHub renders its own contribution calendar on the profile page, directly
+below the README, so the illustrated one restated it a few hundred pixels
+higher. Two graphs of the same data invite comparison and find none worth
+making, and the duplication read as padding rather than craft.
+
+Removing the section also retires what fed it: the daily workflow, the
+generator, and the four SVGs. Left in place, the workflow would have kept
+committing an asset nothing displayed, and those bot commits are what put
+`github-actions[bot]` in the contributors sidebar.
+
+What was removed:
+
+- README.md: the `## Contributions` section.
+- .github/workflows/contributions.yml: the daily refresh.
+- scripts/build_contributions.py: the generator.
+- assets/contributions{,-light,-static,-light-static}.svg.
+
+Also updated: `scripts/build_static_variants.py` and `scripts/validate.py` no
+longer name those files; `ASSETS.md` drops the table row, the rebuild command
+and the removal guide this round carried out; `preview/template.html` drops the
+note about generated data. The remaining generators need no network access or
+token, so a full rebuild is now offline. Validation passes with no warnings and
+every asset still regenerates byte-identically.
+
+The nav links never pointed at the section, so no anchor broke.

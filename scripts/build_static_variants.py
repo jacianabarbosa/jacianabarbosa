@@ -42,8 +42,6 @@ PAIRS = [
     ("banner-mobile.svg", "banner-mobile-static.svg"),
     ("project-lia.svg", "project-lia-static.svg"),
     ("project-lia-mobile.svg", "project-lia-mobile-static.svg"),
-    ("contributions.svg", "contributions-static.svg"),
-    ("contributions-light.svg", "contributions-light-static.svg"),
     ("divider.svg", "divider-static.svg"),
 ]
 

@@ -10,7 +10,6 @@ the change.
 | `assets/typing.svg`, `assets/typing-light.svg` | `scripts/build_typing.py` | Typewriter cycle; the script also writes the two static variants |
 | `assets/*-static*.svg` | `scripts/build_static_variants.py` | Reduced-motion variants, derived from the animated files |
 | `assets/project-lia.svg`, `assets/project-lia-mobile.svg` | `scripts/build_project.py` | Animated conceptual workflow, not real observation data; four columns on desktop, two on mobile |
-| `assets/contributions.svg`, `assets/contributions-light.svg` | `scripts/build_contributions.py` | Needs a GitHub token; real data only |
 | `assets/divider.svg`, `assets/social/*`, `assets/stack/*` | `scripts/build_icons.py` | Travelling-light divider and static badges |
 | `assets/background.jpg` | — | Derivative of the Hubble photograph below |
 
@@ -24,11 +23,10 @@ python3 scripts/build_project.py
 python3 scripts/build_static_variants.py
 python3 scripts/build_preview.py
 python3 scripts/validate.py
-GITHUB_TOKEN="$(gh auth token)" python3 scripts/build_contributions.py
 ```
 
-The contribution refresh is optional for visual changes and requires network
-access. The other generators use only Python's standard library and local files.
+Every generator uses only Python's standard library and local files: no network
+access, no token and no third-party package.
 
 ## Local preview
 
@@ -39,9 +37,9 @@ The preview renderer supports the small Markdown subset used here (headings,
 paragraphs, emphasis, links and HTML), not arbitrary GitHub Flavored Markdown.
 
 Check desktop and mobile widths, both themes, and the operating system's
-reduced-motion setting. The new banner, typing text, project illustration and
-divider provide reduced-motion alternatives. The existing contribution animation
-has its own timeline. Final rendering should also be checked on GitHub.
+reduced-motion setting. The banner, typing text, project illustration and
+divider all provide reduced-motion alternatives. Final rendering should also be
+checked on GitHub.
 
 ## Photograph credit and licence
 
@@ -83,9 +81,8 @@ browser's *secure animated* mode. In that mode:
 - Hover and other interaction is disabled.
 
 Every animation here uses SMIL. Every asset is self-contained, and the type
-uses system monospace and serif stacks. The contribution graph and typing text
-ship as light and dark files selected with `<picture>`. The mobile banner has
-its own composition.
+uses system monospace and serif stacks. The typing text ships as light and dark
+files selected with `<picture>`. The mobile banner has its own composition.
 
 ### Reduced motion
 
@@ -105,10 +102,3 @@ stripping any remaining SMIL, so the two never drift apart.
 
 `scripts/validate.py` fails if a static variant animates, and if an animated
 asset is served without a reduced-motion `<source>`.
-
-## Removing the contribution animation
-
-It is independent of everything else. Delete the `## Contributions` section
-from `README.md`, then optionally remove
-`.github/workflows/contributions.yml`, `scripts/build_contributions.py` and
-`assets/contributions*.svg`. Nothing else refers to them.

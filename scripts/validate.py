@@ -81,7 +81,7 @@ def check_svg(path: pathlib.Path) -> None:
                 fail(f"{rel}: values has {nv} entries but keyTimes has {nk}")
 
     animated = re.search(r"<(animate|animateTransform|animateMotion|set)\b", raw)
-    is_asset = (path.name.startswith(("banner", "typing", "contributions", "project-lia"))
+    is_asset = (path.name.startswith(("banner", "typing", "project-lia"))
                 or path.name == "divider.svg")
 
     if is_asset and "static" in path.stem:

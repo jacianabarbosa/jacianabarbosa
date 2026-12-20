@@ -72,19 +72,6 @@ An experimental pipeline that screens **sequences of astronomical images for mov
 
 **UX & UI** · Requirements analysis, prototyping, design systems and Figma. Usability informs implementation decisions.
 
-## Contributions
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: light)" srcset="assets/contributions-light-static.svg">
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/contributions-static.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/contributions-light.svg">
-  <img src="assets/contributions.svg" width="100%" alt="GitHub contribution calendar for the past year, with a spacecraft flying across the grid.">
-</picture>
-
-</div>
-
 ## Let's connect
 
 Interested in discussing software development, front-end engineering or UX? [Find me on LinkedIn](https://www.linkedin.com/in/jacianabarbosa/).
