@@ -186,27 +186,34 @@ def build_svg(calendar: dict, theme: Theme) -> str:
                 )
                 continue
 
-            # Active day: flares as the probe passes its column, then settles.
+            # Active day. The cell itself stays static so the data is always
+            # readable; the flare is a separate overlay that fades in as the
+            # probe passes, which is what reduced motion hides.
             t = ci * COLUMN_TIME
             cells.append(
-                f'<rect x="{x}" y="{y}" width="{CELL}" height="{CELL}" rx="2.5" fill="{base}">'
-                f'<animate attributeName="fill" values="{base};{theme.trail};{base}"'
-                f' keyTimes="0;0.12;1" dur="{FLARE}s" begin="{t:.2f}s;loop.begin+{t:.2f}s"'
-                f' fill="remove"/>'
-                f'<animate attributeName="opacity" values="1;0.55;1" keyTimes="0;0.12;1"'
+                f'<rect x="{x}" y="{y}" width="{CELL}" height="{CELL}" rx="2.5" fill="{base}"/>'
+                f'<rect class="motion" x="{x}" y="{y}" width="{CELL}" height="{CELL}" rx="2.5"'
+                f' fill="{theme.trail}" opacity="0">'
+                f'<animate attributeName="opacity" values="0;0.85;0" keyTimes="0;0.12;1"'
                 f' dur="{FLARE}s" begin="{t:.2f}s;loop.begin+{t:.2f}s"/>'
                 f"</rect>"
             )
 
     # Month labels along the top, placed at the first column of each month.
+    # A label needs about 22px; the 53-week window usually opens part-way
+    # through a month, so the stub would otherwise collide with the next one.
+    MIN_LABEL_GAP = 24
     months = []
     seen = set()
+    last_x = None
     for ci, week in enumerate(weeks):
         d = dt.date.fromisoformat(week["contributionDays"][0]["date"])
         key = (d.year, d.month)
-        if key in seen or ci == 0 and d.day > 14:
+        x = PAD_L + ci * STEP
+        if key in seen or (last_x is not None and x - last_x < MIN_LABEL_GAP):
             continue
         seen.add(key)
+        last_x = x
         months.append(
             f'<text x="{PAD_L + ci * STEP}" y="{PAD_T - 8}" font-size="9" '
             f'fill="{theme.grid_text}" fill-opacity="0.75" '
@@ -243,6 +250,12 @@ def build_svg(calendar: dict, theme: Theme) -> str:
      aria-label="Contribution graph for the past year: {total} contributions, with a small spacecraft flying across and lighting up each active day.">
   <title>{total} contributions in the last year</title>
 
+  <!-- Reduced motion: the probe and the cell flares are hidden, leaving the
+       calendar itself readable. A media query is used rather than a CSS
+       animation, because GitHub keeps the former in an SVG served as an
+       image and drops the latter. -->
+  <style>@media (prefers-reduced-motion: reduce) {{ .motion {{ display:none }} }}</style>
+
   <defs>
     <path id="flight" d="{path_d}"/>
     <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
@@ -266,7 +279,7 @@ def build_svg(calendar: dict, theme: Theme) -> str:
   </g>
 
   <!-- Probe: one indefinite clock of its own, so it never needs a syncbase -->
-  <g>
+  <g class="motion">
     <animate attributeName="opacity" values="0;1;1;1;0;0"
              keyTimes="0;0.015;{fade_a:.3f};{fade_b:.3f};{fade_c:.3f};1"
              dur="{loop:.2f}s" repeatCount="indefinite"/>

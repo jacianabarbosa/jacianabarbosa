@@ -1,15 +1,21 @@
 <div align="center">
 
 <picture>
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="assets/banner-mobile-static.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/banner-static.svg">
   <source media="(max-width: 600px)" srcset="assets/banner-mobile.svg">
   <img src="assets/banner.svg" width="100%" alt="Jaciana Barbosa — Computer Scientist, Software Developer, Citizen Astronomer">
 </picture>
 
+<sub><a href="https://esahubble.org/images/heic1007e/">Carina Nebula</a> — NASA, ESA, STScI · public domain</sub>
+
 <br>
 
 <picture>
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: light)" srcset="assets/typing-static-light.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/typing-static.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/typing-light.svg">
-  <img src="assets/typing.svg" width="640" alt="From requirements to working software. Exploring the cosmos through code.">
+  <img src="assets/typing.svg" width="640" alt="React and TypeScript interfaces. Software development informed by UX.">
 </picture>
 
 <br><br>
@@ -18,36 +24,39 @@
 &nbsp;
 <a href="https://www.instagram.com/jacibarbosas/"><img src="assets/social/instagram.svg" height="34" alt="Instagram"></a>
 
-<p><a href="#about-me">About</a> &nbsp; · &nbsp; <a href="#currently-building">Projects</a> &nbsp; · &nbsp; <a href="#my-toolbox">Toolbox</a> &nbsp; · &nbsp; <a href="#lets-connect">Connect</a></p>
+<p><a href="#about-me">About</a> &nbsp; · &nbsp; <a href="#featured-project">Projects</a> &nbsp; · &nbsp; <a href="#technologies--practice">Skills</a> &nbsp; · &nbsp; <a href="#lets-connect">Connect</a></p>
 
 </div>
 
-<img src="assets/divider.svg" width="100%" alt="">
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/divider-static.svg">
+  <img src="assets/divider.svg" width="100%" alt="">
+</picture>
 
 ## About me
 
-I'm **Jaciana**, a Brazilian computer scientist working across **software development, requirements engineering and UX design**. I enjoy connecting what people need with how software is designed and built.
+I'm **Jaciana**, a Brazilian computer scientist and software developer with around 13 years of experience across the software development lifecycle, including seven years in UX design.
 
-My curiosity also reaches beyond Earth: I'm exploring **scientific computing and astronomy through code**, including tools that support the analysis of astronomical images.
+I build **React and TypeScript interfaces**, bringing requirements engineering and UX into decisions about components, interaction flows and API integration. I hold a bachelor's degree in Computer Science from IFCE.
 
-Away from the keyboard: cats, beach days and a fascination with the cosmos.
+I'm interested in software engineering, new technologies and scientific computing. Outside work, I explore astronomy through citizen science and personal projects. Beyond technology: cats, beach days and the cosmos.
 
-<img src="assets/divider.svg" width="100%" alt="">
+## Featured project
 
-## Currently building
-
-### Lia · Astronomy meets Python
+### Lia — Astronomical image analysis
 
 An experimental pipeline that screens **sequences of astronomical images for moving-object candidates**, helping observers decide what to inspect first.
 
 <a href="https://github.com/jacianabarbosa/lia-astrometry">
   <picture>
+    <source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="assets/project-lia-mobile-static.svg">
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/project-lia-static.svg">
     <source media="(max-width: 600px)" srcset="assets/project-lia-mobile.svg">
     <img src="assets/project-lia.svg" width="100%" alt="Lia: conceptual illustration of a moving object across four frames. Open the project repository.">
   </picture>
 </a>
 
-<sub>Illustrated workflow, not real observation data.</sub>
+<p><sub>Illustrated workflow, not real observation data.</sub></p>
 
 **Inside the project:** FITS image processing, source detection, Gaia DR3 astrometric adjustment and candidate ranking. Candidates require human review in Astrometrica; the pipeline is experimental and under development.
 
@@ -55,62 +64,33 @@ An experimental pipeline that screens **sequences of astronomical images for mov
 
 [Explore the code →](https://github.com/jacianabarbosa/lia-astrometry) &nbsp; · &nbsp; [Read the methodology](https://github.com/jacianabarbosa/lia-astrometry/blob/main/docs/methodology.md)
 
-<img src="assets/divider.svg" width="100%" alt="">
+## Technologies & practice
 
-## My toolbox
+**Front-end** · React, TypeScript, JavaScript, HTML and CSS. Reusable components, interaction flows and REST API integration.
 
-<div align="center">
+**Development & testing** · Vite, React Router, Vitest and Git. Python for scientific computing; experience with Flutter and Java.
 
-<img src="assets/stack/python.svg" height="36" alt="Python">
-<img src="assets/stack/javascript.svg" height="36" alt="JavaScript">
-<img src="assets/stack/typescript.svg" height="36" alt="TypeScript">
-<img src="assets/stack/react.svg" height="36" alt="React">
-<img src="assets/stack/html5.svg" height="36" alt="HTML5">
-<img src="assets/stack/css3.svg" height="36" alt="CSS3">
-<img src="assets/stack/git.svg" height="36" alt="Git">
-<img src="assets/stack/figma.svg" height="36" alt="Figma">
+**UX & UI** · Requirements analysis, prototyping, design systems and Figma. Usability informs implementation decisions.
 
-</div>
-
-From understanding requirements and shaping interfaces to writing and versioning code.
-
-## A little progress, one orbit at a time
+## Contributions
 
 <div align="center">
 
 <picture>
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: light)" srcset="assets/contributions-light-static.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/contributions-static.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/contributions-light.svg">
   <img src="assets/contributions.svg" width="100%" alt="GitHub contribution calendar for the past year, with a spacecraft flying across the grid.">
 </picture>
 
 </div>
 
-<img src="assets/divider.svg" width="100%" alt="">
-
 ## Let's connect
 
-Interested in software, user experience or citizen science? [Find me on LinkedIn](https://www.linkedin.com/in/jacianabarbosa/).
+Interested in discussing software development, front-end engineering or UX? [Find me on LinkedIn](https://www.linkedin.com/in/jacianabarbosa/).
 
 <div align="center">
 
 *Made on a pale blue dot.*
 
 </div>
-
-<!--
-  Image credit
-  ------------
-  The banner background is a detail of the Carina Nebula photographed by the
-  NASA/ESA Hubble Space Telescope.
-
-  Title   : Landscape of the Carina Nebula
-  Credit  : NASA, ESA, and M. Livio, The Hubble Heritage Team and the
-            Hubble 20th Anniversary Team (STScI)
-  Source  : https://esahubble.org/images/heic1007e/
-  Via     : https://commons.wikimedia.org/wiki/File:Landscape_Carina_Nebula.jpg
-  Licence : Public domain. NASA/STScI material carries no copyright; the only
-            condition is that NASA, STScI and/or ESA are credited as the source.
-
-  The file in this repository is a cropped, darkened and colour-graded
-  derivative of that photograph. See ASSETS.md for the full note.
--->

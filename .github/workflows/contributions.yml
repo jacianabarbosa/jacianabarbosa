@@ -18,7 +18,7 @@ on:
       - ".github/workflows/contributions.yml"
 
 permissions:
-  contents: write
+  contents: read
 
 concurrency:
   group: contributions
@@ -26,6 +26,9 @@ concurrency:
 
 jobs:
   build:
+    permissions:
+      contents: write
+    timeout-minutes: 5
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -44,6 +47,9 @@ jobs:
           # GitHub API and never written into the SVG or committed.
           GITHUB_TOKEN: ${{ secrets.CONTRIBUTIONS_TOKEN || secrets.GITHUB_TOKEN }}
         run: python3 scripts/build_contributions.py "${{ github.repository_owner }}"
+
+      - name: Validate generated assets
+        run: python3 scripts/validate.py
 
       - name: Commit if the graph changed
         run: |

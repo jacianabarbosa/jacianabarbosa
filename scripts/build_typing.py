@@ -35,14 +35,14 @@ BLUE = "#79C0FF"
 LAV = "#8B9DDB"
 
 PHRASES = [
-    "From requirements to working software.",
-    "Exploring the cosmos through code.",
-    "Python, interfaces & curious questions.",
+    "React & TypeScript interfaces.",
+    "Requirements, components & APIs.",
+    "Software development informed by UX.",
 ]
 
 TYPE_SPEED = 0.075    # seconds per character typed
 ERASE_SPEED = 0.03    # seconds per character erased
-HOLD = 2.0            # finished phrase stays on screen
+HOLD = 3.5            # finished phrase stays on screen
 GAP = 0.4             # pause before the next phrase starts
 
 FONT = ("ui-monospace, SFMono-Regular, 'SF Mono', 'DejaVu Sans Mono', "
@@ -65,6 +65,25 @@ def timeline():
             t += ERASE_SPEED
         t += GAP
     return events, t
+
+
+def build_static(light: bool = False) -> str:
+    """The still line on its own, for the reduced-motion <source>.
+
+    A media query inside the SVG is not enough: Chromium does not pass
+    prefers-reduced-motion into an SVG rendered as an <img>, which is the only
+    way GitHub serves these. The page has to choose the file, so the README
+    pairs this with <source media="(prefers-reduced-motion: reduce)">.
+    """
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}"
+     width="{W}" height="{H}" role="img"
+     aria-label="Software development, scientific curiosity and user interfaces.">
+  <title>React &amp; TypeScript interfaces. Requirements, components &amp; APIs.</title>
+  <text x="320" y="{BASE_Y}" text-anchor="middle"
+        font-family="{FONT}" font-size="{FONT_SIZE}"
+        fill="{'#375b9c' if light else BLUE}">Software development informed by UX.</text>
+</svg>
+'''
 
 
 def build(light: bool = False) -> str:
@@ -106,7 +125,7 @@ def build(light: bool = False) -> str:
     return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}"
      width="{W}" height="{H}" role="img"
      aria-label="Software development, scientific curiosity and user interfaces.">
-  <title>From requirements to working software. Exploring the cosmos through code.</title>
+  <title>React &amp; TypeScript interfaces. Requirements, components &amp; APIs.</title>
   <style>
     .still {{ display: none; }}
     @media (prefers-reduced-motion: reduce) {{
@@ -114,7 +133,7 @@ def build(light: bool = False) -> str:
     }}
   </style>
   <text class="still" x="320" y="{BASE_Y}" text-anchor="middle"
-        font-family="{FONT}" font-size="{FONT_SIZE}" fill="{'#375b9c' if light else BLUE}">Software, science &amp; curiosity.</text>
+        font-family="{FONT}" font-size="{FONT_SIZE}" fill="{'#375b9c' if light else BLUE}">Software development informed by UX.</text>
   <g class="motion">
 
   <!-- Master clock: every state below is also scheduled relative to this, so
@@ -146,3 +165,10 @@ if __name__ == "__main__":
         _, total = timeline()
         print(f"wrote {out.relative_to(ROOT)} "
               f"({out.stat().st_size/1024:.1f} KB, cycle {total:.1f}s)")
+
+    for light, filename in ((False, "typing-static.svg"),
+                            (True, "typing-static-light.svg")):
+        out = ASSETS / filename
+        out.write_text(build_static(light), encoding="utf-8")
+        print(f"wrote {out.relative_to(ROOT)} "
+              f"({out.stat().st_size/1024:.1f} KB, no animation)")

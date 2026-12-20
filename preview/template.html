@@ -116,12 +116,25 @@
   sources.forEach(source => source.dataset.originalMedia = source.media);
   let light = matchMedia('(prefers-color-scheme: light)').matches;
 
+  // A source's media may combine conditions, e.g. reduced motion AND light.
+  // Each part is resolved separately: the simulated theme decides the
+  // colour-scheme part, while the real browser answers the rest.
+  function resolveMedia(original) {
+    const parts = original.split(/\s+and\s+/i).map(part => part.trim());
+    return parts.every(part => {
+      if (part.includes('prefers-color-scheme')) {
+        return part.includes('light') ? light : !light;
+      }
+      if (part.includes('max-width')) return frame.classList.contains('narrow');
+      return matchMedia(part).matches;
+    }) ? 'all' : 'not all';
+  }
+
   function applyTheme() {
     root.dataset.theme = light ? 'light' : 'dark';
     themeBtn.setAttribute('aria-pressed', String(light));
     themeBtn.textContent = light ? 'Dark theme' : 'Light theme';
-    sources.filter(source => source.dataset.originalMedia.includes('prefers-color-scheme'))
-      .forEach(source => source.media = light ? 'all' : 'not all');
+    sources.forEach(source => source.media = resolveMedia(source.dataset.originalMedia));
   }
   themeBtn.onclick = () => { light = !light; applyTheme(); };
   applyTheme();
@@ -129,8 +142,9 @@
   widthBtn.onclick = () => {
     const narrow = frame.classList.toggle('narrow');
     widthBtn.setAttribute('aria-pressed', String(narrow));
-    sources.filter(source => source.dataset.originalMedia.includes('max-width'))
-      .forEach(source => source.media = narrow ? 'all' : source.dataset.originalMedia);
+    // Width and theme can appear in the same query, so every simulated
+    // source is resolved again rather than only the max-width ones.
+    sources.forEach(source => source.media = resolveMedia(source.dataset.originalMedia));
   };
 
   document.getElementById('replay').onclick = () => {

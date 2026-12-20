@@ -6,8 +6,9 @@ the change.
 
 | File | Built by | Notes |
 | --- | --- | --- |
-| `assets/banner.svg`, `assets/banner-mobile.svg` | `scripts/build_banner.py` | Embedded photograph, orbiting probe, stars and moving waves; mobile composition below 600 px |
-| `assets/typing.svg`, `assets/typing-light.svg` | `scripts/build_typing.py` | Typewriter cycle with a static reduced-motion alternative |
+| `assets/banner.svg`, `assets/banner-mobile.svg` | `scripts/build_banner.py` | Embedded photograph, orbiting probe, subtle stars and a 24-second orbit with front/back occlusion; mobile composition below 600 px |
+| `assets/typing.svg`, `assets/typing-light.svg` | `scripts/build_typing.py` | Typewriter cycle; the script also writes the two static variants |
+| `assets/*-static*.svg` | `scripts/build_static_variants.py` | Reduced-motion variants, derived from the animated files |
 | `assets/project-lia.svg`, `assets/project-lia-mobile.svg` | `scripts/build_project.py` | Animated conceptual workflow, not real observation data; four columns on desktop, two on mobile |
 | `assets/contributions.svg`, `assets/contributions-light.svg` | `scripts/build_contributions.py` | Needs a GitHub token; real data only |
 | `assets/divider.svg`, `assets/social/*`, `assets/stack/*` | `scripts/build_icons.py` | Travelling-light divider and static badges |
@@ -20,6 +21,7 @@ python3 scripts/build_banner.py
 python3 scripts/build_typing.py
 python3 scripts/build_icons.py
 python3 scripts/build_project.py
+python3 scripts/build_static_variants.py
 python3 scripts/build_preview.py
 python3 scripts/validate.py
 GITHUB_TOKEN="$(gh auth token)" python3 scripts/build_contributions.py
@@ -51,9 +53,15 @@ NASA/ESA Hubble Space Telescope photograph.
   20th Anniversary Team (STScI)
 - **Source:** <https://esahubble.org/images/heic1007e/>
 - **Retrieved via:** <https://commons.wikimedia.org/wiki/File:Landscape_Carina_Nebula.jpg>
-- **Licence:** Public domain. NASA/STScI material is not subject to copyright;
-  the condition of reuse is that NASA, STScI and/or ESA are credited as the
-  source, which this file and the README comment do.
+- **Licence:** Public domain. The file was created for NASA by STScI, and
+  NASA/STScI material (like ESA/Hubble material released before 2009) carries
+  no copyright; the only condition is that NASA, STScI and/or ESA are credited
+  as the source. Wikimedia records the file as `Copyrighted: False` with
+  `AttributionRequired: false`, so the visible credit beside the banner is good
+  practice rather than a licence obligation. Cropping and recolouring are
+  disclosed there. Note that the CC BY 4.0 terms on
+  <https://esahubble.org/copyright/> cover ESA/Hubble material created from
+  2009 onwards, which this 2010-released STScI image is not.
 
 The original is 4003 × 2719. The version here is cropped to 4:1, resized to
 1200 × 300, tinted towards the profile palette and saved at JPEG quality 72
@@ -74,14 +82,33 @@ browser's *secure animated* mode. In that mode:
 - Fonts use local system stacks without fetching font files.
 - Hover and other interaction is disabled.
 
-Every animation here uses SMIL; CSS media queries select reduced-motion
-alternatives. Every asset is self-contained, and the type uses system monospace
-and serif stacks. The contribution graph and typing text ship as light and dark
-files selected with `<picture>`. The mobile banner has its own composition.
+Every animation here uses SMIL. Every asset is self-contained, and the type
+uses system monospace and serif stacks. The contribution graph and typing text
+ship as light and dark files selected with `<picture>`. The mobile banner has
+its own composition.
+
+### Reduced motion
+
+A `@media (prefers-reduced-motion: reduce)` rule **inside** an SVG does not
+work here. Chromium does not pass that preference into an SVG rendered as an
+`<img>`, and `<img>` is the only way GitHub serves these files. Emulating the
+preference in Chromium shows the page's own `matchMedia` flipping to true while
+the animation inside the image keeps running.
+
+So the choice is made by the page instead. Each animation is wrapped in a
+`<picture>` whose first sources carry
+`media="(prefers-reduced-motion: reduce)"` and point at a static file; GitHub
+keeps `media` on `<source>`, as it already does for the dark/light pairs.
+`scripts/build_static_variants.py` derives those files from the animated ones
+by dropping `class="motion"` subtrees, revealing `class="still"` ones and
+stripping any remaining SMIL, so the two never drift apart.
+
+`scripts/validate.py` fails if a static variant animates, and if an animated
+asset is served without a reduced-motion `<source>`.
 
 ## Removing the contribution animation
 
-It is independent of everything else. Delete the `## A little progress, one orbit at a time` section
+It is independent of everything else. Delete the `## Contributions` section
 from `README.md`, then optionally remove
 `.github/workflows/contributions.yml`, `scripts/build_contributions.py` and
 `assets/contributions*.svg`. Nothing else refers to them.

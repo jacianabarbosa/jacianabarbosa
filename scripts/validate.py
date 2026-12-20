@@ -18,7 +18,7 @@ import xml.etree.ElementTree as ET
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 README = ROOT / "README.md"
 
-# Camo refuses anything larger; stay well under it.
+# Local asset size budget, independent of proxy implementation details.
 MAX_ASSET_BYTES = 2 * 1024 * 1024
 
 failures: list[str] = []
@@ -46,7 +46,7 @@ def check_svg(path: pathlib.Path) -> None:
     if "<script" in raw:
         fail(f"{rel}: contains <script>, which GitHub strips")
     if "@keyframes" in raw:
-        fail(f"{rel}: uses CSS @keyframes, which does not run in a README image")
+        fail(f"{rel}: uses CSS @keyframes; this project standardizes animations on SMIL")
     if re.search(r'<(image|use)[^>]+(href|xlink:href)="https?://', raw):
         fail(f"{rel}: references an external URL; assets must be self-contained")
     if re.search(r'@import|<link[^>]+stylesheet', raw):
@@ -80,9 +80,17 @@ def check_svg(path: pathlib.Path) -> None:
             if nv != nk:
                 fail(f"{rel}: values has {nv} entries but keyTimes has {nk}")
 
-    # Animation present?
-    if path.name.startswith(("banner", "typing", "contributions")) or path.name in {"divider.svg", "project-lia.svg"}:
-        if not re.search(r"<(animate|animateTransform|animateMotion|set)\b", raw):
+    animated = re.search(r"<(animate|animateTransform|animateMotion|set)\b", raw)
+    is_asset = (path.name.startswith(("banner", "typing", "contributions", "project-lia"))
+                or path.name == "divider.svg")
+
+    if is_asset and "static" in path.stem:
+        # The reduced-motion variants exist precisely to hold still. If one of
+        # them animates, the <source> that serves it is pointless.
+        if animated:
+            fail(f"{rel}: reduced-motion variant must not animate")
+    elif is_asset:
+        if not animated:
             fail(f"{rel}: expected an animation but found none")
 
 
@@ -117,6 +125,31 @@ def main() -> int:
     for tag in re.findall(r"<img\b[^>]*>", readme):
         if "alt=" not in tag:
             fail(f"README has an <img> with no alt attribute: {tag[:70]}…")
+
+    # Every animated asset must offer a reduced-motion alternative. The media
+    # query inside an SVG is not honoured when GitHub serves it as an <img>,
+    # so only a <source> on the page can make the choice.
+    for block in re.findall(r"<picture>.*?</picture>", readme, re.S):
+        imgs = re.findall(r'(?:src|srcset)="([^"]+)"', block)
+        animates = [
+            ref for ref in imgs
+            if (ROOT / ref).exists() and "static" not in pathlib.Path(ref).stem
+            and re.search(r"<(animate|animateTransform|animateMotion|set)\b",
+                          (ROOT / ref).read_text(encoding="utf-8"))
+        ]
+        if animates and "prefers-reduced-motion" not in block:
+            fail("README serves an animation with no reduced-motion <source>: "
+                 + ", ".join(animates))
+
+    # A bare <img> (outside <picture>) pointing at an animated asset has no way
+    # to offer one, so flag it too.
+    outside = re.sub(r"<picture>.*?</picture>", "", readme, flags=re.S)
+    for ref in re.findall(r'<img\b[^>]*src="([^"]+)"', outside):
+        p = ROOT / ref
+        if (p.exists() and p.suffix == ".svg"
+                and re.search(r"<(animate|animateTransform|animateMotion|set)\b",
+                              p.read_text(encoding="utf-8"))):
+            warn(f"README shows {ref} animated with no reduced-motion alternative")
 
     # The footer line, in italics, with nothing added.
     if not re.search(r"\*Made on a pale blue dot\.\*", readme):
