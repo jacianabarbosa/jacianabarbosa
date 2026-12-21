@@ -66,7 +66,7 @@ are preserved.
 
 - [Lia public documentation](https://github.com/jacianabarbosa/lia-astrometry)
 - [Existing successful contribution run](https://github.com/jacianabarbosa/jacianabarbosa/actions/runs/50607385855)
-- [Original photograph](https://esahubble.org/images/heic1007e/)
+- [Original photograph](https://esahubble.org/images/heic1520a/)
 - [ESA/Hubble reuse terms](https://esahubble.org/copyright/)
 
 ## Remaining limits and publication checks
@@ -181,3 +181,46 @@ token, so a full rebuild is now offline. Validation passes with no warnings and
 every asset still regenerates byte-identically.
 
 The nav links never pointed at the section, so no anchor broke.
+
+## Restructured into sections by area
+
+The README carried one `## Featured project`, and that project was Lia:
+Python, astrometry, Gaia DR3. Read end to end by someone hiring for front-end
+work, the portfolio argued for a scientific programmer. The front-end claim
+lived only in prose.
+
+Projects are now grouped by area. `## Front-end` comes first and `## Scientific
+computing` holds Lia, so the two read as parallel bodies of work rather than
+one discipline with the other mentioned in passing. New projects drop into
+whichever section they belong to; the shape to copy is kept as an HTML comment
+inside the front-end section.
+
+The front-end section describes the work rather than announcing that projects
+are coming. A heading with a placeholder under it draws the eye to the absence;
+a heading with substance under it does not, and the text stays true once
+projects sit beneath it.
+
+### Opening
+
+The banner reads "Computer Scientist · Software Developer · Citizen Astronomer"
+and the line directly under it read "Software development · Front-end
+engineering · UX" — two stacks of roles saying nearly the same thing, with
+"front-end" appearing only in the quieter of the two. The line is gone. The
+banner is unchanged, so the first paragraph of About me now opens on "React and
+TypeScript interfaces" to carry that weight.
+
+### Lia
+
+The three bold labels (Implementation, Scope, Built with) read as a datasheet.
+The first two are now prose that says what the pipeline does and why the tests
+matter on a ranking problem. "Built with" stays a label, which is what it is.
+
+### Checks
+
+`#featured-project` no longer existed once the heading changed, so the
+navigation's Projects button pointed nowhere; it now points at `#front-end`.
+All four anchors resolve against the headings. No horizontal overflow at 1000
+or 375 px, in either theme. Motion measured across a full cycle with irregular
+sampling: the banner moves, the Lia illustration moves across 694 px, and with
+`prefers-reduced-motion: reduce` every animated image swaps to its static
+variant and nothing moves at all.
