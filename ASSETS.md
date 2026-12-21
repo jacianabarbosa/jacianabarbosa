@@ -7,11 +7,13 @@ the change.
 | File | Built by | Notes |
 | --- | --- | --- |
 | `assets/banner.svg`, `assets/banner-mobile.svg` | `scripts/build_banner.py` | Embedded photograph, orbiting probe, subtle stars and a 24-second orbit with front/back occlusion; mobile composition below 600 px |
-| `assets/typing.svg`, `assets/typing-light.svg` | `scripts/build_typing.py` | Typewriter cycle; the script also writes the two static variants |
+| `assets/typing.svg`, `assets/typing-light.svg` | `scripts/build_typing.py` | Optional typewriter assets (not displayed in the README); includes static variants |
 | `assets/*-static*.svg` | `scripts/build_static_variants.py` | Reduced-motion variants, derived from the animated files |
 | `assets/project-lia.svg`, `assets/project-lia-mobile.svg` | `scripts/build_project.py` | Animated conceptual workflow, not real observation data; four columns on desktop, two on mobile |
-| `assets/divider.svg`, `assets/social/*`, `assets/stack/*` | `scripts/build_icons.py` | Travelling-light divider and static badges |
-| `assets/background.jpg` | — | Derivative of the Hubble photograph below |
+| `assets/divider.svg`, `assets/stack/*` | `scripts/build_icons.py` | Optional divider (not displayed in the README) and static badges |
+| `assets/earth-apollo17.jpg` | — | Official Apollo 17 Blue Marble photograph, embedded in the banner |
+| `assets/social/*`, `assets/navigation/*` | `scripts/build_controls.py` | Static controls with separate light and dark palettes |
+| `assets/background.jpg` | — | Official screensize Hubble photograph; treatment is applied in SVG |
 
 Rebuild everything:
 
@@ -19,6 +21,7 @@ Rebuild everything:
 python3 scripts/build_banner.py
 python3 scripts/build_typing.py
 python3 scripts/build_icons.py
+python3 scripts/build_controls.py
 python3 scripts/build_project.py
 python3 scripts/build_static_variants.py
 python3 scripts/build_preview.py
@@ -43,32 +46,22 @@ checked on GitHub.
 
 ## Photograph credit and licence
 
-`assets/background.jpg` is a cropped, darkened and colour-graded detail of a
-NASA/ESA Hubble Space Telescope photograph.
+`assets/background.jpg` is the unmodified 1280 × 853 screensize JPEG supplied
+by ESA/Hubble. The banner's SVG handles cropping, desaturation and dark overlays;
+the source photograph is preserved without raster processing.
 
-- **Title:** Landscape of the Carina Nebula
-- **Credit:** NASA, ESA, and M. Livio, The Hubble Heritage Team and the Hubble
-  20th Anniversary Team (STScI)
-- **Source:** <https://esahubble.org/images/heic1007e/>
-- **Retrieved via:** <https://commons.wikimedia.org/wiki/File:Landscape_Carina_Nebula.jpg>
-- **Licence:** Public domain. The file was created for NASA by STScI, and
-  NASA/STScI material (like ESA/Hubble material released before 2009) carries
-  no copyright; the only condition is that NASA, STScI and/or ESA are credited
-  as the source. Wikimedia records the file as `Copyrighted: False` with
-  `AttributionRequired: false`, so the visible credit beside the banner is good
-  practice rather than a licence obligation. Cropping and recolouring are
-  disclosed there. Note that the CC BY 4.0 terms on
-  <https://esahubble.org/copyright/> cover ESA/Hubble material created from
-  2009 onwards, which this 2010-released STScI image is not.
+- **Title:** Revisiting the Veil Nebula
+- **Credit:** NASA, ESA, Hubble Heritage Team
+- **Source:** <https://esahubble.org/images/heic1520a/>
+- **Download:** <https://cdn.esahubble.org/archives/images/screen/heic1520a.jpg>
+- **Licence:** [CC BY 4.0 under ESA/Hubble reuse terms](https://esahubble.org/copyright/).
+  The full credit and a disclosure of the banner's adjustments appear visibly
+  near the end of the README, explicitly identifying the banner photograph.
 
-The original is 4003 × 2719. The version here is cropped to 4:1, resized to
-1200 × 300, tinted towards the profile palette and saved at JPEG quality 72
-(~30 KB) so it can be embedded in the banner without an external request.
-
-To swap the photograph, replace `assets/background.jpg`, update the credit in
-this file and in the README comment, then re-run `scripts/build_banner.py`.
-Prefer a NASA/STScI image (public domain) or an ESA/Hubble image published
-since 2009 (CC BY 4.0, attribution required).
+The source is approximately 306 KiB. Each banner embeds it as a data URI, so
+rendering requires no external image request. To replace it, update this credit,
+the README and the generator's description, then rebuild the banner, static
+variants and preview.
 
 ## Why the animations are built this way
 
@@ -102,3 +95,17 @@ stripping any remaining SMIL, so the two never drift apart.
 
 `scripts/validate.py` fails if a static variant animates, and if an animated
 asset is served without a reduced-motion `<source>`.
+
+## Earth photograph
+
+- **Title:** The Blue Marble From Apollo 17
+- **Credit:** NASA / Apollo 17
+- **Source:** <https://science.nasa.gov/svs/the-blue-marble-from-apollo-17-101/>
+- **Download:** <https://assets.science.nasa.gov/content/dam/science/cds/svs/a030000/a030600/a030613/blue_marble_apollo_17_19721207_print.jpg>
+- **Usage:** [NASA image and media guidelines](https://www.nasa.gov/nasa-brand-center/images-and-media/).
+
+The original 1024 × 1024 JPEG is stored without raster changes. A circular SVG
+clip removes the surrounding black background. The image is scaled and embedded;
+no invented continents or cloud layers are drawn over it. The orbit and probe
+are decorative elements, not a depiction of an actual mission or a real view
+of Earth against this nebula. Credit is displayed near the end of the README.

@@ -187,7 +187,7 @@ def main() -> int:
         fail("ASSETS.md is missing (photograph credit and licence)")
     else:
         text = assets_doc.read_text(encoding="utf-8")
-        for token in ("NASA", "Licence", "Carina"):
+        for token in ("NASA", "Licence", "Veil"):
             if token not in text:
                 warn(f"ASSETS.md does not mention {token}")
 
