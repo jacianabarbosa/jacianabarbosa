@@ -28,8 +28,8 @@ import xml.sax.saxutils as su
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 ASSETS = ROOT / "assets"
 
-W, H = 640, 48
-BASE_Y = 31
+W, H = 520, 44
+BASE_Y = 28
 
 BLUE = "#79C0FF"
 LAV = "#8B9DDB"
@@ -47,7 +47,7 @@ GAP = 0.4             # pause before the next phrase starts
 
 FONT = ("ui-monospace, SFMono-Regular, 'SF Mono', 'DejaVu Sans Mono', "
         "'Liberation Mono', Menlo, Consolas, monospace")
-FONT_SIZE = 22
+FONT_SIZE = 18
 # Advance width of a monospace glyph is ~0.6em across the stack above.
 CH = FONT_SIZE * 0.6
 
@@ -79,7 +79,7 @@ def build_static(light: bool = False) -> str:
      width="{W}" height="{H}" role="img"
      aria-label="Software development, scientific curiosity and user interfaces.">
   <title>React &amp; TypeScript interfaces. Requirements, components &amp; APIs.</title>
-  <text x="320" y="{BASE_Y}" text-anchor="middle"
+  <text x="260" y="{BASE_Y}" text-anchor="middle"
         font-family="{FONT}" font-size="{FONT_SIZE}"
         fill="{'#375b9c' if light else BLUE}">Software development informed by UX.</text>
 </svg>
@@ -132,7 +132,7 @@ def build(light: bool = False) -> str:
       .motion {{ display: none; }} .still {{ display: inline; }}
     }}
   </style>
-  <text class="still" x="320" y="{BASE_Y}" text-anchor="middle"
+  <text class="still" x="260" y="{BASE_Y}" text-anchor="middle"
         font-family="{FONT}" font-size="{FONT_SIZE}" fill="{'#375b9c' if light else BLUE}">Software development informed by UX.</text>
   <g class="motion">
 
