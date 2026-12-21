@@ -112,45 +112,36 @@
   <img src="../assets/banner.svg" width="100%" alt="Jaciana Barbosa — Computer Scientist, Software Developer, Citizen Astronomer">
 </picture>
 
-<sub><a href="https://esahubble.org/images/heic1007e/">Carina Nebula</a> — NASA, ESA, STScI · public domain</sub>
-
-<br>
-
-<picture>
-  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: light)" srcset="../assets/typing-static-light.svg">
-  <source media="(prefers-reduced-motion: reduce)" srcset="../assets/typing-static.svg">
-  <source media="(prefers-color-scheme: light)" srcset="../assets/typing-light.svg">
-  <img src="../assets/typing.svg" width="640" alt="React and TypeScript interfaces. Software development informed by UX.">
-</picture>
-
-<br><br>
-
-<a href="https://www.linkedin.com/in/jacianabarbosa/"><img src="../assets/social/linkedin.svg" height="34" alt="LinkedIn"></a>
-&nbsp;
-<a href="https://www.instagram.com/jacibarbosas/"><img src="../assets/social/instagram.svg" height="34" alt="Instagram"></a>
-
-<p><a href="#about-me">About</a> &nbsp; · &nbsp; <a href="#featured-project">Projects</a> &nbsp; · &nbsp; <a href="#technologies--practice">Skills</a> &nbsp; · &nbsp; <a href="#lets-connect">Connect</a></p>
+<p>
+<a href="#about-me"><picture><source media="(prefers-color-scheme: light)" srcset="../assets/navigation/about-light.svg"><img src="../assets/navigation/about.svg" height="34" alt="About"></picture></a>
+<a href="#front-end"><picture><source media="(prefers-color-scheme: light)" srcset="../assets/navigation/projects-light.svg"><img src="../assets/navigation/projects.svg" height="34" alt="Projects"></picture></a>
+<a href="#technologies--practice"><picture><source media="(prefers-color-scheme: light)" srcset="../assets/navigation/skills-light.svg"><img src="../assets/navigation/skills.svg" height="34" alt="Skills"></picture></a>
+<a href="#lets-connect"><picture><source media="(prefers-color-scheme: light)" srcset="../assets/navigation/contact-light.svg"><img src="../assets/navigation/contact.svg" height="34" alt="Contact"></picture></a>
+</p>
 
 </div>
 
-<picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="../assets/divider-static.svg">
-  <img src="../assets/divider.svg" width="100%" alt="">
-</picture>
-
 <h2 id="about-me">About me</h2>
 
-<p>I'm <strong>Jaciana</strong>, a Brazilian computer scientist and software developer with around 13 years of experience across the software development lifecycle, including seven years in UX design.</p>
+<p>I build <strong>React and TypeScript interfaces</strong>, informed by seven years designing them. Around 13 years across the software lifecycle, and a bachelor's degree in Computer Science from IFCE.</p>
 
-<p>I build <strong>React and TypeScript interfaces</strong>, bringing requirements engineering and UX into decisions about components, interaction flows and API integration. I hold a bachelor's degree in Computer Science from IFCE.</p>
+<p>Working across both sides means I arrive at implementation with the interaction already thought through: what the component has to absorb, where the state belongs, which edge cases the design left open. Fewer round trips, fewer surprises late.</p>
 
-<p>I'm interested in software engineering, new technologies and scientific computing. Outside work, I explore astronomy through citizen science and personal projects. Beyond technology: cats, beach days and the cosmos.</p>
+<p>Outside work I write scientific software and do citizen astronomy. Also: cats, beach days and the cosmos.</p>
 
-<h2 id="featured-project">Featured project</h2>
+<h2 id="front-end">Front-end</h2>
+
+<p>Component architecture that survives contact with changing requirements: interfaces broken into pieces that can be reused and tested, state kept where it belongs, REST integrations that handle the slow and failing cases as deliberately as the happy one.</p>
+
+<p>Seven years in UX before this shapes how I get there. I read a design for what it leaves unsaid — the empty state, the error, the field someone will paste a novel into — and settle those before they become rework.</p>
+
+<h2 id="scientific-computing">Scientific computing</h2>
 
 <h3 id="lia--astronomical-image-analysis">Lia — Astronomical image analysis</h3>
 
-<p>An experimental pipeline that screens <strong>sequences of astronomical images for moving-object candidates</strong>, helping observers decide what to inspect first.</p>
+<p><strong>Python · Open source · In development</strong></p>
+
+<p>Finding a moving object in a sequence of telescope images means separating it from fixed stars and from artifacts that look just like it. Lia <strong>ranks the candidates worth a human's attention</strong>, so review time goes to the plausible ones first.</p>
 
 <a href="https://github.com/jacianabarbosa/lia-astrometry">
   <picture>
@@ -161,27 +152,39 @@
   </picture>
 </a>
 
-<p><sub>Illustrated workflow, not real observation data.</sub></p>
+<p><sub>Conceptual illustration of the four-frame workflow.</sub></p>
 
-<p><strong>Inside the project:</strong> FITS image processing, source detection, Gaia DR3 astrometric adjustment and candidate ranking. Candidates require human review in Astrometrica; the pipeline is experimental and under development.</p>
+<p>It reads FITS files, detects sources, corrects the astrometry against Gaia DR3 and scores what moves consistently across frames. The methodology is written down and the scoring is covered by tests — on this kind of problem, a ranking nobody can audit is not worth much.</p>
+
+<p>It feeds manual review in Astrometrica. It does not confirm discoveries, and is not meant to.</p>
 
 <p><strong>Built with:</strong> Python · Astropy · Photutils · NumPy · SciPy</p>
 
-<p><a href="https://github.com/jacianabarbosa/lia-astrometry">Explore the code →</a> &nbsp; · &nbsp; <a href="https://github.com/jacianabarbosa/lia-astrometry/blob/main/docs/methodology.md">Read the methodology</a></p>
+<p><a href="https://github.com/jacianabarbosa/lia-astrometry">Source code</a> &nbsp; · &nbsp; <a href="https://github.com/jacianabarbosa/lia-astrometry/blob/main/docs/methodology.md">Methodology</a> &nbsp; · &nbsp; <a href="https://github.com/jacianabarbosa/lia-astrometry/tree/main/tests">Tests</a></p>
 
 <h2 id="technologies--practice">Technologies & practice</h2>
 
-<p><strong>Front-end</strong> · React, TypeScript, JavaScript, HTML and CSS. Reusable components, interaction flows and REST API integration.</p>
+<p><strong>Languages</strong> · TypeScript, JavaScript, Python. Some Flutter and Java.</p>
 
-<p><strong>Development & testing</strong> · Vite, React Router, Vitest and Git. Python for scientific computing; experience with Flutter and Java.</p>
+<p><strong>Front-end</strong> · React, React Router, HTML and CSS. Vite and Vitest.</p>
 
-<p><strong>UX & UI</strong> · Requirements analysis, prototyping, design systems and Figma. Usability informs implementation decisions.</p>
+<p><strong>Design</strong> · Figma, design systems, prototyping. Requirements analysis and usability review.</p>
 
 <h2 id="lets-connect">Let's connect</h2>
 
-<p>Interested in discussing software development, front-end engineering or UX? <a href="https://www.linkedin.com/in/jacianabarbosa/">Find me on LinkedIn</a>.</p>
+<p>For software development opportunities, project collaborations or conversations about front-end and UX, get in touch.</p>
+
+<p align="center">
+<a href="https://www.linkedin.com/in/jacianabarbosa/"><picture><source media="(prefers-color-scheme: light)" srcset="../assets/social/linkedin-light.svg"><img src="../assets/social/linkedin.svg" height="40" alt="LinkedIn"></picture></a>
+&nbsp;
+<a href="https://www.instagram.com/jacibarbosas/"><picture><source media="(prefers-color-scheme: light)" srcset="../assets/social/instagram-light.svg"><img src="../assets/social/instagram.svg" height="40" alt="Instagram"></picture></a>
+&nbsp;
+<a href="mailto:jacianabarbosas@gmail.com"><picture><source media="(prefers-color-scheme: light)" srcset="../assets/social/email-light.svg"><img src="../assets/social/email.svg" height="40" alt="Email"></picture></a>
+</p>
 
 <div align="center">
+
+<p><sub>Banner photograph: <a href="https://esahubble.org/images/heic1520a/">Veil Nebula</a> — NASA, ESA, Hubble Heritage Team · <a href="https://esahubble.org/copyright/">CC BY 4.0</a> · cropped and colour-adjusted. Earth: <a href="https://science.nasa.gov/svs/the-blue-marble-from-apollo-17-101/">NASA / Apollo 17</a>.</sub></p>
 
 <p><em>Made on a pale blue dot.</em></p>
 
@@ -206,7 +209,7 @@
       if (part.includes('prefers-color-scheme')) {
         return part.includes('light') ? light : !light;
       }
-      if (part.includes('max-width')) return frame.classList.contains('narrow');
+      if (part.includes('max-width')) return frame.classList.contains('narrow') || matchMedia(part).matches;
       return matchMedia(part).matches;
     }) ? 'all' : 'not all';
   }
@@ -219,6 +222,8 @@
   }
   themeBtn.onclick = () => { light = !light; applyTheme(); };
   applyTheme();
+  matchMedia('(max-width: 600px)').addEventListener('change', applyTheme);
+  matchMedia('(prefers-reduced-motion: reduce)').addEventListener('change', applyTheme);
 
   widthBtn.onclick = () => {
     const narrow = frame.classList.toggle('narrow');

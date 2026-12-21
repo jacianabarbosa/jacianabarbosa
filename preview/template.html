@@ -124,7 +124,7 @@
       if (part.includes('prefers-color-scheme')) {
         return part.includes('light') ? light : !light;
       }
-      if (part.includes('max-width')) return frame.classList.contains('narrow');
+      if (part.includes('max-width')) return frame.classList.contains('narrow') || matchMedia(part).matches;
       return matchMedia(part).matches;
     }) ? 'all' : 'not all';
   }
@@ -137,6 +137,8 @@
   }
   themeBtn.onclick = () => { light = !light; applyTheme(); };
   applyTheme();
+  matchMedia('(max-width: 600px)').addEventListener('change', applyTheme);
+  matchMedia('(prefers-reduced-motion: reduce)').addEventListener('change', applyTheme);
 
   widthBtn.onclick = () => {
     const narrow = frame.classList.toggle('narrow');
