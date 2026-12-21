@@ -1,5 +1,7 @@
 #!/usr/bin/env python3
-"""Build the small static SVGs: social buttons, tech-stack chips and the divider.
+"""Build tech-stack chips and the optional divider.
+
+Social glyphs are shared with build_controls.py, which owns the social assets.
 
 The badges stay static, while the divider carries a travelling light. Every
 icon is drawn as a path here rather than pulled from a badge service, so the
@@ -211,11 +213,6 @@ def main() -> None:
     STACK.mkdir(parents=True, exist_ok=True)
 
     written = []
-    for key, (label, glyph) in SOCIALS.items():
-        p = SOCIAL / f"{key}.svg"
-        p.write_text(button(label, glyph), encoding="utf-8")
-        written.append(p)
-
     for key, (label, glyph) in STACKS.items():
         p = STACK / f"{key}.svg"
         p.write_text(chip(label, glyph), encoding="utf-8")

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="144" height="40" viewBox="0 0 144 40" role="img" aria-label="Instagram">
+<title>Instagram</title>
+<rect x=".5" y=".5" width="143" height="39" rx="8" fill="#f5f7fb" stroke="#ccd5e3"/>
+<g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="500" fill="#35445f"><g transform="translate(15 12)" fill="#3563a1"><rect x="2.4" y="2.4" width="11.2" height="11.2" rx="3.6" fill="none" stroke="#3563a1" stroke-width="1.35"/><circle cx="8" cy="8" r="2.75" fill="none" stroke="#3563a1" stroke-width="1.35"/><circle cx="11.35" cy="4.65" r="0.85" fill="#3563a1"/></g><text x="41" y="25">Instagram</text><path d="M120 24l7-7m-6 0h6v6" fill="none" stroke="#3563a1" stroke-width="1.2"/></g>
+</svg>
